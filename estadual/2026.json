@@ -34086,6 +34086,43 @@
     "bill": "Projeto de Lei Ordinária nº 937 de 2025"
   },
   {
+    "id": "estadual-am-lei-8595-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.595",
+    "title": "Declara a Utilidade Pública do Instituto Social Beruri Sustentável da Amazônia – IBS/AM",
+    "summary": "Declara a Utilidade Pública do Instituto Social Beruri Sustentável da Amazônia – IBS/AM.",
+    "year": 2026,
+    "presentedAt": "2026-08-05",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Sinésio Campos",
+        "kind": "state-deputy",
+        "party": "PT",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15241"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15241/8595.pdf"
+      }
+    ],
+    "signedAt": "2026-11-24",
+    "bill": "Projeto de Lei Ordinária nº 459 de 2026"
+  },
+  {
     "id": "estadual-am-lei-complementar-282-2026",
     "level": "estadual",
     "jurisdiction": "Amazonas",
@@ -54851,6 +54888,41 @@
     "bill": "Proposta de Emenda a Constituição nº 2 de 2025"
   },
   {
+    "id": "estadual-pi-emenda-constitucional-74-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "emenda-constitucional",
+    "number": "74",
+    "title": "Altera o art. 95 da Constituição do Estado do Piauí para adequar a data da posse do…",
+    "summary": "Altera o art. 95 da Constituição do Estado do Piauí para adequar a data da posse do Governador e do Vice-Governador do Estado ao art. 28 da Constituição Federal, na redação dada pela Emenda Constitucional nº 111, de 28 de setembro de 2021.",
+    "year": 2026,
+    "presentedAt": "2026-10-27",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Mesa Diretora",
+        "kind": "board",
+        "party": null,
+        "uf": "PI"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7248"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7248/ec_74.pdf"
+      }
+    ],
+    "signedAt": "2026-11-24",
+    "bill": "Proposta de Emenda a Constituição nº 1 de 2026"
+  },
+  {
     "id": "estadual-pi-lei-8917-2026",
     "level": "estadual",
     "jurisdiction": "Piauí",
@@ -61463,6 +61535,41 @@
     ],
     "signedAt": "2026-11-25",
     "bill": "Projeto de Lei Ordinária nº 149 de 2026"
+  },
+  {
+    "id": "estadual-pi-lei-9139-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei",
+    "number": "9.139",
+    "title": "Institui Programa de Recuperação de Créditos Tributários",
+    "summary": "Institui Programa de Recuperação de Créditos Tributários.",
+    "year": 2026,
+    "presentedAt": "2026-11-09",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Governo do Estado do Piauí",
+        "kind": "executive",
+        "party": null,
+        "uf": "PI"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7241"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7241/lei_9139.pdf"
+      }
+    ],
+    "signedAt": "2026-11-26",
+    "bill": "Projeto de Lei Ordinária do Governo nº 86 de 2026"
   },
   {
     "id": "estadual-pi-lei-complementar-332-2026",
