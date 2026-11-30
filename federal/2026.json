@@ -11944,6 +11944,139 @@
     ]
   },
   {
+    "id": "federal-lei-15556-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.556",
+    "title": "Lei nº 15.556/2026",
+    "summary": "Autoriza a criação da campanha nacional permanente Recrutando Anjos, com o objetivo de promover medidas para a prevenção da Obstrução de Vias Aéreas por Corpo Estranho (Ovace) e a prestação de primeiros socorros nos casos de sua ocorrência; e altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), a fim de determinar o desenvolvimento de ações educativas para a prevenção de acidentes na primeira infância.",
+    "year": 2026,
+    "signedAt": "2026-11-27",
+    "presentedAt": "2023-03-27",
+    "status": "sancionada",
+    "areas": [
+      "direitos-humanos"
+    ],
+    "authors": [
+      {
+        "name": "Capitão Alden",
+        "kind": "deputy",
+        "party": "PL",
+        "uf": "BA"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 1435/2023",
+    "sources": [
+      {
+        "label": "Lei nº 15.556/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-11-27;15556"
+      },
+      {
+        "label": "PL 1435/2023 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/160998"
+      },
+      {
+        "label": "PL 1435/2023 na Câmara",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2353617"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15557-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.557",
+    "title": "Lei nº 15.557/2026",
+    "summary": "Institui a campanha Setembro em Flor, destinada à conscientização sobre os tumores ginecológicos.",
+    "year": 2026,
+    "signedAt": "2026-11-27",
+    "presentedAt": "2023-11-29",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Renilce Nicodemos",
+        "kind": "deputy",
+        "party": "MDB",
+        "uf": "PA"
+      }
+    ],
+    "parties": [
+      "MDB"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 5782/2023",
+    "sources": [
+      {
+        "label": "Lei nº 15.557/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-11-27;15557"
+      },
+      {
+        "label": "PL 5782/2023 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171335"
+      },
+      {
+        "label": "PL 5782/2023 na Câmara",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2408247"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15558-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.558",
+    "title": "Lei nº 15.558/2026",
+    "summary": "Denomina Viaduto Severo Eulálio Filho o viaduto localizado na BR-343, na Ladeira do Uruguai, Zona Leste do Município de Teresina, Estado do Piauí.",
+    "year": 2026,
+    "signedAt": "2026-11-27",
+    "presentedAt": "2024-07-10",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Marcelo Castro",
+        "kind": "senator",
+        "party": "MDB",
+        "uf": "PI"
+      }
+    ],
+    "parties": [
+      "MDB"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 2829/2024",
+    "sources": [
+      {
+        "label": "Lei nº 15.558/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-11-27;15558"
+      },
+      {
+        "label": "PL 2829/2024 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/164688"
+      }
+    ]
+  },
+  {
     "id": "federal-mp-1333-2026",
     "level": "federal",
     "jurisdiction": "Brasil",
@@ -13892,32 +14025,32 @@
     "summary": "Abre crédito extraordinário, em favor do Ministério de Minas e Energia, no valor de R$ 3.473.000.000,00, para os fins que especifica.",
     "year": 2026,
     "presentedAt": "2026-07-30",
-    "status": "em-tramitacao",
+    "status": "perdeu-eficacia",
     "areas": [
       "administracao-publica"
     ],
     "authors": [
       {
-        "uf": null,
-        "kind": "executive",
         "name": "Poder Executivo",
-        "party": null
+        "kind": "executive",
+        "party": null,
+        "uf": null
       }
     ],
     "parties": [],
     "executive": {
       "name": "Luiz Inácio Lula da Silva",
-      "party": "PT",
-      "office": "Presidente"
+      "office": "Presidente",
+      "party": "PT"
     },
     "sources": [
       {
-        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-07-30;1381",
-        "label": "Medida Provisória nº 1.381/2026 (texto oficial)"
+        "label": "Medida Provisória nº 1.381/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-07-30;1381"
       },
       {
-        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175319",
-        "label": "MPV 1381/2026 no Senado"
+        "label": "MPV 1381/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175319"
       }
     ],
     "number": "1.381",
@@ -13932,7 +14065,7 @@
     "summary": "Altera a Lei nº 14.042, de 19 de agosto de 2020, para autorizar a União a aumentar a sua participação no Fundo Garantidor para Investimentos - FGI; altera a Lei nº 13.999, de 18 de maio de 2020, para autorizar a União a aumentar a sua participação no Fundo Garantidor de Operações - FGO; altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para autorizar a combinação de recursos das instituições financeiras habilitadas com os destinados pela União, para viabilizar as operações de crédito no âmbito do Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes; altera a Medida Provisória nº 1.355, de 4 de maio de 2026, para ampliar o prazo de execução das ações de educação financeira adotadas pelas instituições financeiras participantes do Programa Extraordinário de Reequilíbrio Financeiro das Famílias - Novo Desenrola Brasil; e altera a Lei nº 11.977, de 7 de julho de 2009, e a Lei nº 14.620, de 13 de julho de 2023, para dispor sobre o Programa Minha Casa, Minha Vida.",
     "year": 2026,
     "presentedAt": "2026-08-01",
-    "status": "em-tramitacao",
+    "status": "perdeu-eficacia",
     "areas": [
       "educacao",
       "urbanismo",
@@ -13940,26 +14073,26 @@
     ],
     "authors": [
       {
-        "uf": null,
-        "kind": "executive",
         "name": "Poder Executivo",
-        "party": null
+        "kind": "executive",
+        "party": null,
+        "uf": null
       }
     ],
     "parties": [],
     "executive": {
       "name": "Luiz Inácio Lula da Silva",
-      "party": "PT",
-      "office": "Presidente"
+      "office": "Presidente",
+      "party": "PT"
     },
     "sources": [
       {
-        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-08-01;1382",
-        "label": "Medida Provisória nº 1.382/2026 (texto oficial)"
+        "label": "Medida Provisória nº 1.382/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-08-01;1382"
       },
       {
-        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175332",
-        "label": "MPV 1382/2026 no Senado"
+        "label": "MPV 1382/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175332"
       }
     ],
     "number": "1.382",
