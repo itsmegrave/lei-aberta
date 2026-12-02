@@ -12077,6 +12077,141 @@
     ]
   },
   {
+    "id": "federal-lei-15559-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.559",
+    "title": "Lei nº 15.559/2026",
+    "summary": "Altera a Lei nº 14.826, de 20 de março de 2024, para incluir entre as ações destinadas à promoção da parentalidade positiva a realização de cursos, de campanhas e de palestras embasados em evidências científicas.",
+    "year": 2026,
+    "signedAt": "2026-11-30",
+    "presentedAt": "2025-02-04",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Laura Carneiro",
+        "kind": "deputy",
+        "party": "PSD",
+        "uf": "RJ"
+      }
+    ],
+    "parties": [
+      "PSD"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 186/2025",
+    "sources": [
+      {
+        "label": "Lei nº 15.559/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-11-30;15559"
+      },
+      {
+        "label": "PL 186/2025 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173226"
+      },
+      {
+        "label": "PL 186/2025 na Câmara",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482636"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15560-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.560",
+    "title": "Lei nº 15.560/2026",
+    "summary": "Institui o Dia Nacional da Herança Cultural dos Poloneses no Brasil.",
+    "year": 2026,
+    "signedAt": "2026-11-30",
+    "presentedAt": "2025-05-15",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "General Girão",
+        "kind": "deputy",
+        "party": "PL",
+        "uf": "RN"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 2335/2025",
+    "sources": [
+      {
+        "label": "Lei nº 15.560/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-11-30;15560"
+      },
+      {
+        "label": "PL 2335/2025 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174608"
+      },
+      {
+        "label": "PL 2335/2025 na Câmara",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2509462"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15561-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.561",
+    "title": "Lei nº 15.561/2026",
+    "summary": "Institui o Dia Nacional da Parentalidade.",
+    "year": 2026,
+    "signedAt": "2026-11-30",
+    "presentedAt": "2025-07-23",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Laura Carneiro",
+        "kind": "deputy",
+        "party": "PSD",
+        "uf": "RJ"
+      }
+    ],
+    "parties": [
+      "PSD"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 3633/2025",
+    "sources": [
+      {
+        "label": "Lei nº 15.561/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-11-30;15561"
+      },
+      {
+        "label": "PL 3633/2025 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174600"
+      },
+      {
+        "label": "PL 3633/2025 na Câmara",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2538889"
+      }
+    ]
+  },
+  {
     "id": "federal-mp-1333-2026",
     "level": "federal",
     "jurisdiction": "Brasil",
@@ -14849,5 +14984,127 @@
     ],
     "number": "1.400",
     "signedAt": "2026-11-06"
+  },
+  {
+    "id": "federal-mp-1401-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "medida-provisoria",
+    "number": "1.401",
+    "title": "Medida Provisória nº 1.401/2026",
+    "summary": "Altera a Lei nº 8.745, de 9 de dezembro de 1993, para permitir a prorrogação de contratos por tempo determinado destinados ao combate a emergências ambientais.",
+    "year": 2026,
+    "signedAt": "2026-11-30",
+    "presentedAt": "2026-11-30",
+    "status": "em-tramitacao",
+    "areas": [
+      "meio-ambiente"
+    ],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": null
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "sources": [
+      {
+        "label": "Medida Provisória nº 1.401/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-11-30;1401"
+      },
+      {
+        "label": "MPV 1401/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176648"
+      }
+    ]
+  },
+  {
+    "id": "federal-mp-1402-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "medida-provisoria",
+    "number": "1.402",
+    "title": "Medida Provisória nº 1.402/2026",
+    "summary": "Abre crédito extraordinário, em favor dos Ministérios do Meio Ambiente e Mudança do Clima, do Desenvolvimento e Assistência Social, Família e Combate à Fome e dos Povos Indígenas, no valor de R$ 24.628.340,00, para os fins que especifica.",
+    "year": 2026,
+    "signedAt": "2026-11-30",
+    "presentedAt": "2026-11-30",
+    "status": "em-tramitacao",
+    "areas": [
+      "meio-ambiente",
+      "assistencia-social",
+      "direitos-humanos"
+    ],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": null
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "sources": [
+      {
+        "label": "Medida Provisória nº 1.402/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-11-30;1402"
+      },
+      {
+        "label": "MPV 1402/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176649"
+      }
+    ]
+  },
+  {
+    "id": "federal-mp-1403-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "medida-provisoria",
+    "number": "1.403",
+    "title": "Medida Provisória nº 1.403/2026",
+    "summary": "Abre crédito extraordinário em favor do Ministério de Minas e Energia, no valor de R$ 11.012.000.000,00, para os fins que especifica.",
+    "year": 2026,
+    "signedAt": "2026-11-30",
+    "presentedAt": "2026-11-30",
+    "status": "em-tramitacao",
+    "areas": [
+      "administracao-publica"
+    ],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": null
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "sources": [
+      {
+        "label": "Medida Provisória nº 1.403/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-11-30;1403"
+      },
+      {
+        "label": "MPV 1403/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176650"
+      }
+    ]
   }
 ]
