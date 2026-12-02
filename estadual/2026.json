@@ -11751,6 +11751,37 @@
     "bill": "PROJETO DE LEI ORDINÁRIA nº 2151 de 2026"
   },
   {
+    "id": "estadual-al-lei-10121-2026",
+    "level": "estadual",
+    "jurisdiction": "Alagoas",
+    "type": "lei",
+    "number": "10.121",
+    "title": "Autoriza o estado de alagoas a promover a doação não onerosa de bem imóvel ao município…",
+    "summary": "Autoriza o estado de alagoas a promover a doação não onerosa de bem imóvel ao município de batalha, alagoas, para fins de interesse público, com foco no desenvolvimento cultural, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-09-15",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "PODER EXECUTIVO ESTADUAL",
+        "kind": "executive",
+        "party": null,
+        "uf": "AL"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Alagoas (SAPL)",
+        "url": "https://sapl.al.al.leg.br/norma/4151"
+      }
+    ],
+    "signedAt": "2026-11-26",
+    "bill": "PROJETO DE LEI ORDINÁRIA nº 2135 de 2026"
+  },
+  {
     "id": "estadual-al-lei-complementar-72-2026",
     "level": "estadual",
     "jurisdiction": "Alagoas",
