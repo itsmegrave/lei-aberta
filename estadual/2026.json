@@ -11782,6 +11782,41 @@
     "bill": "PROJETO DE LEI ORDINÁRIA nº 2135 de 2026"
   },
   {
+    "id": "estadual-al-lei-10122-2026",
+    "level": "estadual",
+    "jurisdiction": "Alagoas",
+    "type": "lei",
+    "number": "10.122",
+    "title": "Autoriza o poder executivo a promover a alienação de bens públicos dominicais a…",
+    "summary": "Autoriza o poder executivo a promover a alienação de bens públicos dominicais a particular, em decorrência da concessão de incentivos locacionais do programa de desenvolvimento integrado do estado de alagoas- prodesin, e dá outras providências",
+    "year": 2026,
+    "presentedAt": "2026-11-05",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "PODER EXECUTIVO ESTADUAL",
+        "kind": "executive",
+        "party": null,
+        "uf": "AL"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Alagoas (SAPL)",
+        "url": "https://sapl.al.al.leg.br/norma/4153"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4153/lei_no_10.122_de_1o_de_dezembro_de_2026.pdf"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "PROJETO DE LEI ORDINÁRIA nº 2182 de 2026"
+  },
+  {
     "id": "estadual-al-lei-complementar-72-2026",
     "level": "estadual",
     "jurisdiction": "Alagoas",
@@ -54567,6 +54602,336 @@
     "bill": "Projeto de Lei Ordinária nº 8058 de 2026"
   },
   {
+    "id": "estadual-pb-lei-14749-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.749",
+    "title": "Dispõe sobre critérios especiais para a promoção dos militares das forças de segurança",
+    "summary": "Dispõe sobre critérios especiais para a promoção dos militares das forças de segurança e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2022-12-26",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Cabo Gilberto Silva",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19286"
+      }
+    ],
+    "signedAt": "2026-11-30",
+    "bill": "Projeto de Lei Ordinária nº 4173 de 2022"
+  },
+  {
+    "id": "estadual-pb-lei-14750-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.750",
+    "title": "Dispõe sobre a proibição do uso de fogos de artifício e de paredões de som nas…",
+    "summary": "Dispõe sobre a proibição do uso de fogos de artifício e de paredões de som nas proximidades de animais em eventos equestres no âmbito do Estado da Paraíba e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2025-04-08",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Del Wallber Virgolino",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19287"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 4096 de 2025"
+  },
+  {
+    "id": "estadual-pb-lei-14751-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.751",
+    "title": "Reconhece como Patrimônio Histórico e Cultural do Estado da Paraíba o Yayú Clube…",
+    "summary": "Reconhece como Patrimônio Histórico e Cultural do Estado da Paraíba o Yayú Clube, localizado no município de Santa Luzia, neste Estado.",
+    "year": 2026,
+    "presentedAt": "2025-06-03",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Del Wallber Virgolino",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19288"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 4472 de 2025"
+  },
+  {
+    "id": "estadual-pb-lei-14752-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.752",
+    "title": "Obriga a instalação de elevador com dimensões que comportem o uso de maca hospitalar em…",
+    "summary": "Obriga a instalação de elevador com dimensões que comportem o uso de maca hospitalar em edificações de uso coletivo ou privado.",
+    "year": 2026,
+    "presentedAt": "2025-06-08",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adriano Galdino",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19289"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 4511 de 2025"
+  },
+  {
+    "id": "estadual-pb-lei-14753-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.753",
+    "title": "Dispõe sobre a obrigatoriedade de prestação de contas, à Assembleia Legislativa do Estado…",
+    "summary": "Dispõe sobre a obrigatoriedade de prestação de contas, à Assembleia Legislativa do Estado da Paraíba, por parte dos gestores públicos que recebam recursos oriundos de emendas parlamentares estaduais, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2025-05-20",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "João Gonçalves",
+        "kind": "state-deputy",
+        "party": "PSB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PSB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19290"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 4371 de 2025"
+  },
+  {
+    "id": "estadual-pb-lei-14754-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.754",
+    "title": "Dispõe sobre a obrigatoriedade de funcionamento ininterrupto de Banco de Leite Humano…",
+    "summary": "Dispõe sobre a obrigatoriedade de funcionamento ininterrupto de Banco de Leite Humano (BLH) e Posto de Coleta de Leite Humano (PCLH) em todas as maternidades gerenciadas pelo Estado da Paraíba.",
+    "year": 2026,
+    "presentedAt": "2025-01-02",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adriano Galdino",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19291"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 3567 de 2025"
+  },
+  {
+    "id": "estadual-pb-lei-14755-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.755",
+    "title": "Reconhece como Patrimônio Histórico, Cultural e Bem Imaterial do Estado da Paraíba a…",
+    "summary": "Reconhece como Patrimônio Histórico, Cultural e Bem Imaterial do Estado da Paraíba a tradicional Festa de Santo Antônio, realizada no município de Riacho de Santo Antônio, neste Estado.",
+    "year": 2026,
+    "presentedAt": "2024-01-10",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adriano Galdino",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19292"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 1595 de 2024"
+  },
+  {
+    "id": "estadual-pb-lei-14756-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.756",
+    "title": "Reconhece como Patrimônio Histórico, Cultural e Bem Imaterial do Estado da Paraíba a…",
+    "summary": "Reconhece como Patrimônio Histórico, Cultural e Bem Imaterial do Estado da Paraíba a tradicional Festa de São Pedro, realizada no município de São José dos Cordeiros/PB, neste Estado.",
+    "year": 2026,
+    "presentedAt": "2024-01-11",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adriano Galdino",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19293"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 1602 de 2024"
+  },
+  {
+    "id": "estadual-pb-lei-14757-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.757",
+    "title": "Reconhece como Patrimônio Cultural e Bem Imaterial do Estado da Paraíba o Coral Maestro…",
+    "summary": "Reconhece como Patrimônio Cultural e Bem Imaterial do Estado da Paraíba o Coral Maestro Pedro Santos da Assembleia Legislativa do Estado da Paraíba.",
+    "year": 2026,
+    "presentedAt": "2024-01-17",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adriano Galdino",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19294"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 1621 de 2024"
+  },
+  {
+    "id": "estadual-pb-lei-14758-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.758",
+    "title": "Reconhece, no âmbito do Estado da Paraíba, a pesca subaquática amadora como prática…",
+    "summary": "Reconhece, no âmbito do Estado da Paraíba, a pesca subaquática amadora como prática esportiva e estabelece critérios para sua regulamentação, na forma que especifica.",
+    "year": 2026,
+    "presentedAt": "2025-06-05",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Sargento Neto",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19295"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 4492 de 2025"
+  },
+  {
     "id": "estadual-pb-lei-complementar-219-2026",
     "level": "estadual",
     "jurisdiction": "Paraíba",
@@ -61601,6 +61966,43 @@
     ],
     "signedAt": "2026-11-26",
     "bill": "Projeto de Lei Ordinária do Governo nº 86 de 2026"
+  },
+  {
+    "id": "estadual-pi-lei-9140-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei",
+    "number": "9.140",
+    "title": "Dispõe sobre a revisão da circunscrição territorial do município de Santo Antônio de…",
+    "summary": "Dispõe sobre a revisão da circunscrição territorial do município de Santo Antônio de Lisboa.",
+    "year": 2026,
+    "presentedAt": "2023-09-27",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Hélio Isaías",
+        "kind": "state-deputy",
+        "party": "PT",
+        "uf": "PI"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7250"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7250/sei_0027734241_lei_9140.pdf"
+      }
+    ],
+    "signedAt": "2026-11-27",
+    "bill": "Projeto de Lei Ordinária nº 253 de 2023"
   },
   {
     "id": "estadual-pi-lei-complementar-332-2026",
