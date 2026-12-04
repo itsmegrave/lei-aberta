@@ -54932,6 +54932,871 @@
     "bill": "Projeto de Lei Ordinária nº 4492 de 2025"
   },
   {
+    "id": "estadual-pb-lei-14759-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.759",
+    "title": "Concede o Título de Cidadã Paraibana à Senhora Sâmya Ferreira Maia",
+    "summary": "Concede o Título de Cidadã Paraibana à Senhora Sâmya Ferreira Maia.",
+    "year": 2026,
+    "presentedAt": "2026-06-08",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Camila Toscano",
+        "kind": "state-deputy",
+        "party": "MDB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "MDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19296"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 7498 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14760-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.760",
+    "title": "Concede o Título de Cidadão Paraibano ao General de Brigada Helton Fernandes de Andrade",
+    "summary": "Concede o Título de Cidadão Paraibano ao General de Brigada Helton Fernandes de Andrade.",
+    "year": 2026,
+    "presentedAt": "2026-05-05",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "João Gonçalves",
+        "kind": "state-deputy",
+        "party": "PP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19297"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 7193 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14761-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.761",
+    "title": "Concede o Título de Cidadão Paraibano ao Senhor Dagoberto Borba Borges",
+    "summary": "Concede o Título de Cidadão Paraibano ao Senhor Dagoberto Borba Borges.",
+    "year": 2026,
+    "presentedAt": "2026-09-16",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Chió",
+        "kind": "state-deputy",
+        "party": "PV",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PV"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19298"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 7885 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14762-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.762",
+    "title": "Concede o Título de Cidadão Paraibano ao Senhor Manoel Demócrito de Assis",
+    "summary": "Concede o Título de Cidadão Paraibano ao Senhor Manoel Demócrito de Assis.",
+    "year": 2026,
+    "presentedAt": "2026-09-16",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Chió",
+        "kind": "state-deputy",
+        "party": "PV",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PV"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19299"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 7881 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14763-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.763",
+    "title": "Concede o Título de Cidadão Paraibano ao Senhor Jair Urbano de Queiroz",
+    "summary": "Concede o Título de Cidadão Paraibano ao Senhor Jair Urbano de Queiroz.",
+    "year": 2026,
+    "presentedAt": "2026-09-16",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adriano Galdino",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      },
+      {
+        "name": "Felipe Leitão",
+        "kind": "state-deputy",
+        "party": "MDB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "MDB",
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19300"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 7890 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14764-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.764",
+    "title": "Concede o Título de Cidadão Paraibano ao cantor Josenildo Inácio da Silva – Neno",
+    "summary": "Concede o Título de Cidadão Paraibano ao cantor Josenildo Inácio da Silva – Neno.",
+    "year": 2026,
+    "presentedAt": "2025-10-02",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dr. Romualdo",
+        "kind": "state-deputy",
+        "party": "MDB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "MDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19301"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 5371 de 2025"
+  },
+  {
+    "id": "estadual-pb-lei-14765-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.765",
+    "title": "Concede o Título de Cidadão Paraibano ao Senhor Marcelo Rennó de Siqueira Antunes",
+    "summary": "Concede o Título de Cidadão Paraibano ao Senhor Marcelo Rennó de Siqueira Antunes.",
+    "year": 2026,
+    "presentedAt": "2026-05-12",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Silvia Benjamin",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19302"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 7280 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14766-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.766",
+    "title": "Concede o Título de Cidadão Paraibano ao Senhor José Augusto de Moraes",
+    "summary": "Concede o Título de Cidadão Paraibano ao Senhor José Augusto de Moraes.",
+    "year": 2026,
+    "presentedAt": "2026-05-26",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luciano Cartaxo",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19303"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 7422 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14767-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.767",
+    "title": "Concede o Título de Cidadão Paraibano ao Senhor José Otávio Aguiar",
+    "summary": "Concede o Título de Cidadão Paraibano ao Senhor José Otávio Aguiar.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dr. Romualdo",
+        "kind": "state-deputy",
+        "party": "PCdoB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PCdoB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19304"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": null
+  },
+  {
+    "id": "estadual-pb-lei-14768-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.768",
+    "title": "Concede o Título de Cidadão Paraibano ao Senhor Luiz Paulino de Lima Júnior",
+    "summary": "Concede o Título de Cidadão Paraibano ao Senhor Luiz Paulino de Lima Júnior.",
+    "year": 2026,
+    "presentedAt": "2026-09-09",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Chico Mendes",
+        "kind": "state-deputy",
+        "party": "PSB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PSB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19305"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 7851 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14769-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.769",
+    "title": "Concede o Título de Cidadão Paraibano ao Senhor Magno Santos Cerqueira",
+    "summary": "Concede o Título de Cidadão Paraibano ao Senhor Magno Santos Cerqueira.",
+    "year": 2026,
+    "presentedAt": "2026-09-28",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Chió",
+        "kind": "state-deputy",
+        "party": "PV",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PV"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19306"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 7907 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14770-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.770",
+    "title": "Institui o Dia Estadual de Incentivo à Prática de Esportes na Terceira Idade",
+    "summary": "Institui o Dia Estadual de Incentivo à Prática de Esportes na Terceira Idade.",
+    "year": 2026,
+    "presentedAt": "2025-04-20",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dr. Romualdo",
+        "kind": "state-deputy",
+        "party": "MDB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "MDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19307"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 4163 de 2025"
+  },
+  {
+    "id": "estadual-pb-lei-14771-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.771",
+    "title": "Cria o Selo Respeito ao Consumidor Idoso concedido às instituições financeiras que…",
+    "summary": "Cria o Selo Respeito ao Consumidor Idoso concedido às instituições financeiras que adotarem protocolos rigorosos na proteção dos consumidores idosos, incentivando boas práticas no setor no Estado da Paraíba.",
+    "year": 2026,
+    "presentedAt": "2025-05-26",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Jutay Meneses",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19308"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 4422 de 2025"
+  },
+  {
+    "id": "estadual-pb-lei-14772-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.772",
+    "title": "Dispõe sobre a aceitação de documento de identidade digital no embarque de passageiros em…",
+    "summary": "Dispõe sobre a aceitação de documento de identidade digital no embarque de passageiros em empresas de transporte rodoviário intermunicipal no Estado da Paraíba.",
+    "year": 2026,
+    "presentedAt": "2026-09-01",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Márcio Roberto",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19309"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 7831 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14773-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.773",
+    "title": "Dispõe sobre a prevenção e o combate à discriminação por convicção política nas relações…",
+    "summary": "Dispõe sobre a prevenção e o combate à discriminação por convicção política nas relações de consumo e no atendimento ao público, institui medidas de conscientização no Estado da Paraíba e dá outras providência.",
+    "year": 2026,
+    "presentedAt": "2026-11-03",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Danielle do Vale",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19310"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 7976 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14774-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.774",
+    "title": "Institui o Programa Estadual de Terapia Nutricional para alunos com Transtorno do…",
+    "summary": "Institui o Programa Estadual de Terapia Nutricional para alunos com Transtorno do Espectro Autista-TEA, nas unidades escolares da rede pública de ensino do Estado da Paraíba e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2025-08-21",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Francisca Motta",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19311"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 4905 de 2025"
+  },
+  {
+    "id": "estadual-pb-lei-14775-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.775",
+    "title": "Institui a Política Estadual de Incentivo à Identificação Preventiva de Crianças em…",
+    "summary": "Institui a Política Estadual de Incentivo à Identificação Preventiva de Crianças em Eventos de Grande Circulação de Pessoas, no âmbito do Estado da Paraíba.",
+    "year": 2026,
+    "presentedAt": "2026-06-29",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adriano Galdino",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19312"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 7625 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14776-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.776",
+    "title": "Institui diretrizes para o incentivo à Economia Azul, no âmbito do Estado da Paraíba",
+    "summary": "Institui diretrizes para o incentivo à Economia Azul, no âmbito do Estado da Paraíba, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-07-02",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adriano Galdino",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19313"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 7641 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14777-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.777",
+    "title": "Institui diretrizes para a criação de Protocolos de Comunicação Simplificada entre…",
+    "summary": "Institui diretrizes para a criação de Protocolos de Comunicação Simplificada entre família e escola na rede pública estadual.",
+    "year": 2026,
+    "presentedAt": "2026-03-06",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "João Gonçalves",
+        "kind": "state-deputy",
+        "party": "PSB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PSB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19314"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 6656 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14778-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.778",
+    "title": "Institui a Política Estadual de Incentivo ao Esporte de Base Feminino no Estado da Paraíba",
+    "summary": "Institui a Política Estadual de Incentivo ao Esporte de Base Feminino no Estado da Paraíba e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2025-05-19",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Danielle do Vale",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19315"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 4365 de 2025"
+  },
+  {
+    "id": "estadual-pb-lei-14779-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.779",
+    "title": "Reconhece como Patrimônio Cultural Imaterial do Estado da Paraíba a Romaria Mariana para…",
+    "summary": "Reconhece como Patrimônio Cultural Imaterial do Estado da Paraíba a Romaria Mariana para o Belém, no município de Tavares, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-08-11",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dr. Aledson Moura",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19316"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 7687 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14780-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.780",
+    "title": "Reconhece a atividade da pesca esportiva como modalidade de relevante interesse…",
+    "summary": "Reconhece a atividade da pesca esportiva como modalidade de relevante interesse econômico, turístico, esportivo e cultural no âmbito do Estado da Paraíba.",
+    "year": 2026,
+    "presentedAt": "2026-03-02",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Del Wallber Virgolino",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19317"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 6577 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14781-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.781",
+    "title": "Denomina de Vereador Antônio Rodrigues da Silva - Tota Barreto o trecho de acesso ao…",
+    "summary": "Denomina de Vereador Antônio Rodrigues da Silva - Tota Barreto o trecho de acesso ao povoado de Santa Rosa, localizado na PB-139, na região de Barra de Santa Rosa, neste Estado",
+    "year": 2026,
+    "presentedAt": "2026-09-02",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Wilson Filho",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19318"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 7842 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14782-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.782",
+    "title": "Denomina de Antônio Crisanto Dantas a barragem do domínio público estadual, localizada no…",
+    "summary": "Denomina de Antônio Crisanto Dantas a barragem do domínio público estadual, localizada no município de Catingueira, neste Estado.",
+    "year": 2026,
+    "presentedAt": "2026-09-30",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Francisca Motta",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19319"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 7920 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14783-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.783",
+    "title": "Institui o Programa Estadual de Acolhimento às Vítimas de Violência de Gênero e Violência…",
+    "summary": "Institui o Programa Estadual de Acolhimento às Vítimas de Violência de Gênero e Violência Sexual no âmbito das instituições públicas e privadas integrantes do sistema estadual de ensino.",
+    "year": 2026,
+    "presentedAt": "2026-04-21",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Wilson Filho",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19320"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 7104 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14784-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.784",
+    "title": "Institui o Programa Estadual de Valorização da Mulher Artesã, no âmbito do Estado da…",
+    "summary": "Institui o Programa Estadual de Valorização da Mulher Artesã, no âmbito do Estado da Paraíba, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2025-07-15",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Drª Jane Panta",
+        "kind": "state-deputy",
+        "party": "PP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19321"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 4692 de 2025"
+  },
+  {
     "id": "estadual-pb-lei-complementar-219-2026",
     "level": "estadual",
     "jurisdiction": "Paraíba",
@@ -61931,6 +62796,43 @@
     ],
     "signedAt": "2026-11-25",
     "bill": "Projeto de Lei Ordinária nº 149 de 2026"
+  },
+  {
+    "id": "estadual-pi-lei-9138-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei",
+    "number": "9.138",
+    "title": "Reconhece como de Utilidade Pública o Sindicato dos Trabalhadores em Telecomunicações no…",
+    "summary": "Reconhece como de Utilidade Pública o Sindicato dos Trabalhadores em Telecomunicações no Estado do Piauí - SINTEL.",
+    "year": 2026,
+    "presentedAt": "2026-07-02",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Francisco Limma",
+        "kind": "state-deputy",
+        "party": "PT",
+        "uf": "PI"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7251"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7251/sei_0027707582_lei_9138.pdf"
+      }
+    ],
+    "signedAt": "2026-11-26",
+    "bill": "Projeto de Lei Ordinária nº 145 de 2026"
   },
   {
     "id": "estadual-pi-lei-9139-2026",
