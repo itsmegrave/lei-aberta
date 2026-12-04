@@ -16,12 +16,16 @@
     "executive": null,
     "sources": [
       {
-        "label": "Diário Oficial de Goiânia nº 8911, 26/11/2026",
-        "url": "https://data.queridodiario.ok.org.br/5208707/2026-11-26/63a542f9fdd5c319d22e65d93c4034b384ad002f.pdf"
+        "label": "Diário Oficial de Goiânia nº 8916, 03/12/2026",
+        "url": "https://data.queridodiario.ok.org.br/5208707/2026-12-03/714308f598da5cd67651b45a986eb3c50fb8ab2d.pdf"
       },
       {
         "label": "Prefeitura de Goiânia: portal oficial",
         "url": "https://www.goiania.go.gov.br"
+      },
+      {
+        "label": "Diário Oficial de Goiânia nº 8911, 26/11/2026",
+        "url": "https://data.queridodiario.ok.org.br/5208707/2026-11-26/63a542f9fdd5c319d22e65d93c4034b384ad002f.pdf"
       }
     ]
   }

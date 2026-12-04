@@ -1,0 +1,28 @@
+[
+  {
+    "id": "municipal-5002704-lei-7714-2027",
+    "level": "municipal",
+    "jurisdiction": "Campo Grande (MS)",
+    "type": "lei",
+    "number": "7.714",
+    "title": "Institui, no Município de Campo Grande - MS, a Semana Municipal de Incentivo à…",
+    "summary": "Institui, no Município de Campo Grande - MS, a Semana Municipal de Incentivo à Agroecologia.",
+    "year": 2027,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial de Campo Grande nº 8557, 03/12/2026 (edição extra)",
+        "url": "https://data.queridodiario.ok.org.br/5002704/2026-12-03/0ccdf8b6aff9e7d83d7160d07b38199bb1b985cc.pdf"
+      },
+      {
+        "label": "Prefeitura de Campo Grande: portal oficial",
+        "url": "https://www.campogrande.ms.gov.br"
+      }
+    ]
+  }
+]
