@@ -153,8 +153,8 @@
     "status": "active",
     "records": 2306,
     "since": 1988,
-    "lastRun": "2026-12-03T08:02:59Z",
-    "lastSuccess": "2026-12-03T08:02:59Z"
+    "lastRun": "2026-12-04T15:13:58Z",
+    "lastSuccess": "2026-12-04T15:13:58Z"
   },
   "dou": {
     "status": "failing",
@@ -172,9 +172,9 @@
   },
   "senado": {
     "status": "active",
-    "records": 11720,
+    "records": 11722,
     "since": 1988,
-    "lastRun": "2026-12-03T08:02:59Z",
-    "lastSuccess": "2026-12-03T08:02:59Z"
+    "lastRun": "2026-12-04T15:13:58Z",
+    "lastSuccess": "2026-12-04T15:13:58Z"
   }
 }

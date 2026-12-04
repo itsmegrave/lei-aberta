@@ -12212,6 +12212,90 @@
     ]
   },
   {
+    "id": "federal-lei-15562-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.562",
+    "title": "Lei nº 15.562/2026",
+    "summary": "Institui a Semana Nacional de Educação Cidadã.",
+    "year": 2026,
+    "signedAt": "2026-12-02",
+    "presentedAt": "2024-12-10",
+    "status": "sancionada",
+    "areas": [
+      "educacao"
+    ],
+    "authors": [
+      {
+        "name": "Jayme Campos",
+        "kind": "senator",
+        "party": "UNIÃO",
+        "uf": "MT"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 4799/2024",
+    "sources": [
+      {
+        "label": "Lei nº 15.562/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-02;15562"
+      },
+      {
+        "label": "PL 4799/2024 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/166484"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15563-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.563",
+    "title": "Lei nº 15.563/2026",
+    "summary": "Amplia o rol de Carreiras e Planos Especiais de Cargos cujos ocupantes fazem jus à indenização de que trata a Lei nº 12.855, de 2 de setembro de 2013; altera o disciplinamento da vantagem; altera a Lei nº 15.367, de 30 de março de 2026, para admitir que as pessoas de que tratam o art. 6º da Emenda Constitucional nº 79, de 27 de maio de 2014, e o art. 6º da Emenda Constitucional nº 98, de 6 de dezembro de 2017, exerçam o direito de opção de que tratam os arts. 52 a 54 da referida Lei; regulamenta o processo de enquadramento dos servidores dos ex-Territórios; amplia o escopo do Fundo Especial de Desenvolvimento e Aperfeiçoamento das Atividades de Fiscalização (Fundaf); disciplina a gestão dos cargos de engenheiro, arquiteto, economista, estatístico e geólogo; estabelece a exigência de nível superior para ingresso no cargo de Técnico do Banco Central do Brasil; e transforma cargos efetivos vagos.",
+    "year": 2026,
+    "signedAt": "2026-12-02",
+    "presentedAt": "2026-07-03",
+    "status": "sancionada",
+    "areas": [
+      "administracao-publica"
+    ],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": null
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "MPV 1375/2026",
+    "sources": [
+      {
+        "label": "Lei nº 15.563/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-02;15563"
+      },
+      {
+        "label": "MPV 1375/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174944"
+      }
+    ]
+  },
+  {
     "id": "federal-mp-1333-2026",
     "level": "federal",
     "jurisdiction": "Brasil",
@@ -13917,36 +14001,37 @@
     "summary": "Amplia o rol de Carreiras e Planos Especiais de Cargos cujos ocupantes fazem jus à indenização de que trata a Lei nº 12.855, de 2 de setembro de 2013, altera a Lei nº 15.367, de 30 de março de 2026, para admitir que as pessoas de que tratam o art. 6º da Emenda Constitucional nº 79, de 27 de maio de 2014, e o art. 6º da Emenda Constitucional nº 98, de 6 de dezembro de 2017, exerçam o direito de opção de que tratam os art. 52 a art. 54 da referida Lei, e transforma cargos efetivos vagos.",
     "year": 2026,
     "presentedAt": "2026-07-03",
-    "status": "remetida-a-sancao",
+    "status": "convertida",
     "areas": [
       "administracao-publica"
     ],
     "authors": [
       {
-        "uf": null,
-        "kind": "executive",
         "name": "Poder Executivo",
-        "party": null
+        "kind": "executive",
+        "party": null,
+        "uf": null
       }
     ],
     "parties": [],
     "executive": {
       "name": "Luiz Inácio Lula da Silva",
-      "party": "PT",
-      "office": "Presidente"
+      "office": "Presidente",
+      "party": "PT"
     },
     "sources": [
       {
-        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-07-03;1375",
-        "label": "Medida Provisória nº 1.375/2026 (texto oficial)"
+        "label": "Medida Provisória nº 1.375/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-07-03;1375"
       },
       {
-        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174944",
-        "label": "MPV 1375/2026 no Senado"
+        "label": "MPV 1375/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174944"
       }
     ],
     "number": "1.375",
-    "signedAt": "2026-07-03"
+    "signedAt": "2026-07-03",
+    "convertedInto": "federal-lei-15563-2026"
   },
   {
     "id": "federal-mp-1376-2026",
