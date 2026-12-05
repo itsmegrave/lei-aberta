@@ -28,5 +28,57 @@
         "url": "https://data.queridodiario.ok.org.br/5208707/2026-11-26/63a542f9fdd5c319d22e65d93c4034b384ad002f.pdf"
       }
     ]
+  },
+  {
+    "id": "municipal-5208707-lei-11579-2025",
+    "level": "municipal",
+    "jurisdiction": "Goiânia (GO)",
+    "type": "lei",
+    "number": "11.579",
+    "title": "Altera e inclui dispositivos na Lei nº 11.404, de 15 de maio de 2025, para regulamentar a…",
+    "summary": "Altera e inclui dispositivos na Lei nº 11.404, de 15 de maio de 2025, para regulamentar a concessão do benefício da meia-entrada para estudantes e professores em eventos de corrida.",
+    "year": 2025,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial de Goiânia nº 8917, 04/12/2026",
+        "url": "https://data.queridodiario.ok.org.br/5208707/2026-12-04/e1767b90228d881660cd28c532892745195bda39.pdf"
+      },
+      {
+        "label": "Prefeitura de Goiânia: portal oficial",
+        "url": "https://www.goiania.go.gov.br"
+      }
+    ]
+  },
+  {
+    "id": "municipal-5208707-lei-11703-2025",
+    "level": "municipal",
+    "jurisdiction": "Goiânia (GO)",
+    "type": "lei",
+    "number": "11.703",
+    "title": "Institui, no Calendário Municipal Oficial de Eventos, o Dia de Conscientização da Afasia…",
+    "summary": "Institui, no Calendário Municipal Oficial de Eventos, o Dia de Conscientização da Afasia, a ser celebrado, anualmente, em 30 de junho.",
+    "year": 2025,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial de Goiânia nº 8917, 04/12/2026",
+        "url": "https://data.queridodiario.ok.org.br/5208707/2026-12-04/e1767b90228d881660cd28c532892745195bda39.pdf"
+      },
+      {
+        "label": "Prefeitura de Goiânia: portal oficial",
+        "url": "https://www.goiania.go.gov.br"
+      }
+    ]
   }
 ]

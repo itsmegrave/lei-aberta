@@ -1168,5 +1168,83 @@
         "url": "https://www.goiania.go.gov.br"
       }
     ]
+  },
+  {
+    "id": "municipal-5208707-lei-11752-2026",
+    "level": "municipal",
+    "jurisdiction": "Goiânia (GO)",
+    "type": "lei",
+    "number": "11.752",
+    "title": "Obriga a instalação de iluminação sustentável em todas as passarelas no município de…",
+    "summary": "Obriga a instalação de iluminação sustentável em todas as passarelas no município de Goiânia. O PODER LEGISLATIVO aprova e eu, PRESIDENTE DA CÂMARA MUNICIPAL DE GOIÂNIA, promulgo a seguinte lei:",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial de Goiânia nº 8917, 04/12/2026",
+        "url": "https://data.queridodiario.ok.org.br/5208707/2026-12-04/e1767b90228d881660cd28c532892745195bda39.pdf"
+      },
+      {
+        "label": "Prefeitura de Goiânia: portal oficial",
+        "url": "https://www.goiania.go.gov.br"
+      }
+    ]
+  },
+  {
+    "id": "municipal-5208707-lei-11753-2026",
+    "level": "municipal",
+    "jurisdiction": "Goiânia (GO)",
+    "type": "lei",
+    "number": "11.753",
+    "title": "Cria o Programa Municipal de Fomento e Difusão do Brincar",
+    "summary": "Cria o Programa Municipal de Fomento e Difusão do Brincar e dá outras providências. O PODER LEGISLATIVO aprova e eu, PRESIDENTE DA CÂMARA MUNICIPAL DE GOIÂNIA, promulgo a seguinte lei:",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial de Goiânia nº 8917, 04/12/2026",
+        "url": "https://data.queridodiario.ok.org.br/5208707/2026-12-04/e1767b90228d881660cd28c532892745195bda39.pdf"
+      },
+      {
+        "label": "Prefeitura de Goiânia: portal oficial",
+        "url": "https://www.goiania.go.gov.br"
+      }
+    ]
+  },
+  {
+    "id": "municipal-5208707-lei-11754-2026",
+    "level": "municipal",
+    "jurisdiction": "Goiânia (GO)",
+    "type": "lei",
+    "number": "11.754",
+    "title": "Dispõe sobre a isonomia salarial remuneratória entre mulheres e homens para o exercício…",
+    "summary": "Dispõe sobre a isonomia salarial remuneratória entre mulheres e homens para o exercício de mesma função, a ser aplicada a todo trabalho de igual valor, prestado no município de Goiânia/GO (artigo 7° da CF/88 e artigo 5° da CLT). O PODER LEGISLATIVO aprova e eu, PRESIDENTE DA CÂMARA MUNICIPAL DE GOIÂNIA, promulgo a seguinte lei:",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial de Goiânia nº 8917, 04/12/2026",
+        "url": "https://data.queridodiario.ok.org.br/5208707/2026-12-04/e1767b90228d881660cd28c532892745195bda39.pdf"
+      },
+      {
+        "label": "Prefeitura de Goiânia: portal oficial",
+        "url": "https://www.goiania.go.gov.br"
+      }
+    ]
   }
 ]
