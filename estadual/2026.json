@@ -34189,6 +34189,1375 @@
     "bill": "Projeto de Lei Ordinária nº 459 de 2026"
   },
   {
+    "id": "estadual-am-lei-8603-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.603",
+    "title": "Institui a Semana de Valorização do Conselheiro Tutelar",
+    "summary": "Institui a Semana de Valorização do Conselheiro Tutelar.",
+    "year": 2026,
+    "presentedAt": "2022-02-02",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15246"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15246/8603.pdf"
+      }
+    ],
+    "signedAt": "2026-11-25",
+    "bill": "Projeto de Lei Ordinária nº 22 de 2022"
+  },
+  {
+    "id": "estadual-am-lei-8604-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.604",
+    "title": "Declara como de Utilidade Pública a Associação Esportiva Cultural e Social Filhos e…",
+    "summary": "Declara como de Utilidade Pública a Associação Esportiva Cultural e Social Filhos e Amigos de Humaita-am.",
+    "year": 2026,
+    "presentedAt": "2026-06-02",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Rozenha",
+        "kind": "state-deputy",
+        "party": "PSD",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PSD"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15247"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15247/8604.pdf"
+      }
+    ],
+    "signedAt": "2026-11-25",
+    "bill": "Projeto de Lei Ordinária nº 348 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8605-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.605",
+    "title": "Dispõe sobre os serviços comerciais de hotel para animais domésticos de pequeno a grande…",
+    "summary": "Dispõe sobre os serviços comerciais de hotel para animais domésticos de pequeno a grande porte no Estado.",
+    "year": 2026,
+    "presentedAt": "2023-12-05",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15248"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15248/8605.pdf"
+      }
+    ],
+    "signedAt": "2026-11-25",
+    "bill": "Projeto de Lei Ordinária nº 1181 de 2023"
+  },
+  {
+    "id": "estadual-am-lei-8606-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.606",
+    "title": "Altera, na forma que especifica, a Lei Ordinária nº 6.120, de 26 de dezembro de 2022…",
+    "summary": "Altera, na forma que especifica, a Lei Ordinária nº 6.120, de 26 de dezembro de 2022, que: “INSTITUI a “Semana de Conscientização sobre o controle populacional animal”, no âmbito do estado do Amazonas e dá outras providências.”.",
+    "year": 2026,
+    "presentedAt": "2025-08-05",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15249"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15249/8606.pdf"
+      }
+    ],
+    "signedAt": "2026-11-25",
+    "bill": "Projeto de Lei Ordinária nº 640 de 2025"
+  },
+  {
+    "id": "estadual-am-lei-8607-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.607",
+    "title": "Proíbe a utilização de animais para desenvolvimento experimento e teste de produtos de…",
+    "summary": "Proíbe a utilização de animais para desenvolvimento experimento e teste de produtos de limpeza no Estado.",
+    "year": 2026,
+    "presentedAt": "2021-12-14",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15250"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15250/8607.pdf"
+      }
+    ],
+    "signedAt": "2026-11-25",
+    "bill": "Projeto de Lei Ordinária nº 721 de 2021"
+  },
+  {
+    "id": "estadual-am-lei-8608-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.608",
+    "title": "Obriga a disponibilização de interpretação em Língua Brasileira de Sinais (Libras) nos…",
+    "summary": "Obriga a disponibilização de interpretação em Língua Brasileira de Sinais (Libras) nos cursos online fornecidos e/ou subsidiados no Estado do Amazonas.",
+    "year": 2026,
+    "presentedAt": "2025-02-04",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15251"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15251/8608.pdf"
+      }
+    ],
+    "signedAt": "2026-11-25",
+    "bill": "Projeto de Lei Ordinária nº 17 de 2025"
+  },
+  {
+    "id": "estadual-am-lei-8609-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.609",
+    "title": "Dispõe sobre a criação do programa de proteção e atendimento à pessoa idosa “Patrulha da…",
+    "summary": "Dispõe sobre a criação do programa de proteção e atendimento à pessoa idosa “Patrulha da Pessoa Idosa” no âmbito do Estado do Amazonas e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2025-09-16",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dr. George Lins",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15252"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15252/8609.pdf"
+      }
+    ],
+    "signedAt": "2026-11-25",
+    "bill": "Projeto de Lei Ordinária nº 812 de 2025"
+  },
+  {
+    "id": "estadual-am-lei-8610-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.610",
+    "title": "Dispõe sobre a divulgação de banners digitais de pessoas desaparecidas em telões e meios…",
+    "summary": "Dispõe sobre a divulgação de banners digitais de pessoas desaparecidas em telões e meios congêneres, antes do início de jogos de futebol, eventos esportivos oficiais, shows e eventos culturais, no âmbito do Estado do Amazonas, sob a denominação ‘Olhares que Salvam’.",
+    "year": 2026,
+    "presentedAt": "2025-11-12",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Mayra Dias",
+        "kind": "state-deputy",
+        "party": "AVANTE",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "AVANTE"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15253"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15253/8610.pdf"
+      }
+    ],
+    "signedAt": "2026-11-25",
+    "bill": "Projeto de Lei Ordinária nº 991 de 2025"
+  },
+  {
+    "id": "estadual-am-lei-8611-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.611",
+    "title": "Dispõe sobre a realização de exame clínico/ortopédico para diagnóstico do Pé Torto…",
+    "summary": "Dispõe sobre a realização de exame clínico/ortopédico para diagnóstico do Pé Torto Congênito (PTC) em recém-nascidos.",
+    "year": 2026,
+    "presentedAt": "2023-06-21",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15254"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15254/8611.pdf"
+      }
+    ],
+    "signedAt": "2026-11-25",
+    "bill": "Projeto de Lei Ordinária nº 593 de 2023"
+  },
+  {
+    "id": "estadual-am-lei-8612-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.612",
+    "title": "Dispõe sobre o Prêmio “Conselheiro Amigo da Criança e do Adolescente” aos profissionais…",
+    "summary": "Dispõe sobre o Prêmio “Conselheiro Amigo da Criança e do Adolescente” aos profissionais da socioeducação que atuam no combate ao abuso e exploração sexual.",
+    "year": 2026,
+    "presentedAt": "2021-09-22",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15255"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15255/8612.pdf"
+      }
+    ],
+    "signedAt": "2026-11-26",
+    "bill": "Projeto de Lei Ordinária nº 449 de 2021"
+  },
+  {
+    "id": "estadual-am-lei-8613-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.613",
+    "title": "Altera, na forma que especifica, a Lei nº 6.179, de 3 de janeiro de 2023 que: “PROÍBE a…",
+    "summary": "Altera, na forma que especifica, a Lei nº 6.179, de 3 de janeiro de 2023 que: “PROÍBE a celebração de contratos ou posse em cargo público de pessoas condenadas por crime de maus-tratos aos animais.”.",
+    "year": 2026,
+    "presentedAt": "2023-02-07",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15256"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15256/8613.pdf"
+      }
+    ],
+    "signedAt": "2026-11-26",
+    "bill": "Projeto de Lei Ordinária nº 27 de 2023"
+  },
+  {
+    "id": "estadual-am-lei-8614-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.614",
+    "title": "Altera a Lei nº 6.670, de 22 de dezembro de 2023, que “INSTITUI o Código de Direito e…",
+    "summary": "Altera a Lei nº 6.670, de 22 de dezembro de 2023, que “INSTITUI o Código de Direito e Bem-Estar Animal do Amazonas.” (Esporotricose: Tratamento, Notificação e Campanha permanente)",
+    "year": 2026,
+    "presentedAt": "2024-11-12",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15258"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15258/8614.pdf"
+      }
+    ],
+    "signedAt": "2026-11-26",
+    "bill": "Projeto de Lei Ordinária nº 730 de 2024"
+  },
+  {
+    "id": "estadual-am-lei-8615-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.615",
+    "title": "Altera a Lei nº 409, de 12 de julho de 2017, que “DISPÕE sobre o transporte de animais…",
+    "summary": "Altera a Lei nº 409, de 12 de julho de 2017, que “DISPÕE sobre o transporte de animais domésticos no serviço rodoviário intermunicipal de transporte coletivo de passageiros no Estado do Amazonas.”.",
+    "year": 2026,
+    "presentedAt": "2023-05-16",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15259"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15259/8615.pdf"
+      }
+    ],
+    "signedAt": "2026-11-26",
+    "bill": "Projeto de Lei Ordinária nº 481 de 2023"
+  },
+  {
+    "id": "estadual-am-lei-8616-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.616",
+    "title": "Altera a Lei nº 6.670, de 22 de dezembro de 2023, que “INSTITUI o Código de Direito e…",
+    "summary": "Altera a Lei nº 6.670, de 22 de dezembro de 2023, que “INSTITUI o Código de Direito e Bem-Estar Animal do Amazonas\" (Prática do C.E.D, capturar-esterilizar-devolver, em animais domésticos).",
+    "year": 2026,
+    "presentedAt": "2024-02-06",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15260"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15260/8616.pdf"
+      }
+    ],
+    "signedAt": "2026-11-26",
+    "bill": "Projeto de Lei Ordinária nº 40 de 2024"
+  },
+  {
+    "id": "estadual-am-lei-8617-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.617",
+    "title": "Dispõe sobre os critérios e parâmetros de funcionamento de estabelecimentos de comércio…",
+    "summary": "Dispõe sobre os critérios e parâmetros de funcionamento de estabelecimentos de comércio de alimentos autosserviço com sistema pet friendly.",
+    "year": 2026,
+    "presentedAt": "2023-12-14",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15261"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15261/8617.pdf"
+      }
+    ],
+    "signedAt": "2026-11-26",
+    "bill": "Projeto de Lei Ordinária nº 1318 de 2023"
+  },
+  {
+    "id": "estadual-am-lei-8618-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.618",
+    "title": "Dispõe sobre o acesso prioritário ao tratamento clínico e cirúrgico para mulheres…",
+    "summary": "Dispõe sobre o acesso prioritário ao tratamento clínico e cirúrgico para mulheres diagnosticadas com adenomiose profunda.",
+    "year": 2026,
+    "presentedAt": "2025-02-18",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dra. Mayara Pinheiro",
+        "kind": "state-deputy",
+        "party": "REPUBLICANOS",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "REPUBLICANOS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15262"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15262/8618.pdf"
+      }
+    ],
+    "signedAt": "2026-11-26",
+    "bill": "Projeto de Lei Ordinária nº 137 de 2025"
+  },
+  {
+    "id": "estadual-am-lei-8619-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.619",
+    "title": "Institui diretrizes para a elaboração da Política Estadual de Proteção dos Animais de…",
+    "summary": "Institui diretrizes para a elaboração da Política Estadual de Proteção dos Animais de Água Doce durante o Período de Estiagem.",
+    "year": 2026,
+    "presentedAt": "2025-08-05",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15263"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15263/8619.pdf"
+      }
+    ],
+    "signedAt": "2026-11-26",
+    "bill": "Projeto de Lei Ordinária nº 643 de 2025"
+  },
+  {
+    "id": "estadual-am-lei-8620-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.620",
+    "title": "Dispõe sobre a acessibilidade nas quadras esportivas em estabelecimentos de ensino público",
+    "summary": "Dispõe sobre a acessibilidade nas quadras esportivas em estabelecimentos de ensino público.",
+    "year": 2026,
+    "presentedAt": "2022-02-02",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15264"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15264/8620.pdf"
+      }
+    ],
+    "signedAt": "2026-11-26",
+    "bill": "Projeto de Lei Ordinária nº 12 de 2022"
+  },
+  {
+    "id": "estadual-am-lei-8621-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.621",
+    "title": "Dispõe sobre a obrigatoriedade de consulta à ficha criminal dos motoristas por empresas…",
+    "summary": "Dispõe sobre a obrigatoriedade de consulta à ficha criminal dos motoristas por empresas de aplicativos de transporte como forma de proteção das mulheres.",
+    "year": 2026,
+    "presentedAt": "2025-03-20",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Mayra Dias",
+        "kind": "state-deputy",
+        "party": "AVANTE",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "AVANTE"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15265"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15265/8621.pdf"
+      }
+    ],
+    "signedAt": "2026-11-26",
+    "bill": "Projeto de Lei Ordinária nº 224 de 2025"
+  },
+  {
+    "id": "estadual-am-lei-8622-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.622",
+    "title": "Proíbe a discriminação contra portador do HIV e pessoa com AIDS nos órgãos e entidades da…",
+    "summary": "Proíbe a discriminação contra portador do HIV e pessoa com AIDS nos órgãos e entidades da administração direta e indireta.",
+    "year": 2026,
+    "presentedAt": "2021-11-30",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15266"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15266/8622.pdf"
+      }
+    ],
+    "signedAt": "2026-11-26",
+    "bill": "Projeto de Lei Ordinária nº 655 de 2021"
+  },
+  {
+    "id": "estadual-am-lei-8623-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.623",
+    "title": "Institui a reserva de vagas a estudantes de escolas públicas nos cursos técnicos…",
+    "summary": "Institui a reserva de vagas a estudantes de escolas públicas nos cursos técnicos ofertados por instituições públicas de educação profissional e tecnológica do estado do amazonas.",
+    "year": 2026,
+    "presentedAt": "2020-02-11",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15267"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15267/8623.pdf"
+      }
+    ],
+    "signedAt": "2026-11-27",
+    "bill": "Projeto de Lei Ordinária nº 8 de 2020"
+  },
+  {
+    "id": "estadual-am-lei-8624-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.624",
+    "title": "Dispõe sobre a utilização de cartazes nas unidades de vigilância em zoonoses, nas…",
+    "summary": "Dispõe sobre a utilização de cartazes nas unidades de vigilância em zoonoses, nas clínicas veterinárias, nos Pet Shops e em outros estabelecimentos assemelhados, informando aos clientes os riscos e orientações da doença da esporotricose.",
+    "year": 2026,
+    "presentedAt": "2021-02-09",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15268"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15268/8624.pdf"
+      }
+    ],
+    "signedAt": "2026-11-27",
+    "bill": "Projeto de Lei Ordinária nº 32 de 2021"
+  },
+  {
+    "id": "estadual-am-lei-8625-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.625",
+    "title": "Institui a Campanha de Conscientização sobre alergia alimentar em animais domésticos",
+    "summary": "Institui a Campanha de Conscientização sobre alergia alimentar em animais domésticos.",
+    "year": 2026,
+    "presentedAt": "2022-10-27",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15269"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15269/8625.pdf"
+      }
+    ],
+    "signedAt": "2026-11-27",
+    "bill": "Projeto de Lei Ordinária nº 451 de 2022"
+  },
+  {
+    "id": "estadual-am-lei-8626-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.626",
+    "title": "Institui o Dia Estadual do Livro Infantil",
+    "summary": "Institui o Dia Estadual do Livro Infantil.",
+    "year": 2026,
+    "presentedAt": "2025-04-15",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15270"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15270/8626.pdf"
+      }
+    ],
+    "signedAt": "2026-11-27",
+    "bill": "Projeto de Lei Ordinária nº 349 de 2025"
+  },
+  {
+    "id": "estadual-am-lei-8627-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.627",
+    "title": "Dispõe sobre o monitoramento integrado e a análise de risco de violência contra a mulher…",
+    "summary": "Dispõe sobre o monitoramento integrado e a análise de risco de violência contra a mulher no Estado do Amazonas e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-02-24",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Alessandra Campêlo",
+        "kind": "state-deputy",
+        "party": "PODE",
+        "uf": "AM"
+      },
+      {
+        "name": "Comandante Dan",
+        "kind": "state-deputy",
+        "party": "PODE",
+        "uf": "AM"
+      },
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      },
+      {
+        "name": "Mayra Dias",
+        "kind": "state-deputy",
+        "party": "AVANTE",
+        "uf": "AM"
+      },
+      {
+        "name": "Sinésio Campos",
+        "kind": "state-deputy",
+        "party": "PT",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "AVANTE",
+      "PODE",
+      "PT",
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15271"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15271/8627.pdf"
+      }
+    ],
+    "signedAt": "2026-11-27",
+    "bill": "Projeto de Lei Ordinária nº 84 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8628-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.628",
+    "title": "Declara a Utilidade Pública da Fundação de Apoio e Desenvolvimento Cientifico e…",
+    "summary": "Declara a Utilidade Pública da Fundação de Apoio e Desenvolvimento Cientifico e Tecnológico do Amazonas – FADECT-AM.",
+    "year": 2026,
+    "presentedAt": "2026-06-16",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Mayra Dias",
+        "kind": "state-deputy",
+        "party": "PSD",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PSD"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15272"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15272/8628.pdf"
+      }
+    ],
+    "signedAt": "2026-11-27",
+    "bill": "Projeto de Lei Ordinária nº 380 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8629-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.629",
+    "title": "Concede o Título de Cidadão Amazonense ao senhor Eurico de Angelo Tavares",
+    "summary": "Concede o Título de Cidadão Amazonense ao senhor Eurico de Angelo Tavares.",
+    "year": 2026,
+    "presentedAt": "2026-10-20",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dr. Gomes",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15273"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15273/8629.pdf"
+      }
+    ],
+    "signedAt": "2026-11-27",
+    "bill": "Projeto de Lei Ordinária nº 597 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8630-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.630",
+    "title": "Concede o Título de Cidadã do Amazonas à Doutora Christianne Corrêa Bento da Silva…",
+    "summary": "Concede o Título de Cidadã do Amazonas à Doutora Christianne Corrêa Bento da Silva, Promotora de Justiça do Ministério Público do Estado do Amazonas.",
+    "year": 2026,
+    "presentedAt": "2026-10-13",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Comandante Dan",
+        "kind": "state-deputy",
+        "party": "REPUBLICANOS",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "REPUBLICANOS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15274"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15274/8630.pdf"
+      }
+    ],
+    "signedAt": "2026-11-27",
+    "bill": "Projeto de Lei Ordinária nº 590 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8631-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.631",
+    "title": "Concede o Título de Cidadão Amazonense ao senhor Luiz Otávio da Silva",
+    "summary": "Concede o Título de Cidadão Amazonense ao senhor Luiz Otávio da Silva.",
+    "year": 2026,
+    "presentedAt": "2026-10-20",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dr. Gomes",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15275"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15275/8631.pdf"
+      }
+    ],
+    "signedAt": "2026-11-30",
+    "bill": "Projeto de Lei Ordinária nº 596 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8632-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.632",
+    "title": "Dispõe sobre o uso do nome afetivo nos cadastros das instituições escolares, de saúde…",
+    "summary": "Dispõe sobre o uso do nome afetivo nos cadastros das instituições escolares, de saúde, cultura e lazer para crianças e adolescentes que estejam sob guarda provisória concedida em regular processo de adoção.",
+    "year": 2026,
+    "presentedAt": "2019-10-02",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15276"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15276/8632.pdf"
+      }
+    ],
+    "signedAt": "2026-11-30",
+    "bill": "Projeto de Lei Ordinária nº 631 de 2019"
+  },
+  {
+    "id": "estadual-am-lei-8633-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.633",
+    "title": "Cria o Dia Estadual de Conscientização sobre a Síndrome do Intestino Curto – SIC",
+    "summary": "Cria o Dia Estadual de Conscientização sobre a Síndrome do Intestino Curto – SIC.",
+    "year": 2026,
+    "presentedAt": "2024-02-06",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15277"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15277/8633.pdf"
+      }
+    ],
+    "signedAt": "2026-11-30",
+    "bill": "Projeto de Lei Ordinária nº 27 de 2024"
+  },
+  {
+    "id": "estadual-am-lei-8634-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.634",
+    "title": "Altera, na forma que especifica, a Lei Ordinária n° 7.883, de 17 de novembro de 2025…",
+    "summary": "Altera, na forma que especifica, a Lei Ordinária n° 7.883, de 17 de novembro de 2025, “Estabelece diretrizes para a arborização das vias públicas estaduais, visando à preservação ambiental, à melhoria da qualidade de vida e ao embelezamento urbano.”",
+    "year": 2026,
+    "presentedAt": "2026-02-10",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Carlinhos Bessa",
+        "kind": "state-deputy",
+        "party": "PV",
+        "uf": "AM"
+      },
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PV",
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15278"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15278/8634.pdf"
+      }
+    ],
+    "signedAt": "2026-11-30",
+    "bill": "Projeto de Lei Ordinária nº 64 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8635-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.635",
+    "title": "Cria a Lei de Proteção a Animais Policiais ou Militares, para coibir a violência contra…",
+    "summary": "Cria a Lei de Proteção a Animais Policiais ou Militares, para coibir a violência contra animais a serviço de corporação policiais ou militares do Estado do Amazonas",
+    "year": 2026,
+    "presentedAt": "2025-08-05",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15279"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15279/8635.pdf"
+      }
+    ],
+    "signedAt": "2026-11-30",
+    "bill": "Projeto de Lei Ordinária nº 634 de 2025"
+  },
+  {
+    "id": "estadual-am-lei-8636-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.636",
+    "title": "Assegura à mulher o direito de obter informações sobre antecedentes policiais de pessoa…",
+    "summary": "Assegura à mulher o direito de obter informações sobre antecedentes policiais de pessoa com quem mantenha ou pretenda manter vínculo afetivo, como medida de prevenção à violência doméstica e familiar, no âmbito do estado do amazonas.",
+    "year": 2026,
+    "presentedAt": "2026-02-24",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Alessandra Campêlo",
+        "kind": "state-deputy",
+        "party": "PODE",
+        "uf": "AM"
+      },
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      },
+      {
+        "name": "Mayra Dias",
+        "kind": "state-deputy",
+        "party": "AVANTE",
+        "uf": "AM"
+      },
+      {
+        "name": "Sinésio Campos",
+        "kind": "state-deputy",
+        "party": "PT",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "AVANTE",
+      "PODE",
+      "PT",
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15280"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15280/8636.pdf"
+      }
+    ],
+    "signedAt": "2026-11-30",
+    "bill": "Projeto de Lei Ordinária nº 85 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8637-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.637",
+    "title": "Dispõe sobre medidas administrativas preventivas voltadas à proteção de mulheres…",
+    "summary": "Dispõe sobre medidas administrativas preventivas voltadas à proteção de mulheres motoristas de transporte por aplicativo, no âmbito do Estado do Amazonas, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-02-10",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adjuto Afonso",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      },
+      {
+        "name": "Joana Darc",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      },
+      {
+        "name": "Mayra Dias",
+        "kind": "state-deputy",
+        "party": "AVANTE",
+        "uf": "AM"
+      },
+      {
+        "name": "Thiago Abrahim",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "AVANTE",
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15281"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15281/8637.pdf"
+      }
+    ],
+    "signedAt": "2026-11-30",
+    "bill": "Projeto de Lei Ordinária nº 60 de 2026"
+  },
+  {
     "id": "estadual-am-lei-complementar-282-2026",
     "level": "estadual",
     "jurisdiction": "Amazonas",
