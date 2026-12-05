@@ -12296,6 +12296,139 @@
     ]
   },
   {
+    "id": "federal-lei-15564-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.564",
+    "title": "Lei nº 15.564/2026",
+    "summary": "Institui o Dia Nacional da Música Instrumental Hermeto Pascoal.",
+    "year": 2026,
+    "signedAt": "2026-12-03",
+    "presentedAt": "2025-10-01",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Laura Carneiro",
+        "kind": "deputy",
+        "party": "PSD",
+        "uf": "RJ"
+      }
+    ],
+    "parties": [
+      "PSD"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 4906/2025",
+    "sources": [
+      {
+        "label": "Lei nº 15.564/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-03;15564"
+      },
+      {
+        "label": "PL 4906/2025 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174756"
+      },
+      {
+        "label": "PL 4906/2025 na Câmara",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2566520"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15565-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.565",
+    "title": "Lei nº 15.565/2026",
+    "summary": "Altera o art. 67 da Lei nº 15.421, de 1º de junho de 2026, para dispor sobre o ajuste dos calendários escolares em razão da realização da Copa do Mundo Feminina da FIFA 2027, observadas as normas gerais de organização da educação básica.",
+    "year": 2026,
+    "signedAt": "2026-12-03",
+    "presentedAt": "2026-07-06",
+    "status": "sancionada",
+    "areas": [
+      "educacao"
+    ],
+    "authors": [
+      {
+        "name": "Any Ortiz",
+        "kind": "deputy",
+        "party": "PP",
+        "uf": "RS"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 3481/2026",
+    "sources": [
+      {
+        "label": "Lei nº 15.565/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-03;15565"
+      },
+      {
+        "label": "PL 3481/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175679"
+      },
+      {
+        "label": "PL 3481/2026 na Câmara",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2637279"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15566-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.566",
+    "title": "Lei nº 15.566/2026",
+    "summary": "Altera a Lei nº 11.265, de 3 de janeiro de 2006, para proibir a comercialização e a oferta de mamadeiras, bicos e chupetas que contenham bisfenol-A (4,4'-isopropilidenodifenol) em sua composição.",
+    "year": 2026,
+    "signedAt": "2026-12-03",
+    "presentedAt": "2010-06-01",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Jorge Afonso Argello",
+        "kind": "senator",
+        "party": "PTB",
+        "uf": "DF"
+      }
+    ],
+    "parties": [
+      "PTB"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PLS 159/2010",
+    "sources": [
+      {
+        "label": "Lei nº 15.566/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-03;15566"
+      },
+      {
+        "label": "PLS 159/2010 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/97119"
+      }
+    ]
+  },
+  {
     "id": "federal-mp-1333-2026",
     "level": "federal",
     "jurisdiction": "Brasil",
@@ -15189,6 +15322,86 @@
       {
         "label": "MPV 1403/2026 no Senado",
         "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176650"
+      }
+    ]
+  },
+  {
+    "id": "federal-mp-1404-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "medida-provisoria",
+    "number": "1.404",
+    "title": "Medida Provisória nº 1.404/2026",
+    "summary": "Autoriza a União a destinar recursos para disponibilizar linhas de financiamento reembolsável aos prestadores de serviços aéreos regulares e altera a Lei nº 11.371, de 28 de novembro de 2006, para dispor sobre a redução da alíquota do imposto sobre a renda retido na fonte - IRRF incidente sobre as operações que menciona.",
+    "year": 2026,
+    "signedAt": "2026-12-03",
+    "presentedAt": "2026-12-03",
+    "status": "em-tramitacao",
+    "areas": [
+      "economia"
+    ],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": null
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "sources": [
+      {
+        "label": "Medida Provisória nº 1.404/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-12-03;1404"
+      },
+      {
+        "label": "MPV 1404/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176731"
+      }
+    ]
+  },
+  {
+    "id": "federal-mp-1405-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "medida-provisoria",
+    "number": "1.405",
+    "title": "Medida Provisória nº 1.405/2026",
+    "summary": "Altera a Lei nº 14.600, de 19 de junho de 2023, para criar o Ministério da Segurança Pública e transformar o Ministério da Justiça e Segurança Pública em Ministério da Justiça; a Lei nº 9.883, de 7 de dezembro de 1999, para integrar a Agência Brasileira de Inteligência ao Ministério da Justiça; a Lei nº 7.560, de 19 de dezembro de 1986, para dispor sobre o Fundo Nacional Antidrogas; a Lei nº 11.343, de 23 de agosto de 2006, para dispor sobre o Sistema Nacional de Políticas Públicas sobre Drogas; a Lei nº 9.008, de 21 de março de 1995, para dispor sobre o Conselho Federal Gestor do Fundo de Defesa de Direitos Difusos; a Lei nº 13.756, de 12 de dezembro de 2018, para dispor sobre o Fundo Nacional de Segurança Pública; a Lei nº 11.473, de 10 de maio de 2007, para dispor sobre a cooperação federativa em segurança pública; a Lei Complementar nº 79, de 7 de janeiro de 1994, para dispor sobre o Fundo Penitenciário Nacional; e dá outras providências.",
+    "year": 2026,
+    "signedAt": "2026-12-03",
+    "presentedAt": "2026-12-03",
+    "status": "em-tramitacao",
+    "areas": [
+      "seguranca"
+    ],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": null
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "sources": [
+      {
+        "label": "Medida Provisória nº 1.405/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-12-03;1405"
+      },
+      {
+        "label": "MPV 1405/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176732"
       }
     ]
   }

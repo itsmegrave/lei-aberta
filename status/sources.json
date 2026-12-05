@@ -151,10 +151,10 @@
   },
   "camara": {
     "status": "active",
-    "records": 2306,
+    "records": 2308,
     "since": 1988,
-    "lastRun": "2026-12-04T15:13:58Z",
-    "lastSuccess": "2026-12-04T15:13:58Z"
+    "lastRun": "2026-12-05T15:52:28Z",
+    "lastSuccess": "2026-12-05T15:52:28Z"
   },
   "dou": {
     "status": "failing",
@@ -172,9 +172,9 @@
   },
   "senado": {
     "status": "active",
-    "records": 11722,
+    "records": 11727,
     "since": 1988,
-    "lastRun": "2026-12-04T15:13:58Z",
-    "lastSuccess": "2026-12-04T15:13:58Z"
+    "lastRun": "2026-12-05T15:52:28Z",
+    "lastSuccess": "2026-12-05T15:52:28Z"
   }
 }
