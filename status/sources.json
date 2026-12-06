@@ -153,8 +153,8 @@
     "status": "active",
     "records": 2308,
     "since": 1988,
-    "lastRun": "2026-12-05T15:52:28Z",
-    "lastSuccess": "2026-12-05T15:52:28Z"
+    "lastRun": "2026-12-06T15:53:53Z",
+    "lastSuccess": "2026-12-06T15:53:53Z"
   },
   "dou": {
     "status": "failing",
@@ -174,7 +174,7 @@
     "status": "active",
     "records": 11727,
     "since": 1988,
-    "lastRun": "2026-12-05T15:52:28Z",
-    "lastSuccess": "2026-12-05T15:52:28Z"
+    "lastRun": "2026-12-06T15:53:53Z",
+    "lastSuccess": "2026-12-06T15:53:53Z"
   }
 }
