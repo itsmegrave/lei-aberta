@@ -160,15 +160,15 @@
     "status": "failing",
     "records": 35,
     "since": null,
-    "lastRun": "2026-12-05T15:51:39Z",
+    "lastRun": "2026-12-06T15:52:27Z",
     "lastSuccess": "2026-11-26T17:19:06Z"
   },
   "querido-diario": {
     "status": "active",
     "records": 52,
     "since": null,
-    "lastRun": "2026-12-05T15:51:39Z",
-    "lastSuccess": "2026-12-05T15:51:39Z"
+    "lastRun": "2026-12-06T15:52:27Z",
+    "lastSuccess": "2026-12-06T15:52:27Z"
   },
   "senado": {
     "status": "active",
