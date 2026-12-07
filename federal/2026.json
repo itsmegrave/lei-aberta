@@ -665,6 +665,61 @@
     "bill": "PLP 299/2026"
   },
   {
+    "id": "federal-lc-240-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei-complementar",
+    "number": "240",
+    "title": "Lei Complementar nº 240/2026",
+    "summary": "Altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), para vedar a limitação de empenho e movimentação financeira das despesas relativas ao Fundo de Universalização dos Serviços de Telecomunicações (Fust), e a Lei nº 9.998, de 17 de agosto de 2000, para os fins que especifica.",
+    "year": 2026,
+    "signedAt": "2026-12-04",
+    "presentedAt": "2025-11-03",
+    "status": "sancionada",
+    "areas": [
+      "tecnologia",
+      "economia"
+    ],
+    "authors": [
+      {
+        "name": "Juscelino Filho",
+        "kind": "deputy",
+        "party": "UNIÃO",
+        "uf": "MA"
+      },
+      {
+        "name": "Luisa Canziani",
+        "kind": "deputy",
+        "party": "PSD",
+        "uf": "PR"
+      }
+    ],
+    "parties": [
+      "UNIÃO",
+      "PSD"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PLP 230/2025",
+    "sources": [
+      {
+        "label": "Lei Complementar nº 240/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:2026-12-04;240"
+      },
+      {
+        "label": "PLP 230/2025 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175647"
+      },
+      {
+        "label": "PLP 230/2025 na Câmara",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2580259"
+      }
+    ]
+  },
+  {
     "id": "federal-lei-15322-2026",
     "level": "federal",
     "jurisdiction": "Brasil",
@@ -12429,6 +12484,317 @@
     ]
   },
   {
+    "id": "federal-lei-15567-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.567",
+    "title": "Lei nº 15.567/2026",
+    "summary": "Abre crédito extraordinário em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 360.000.000,00 (trezentos e sessenta milhões de reais), para o fim que especifica.",
+    "year": 2026,
+    "signedAt": "2026-12-04",
+    "presentedAt": "2026-08-13",
+    "status": "sancionada",
+    "areas": [
+      "administracao-publica"
+    ],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": null
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "MPV 1383/2026",
+    "sources": [
+      {
+        "label": "Lei nº 15.567/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-04;15567"
+      },
+      {
+        "label": "MPV 1383/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175449"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15568-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.568",
+    "title": "Lei nº 15.568/2026",
+    "summary": "Abre crédito extraordinário em favor do Ministério do Desenvolvimento Agrário e Agricultura Familiar e do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome, no valor de R$ 924.985.960,00 (novecentos e vinte e quatro milhões novecentos e oitenta e cinco mil novecentos e sessenta reais), para os fins que especifica.",
+    "year": 2026,
+    "signedAt": "2026-12-04",
+    "presentedAt": "2026-08-13",
+    "status": "sancionada",
+    "areas": [
+      "assistencia-social",
+      "administracao-publica",
+      "economia"
+    ],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": null
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "MPV 1384/2026",
+    "sources": [
+      {
+        "label": "Lei nº 15.568/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-04;15568"
+      },
+      {
+        "label": "MPV 1384/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175455"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15569-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.569",
+    "title": "Lei nº 15.569/2026",
+    "summary": "Abre crédito extraordinário em favor de Encargos Financeiros da União, no valor de R$ 6.494.296.446,00 (seis bilhões quatrocentos e noventa e quatro milhões duzentos e noventa e seis mil quatrocentos e quarenta e seis reais), para o fim que especifica.",
+    "year": 2026,
+    "signedAt": "2026-12-04",
+    "presentedAt": "2026-10-21",
+    "status": "sancionada",
+    "areas": [
+      "administracao-publica",
+      "economia"
+    ],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": null
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "MPV 1397/2026",
+    "sources": [
+      {
+        "label": "Lei nº 15.569/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-04;15569"
+      },
+      {
+        "label": "MPV 1397/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176004"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15570-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.570",
+    "title": "Lei nº 15.570/2026",
+    "summary": "Dispõe sobre o compartilhamento de infraestrutura física aérea de titularidade de concessionárias ou permissionárias de serviços públicos de distribuição de energia elétrica com prestadoras de serviços de telecomunicações; e altera as Leis nºs 9.427, de 26 de dezembro de 1996, 9.472, de 16 de julho de 1997, e 14.947, de 2 de agosto de 2024.",
+    "year": 2026,
+    "signedAt": "2026-12-04",
+    "presentedAt": "2019-05-29",
+    "status": "sancionada",
+    "areas": [
+      "tecnologia"
+    ],
+    "authors": [
+      {
+        "name": "Weverton",
+        "kind": "senator",
+        "party": "PDT",
+        "uf": "MA"
+      }
+    ],
+    "parties": [
+      "PDT"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 3220/2019",
+    "sources": [
+      {
+        "label": "Lei nº 15.570/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-04;15570"
+      },
+      {
+        "label": "PL 3220/2019 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/137047"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15571-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.571",
+    "title": "Lei nº 15.571/2026",
+    "summary": "Institui o Dia Nacional do Autocuidado; e altera a Lei nº 8.080, de 19 de setembro de 1990 (Lei Orgânica da Saúde), para prever o estímulo ao autocuidado responsável no âmbito do Sistema Único de Saúde (SUS).",
+    "year": 2026,
+    "signedAt": "2026-12-04",
+    "presentedAt": "2019-05-22",
+    "status": "sancionada",
+    "areas": [
+      "saude"
+    ],
+    "authors": [
+      {
+        "name": "Juninho do Pneu",
+        "kind": "deputy",
+        "party": "DEM",
+        "uf": "RJ"
+      }
+    ],
+    "parties": [
+      "DEM"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 3099/2019",
+    "sources": [
+      {
+        "label": "Lei nº 15.571/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-04;15571"
+      },
+      {
+        "label": "PL 3099/2019 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/170101"
+      },
+      {
+        "label": "PL 3099/2019 na Câmara",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2204495"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15572-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.572",
+    "title": "Lei nº 15.572/2026",
+    "summary": "Dispõe sobre os requisitos essenciais relativos aos implantes cirúrgicos; e estabelece a notificação compulsória das falhas detectadas em implantes.",
+    "year": 2026,
+    "signedAt": "2026-12-04",
+    "presentedAt": "2015-10-29",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Eduardo Barbosa",
+        "kind": "deputy",
+        "party": "PSDB",
+        "uf": "MG"
+      },
+      {
+        "name": "Laura Carneiro",
+        "kind": "deputy",
+        "party": "PMDB",
+        "uf": "RJ"
+      }
+    ],
+    "parties": [
+      "PSDB",
+      "PMDB"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 3483/2015",
+    "sources": [
+      {
+        "label": "Lei nº 15.572/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-04;15572"
+      },
+      {
+        "label": "PL 6683/2025 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172286"
+      },
+      {
+        "label": "PL 3483/2015 na Câmara",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2026111"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15573-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.573",
+    "title": "Lei nº 15.573/2026",
+    "summary": "Altera a Lei nº 8.080, de 19 de setembro de 1990 (Lei Orgânica da Saúde), para determinar que o abastecimento de medicamentos e de produtos para a saúde nos entes da Federação seja controlado por meio de sistema integrado de acompanhamento em tempo real do consumo e do estoque.",
+    "year": 2026,
+    "signedAt": "2026-12-04",
+    "presentedAt": "2021-05-25",
+    "status": "sancionada",
+    "areas": [
+      "saude"
+    ],
+    "authors": [
+      {
+        "name": "Jayme Campos",
+        "kind": "senator",
+        "party": "DEM",
+        "uf": "MT"
+      }
+    ],
+    "parties": [
+      "DEM"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 1932/2021",
+    "sources": [
+      {
+        "label": "Lei nº 15.573/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-04;15573"
+      },
+      {
+        "label": "PL 1932/2021 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/148567"
+      }
+    ]
+  },
+  {
     "id": "federal-mp-1333-2026",
     "level": "federal",
     "jurisdiction": "Brasil",
@@ -14489,7 +14855,8 @@
       }
     ],
     "number": "1.383",
-    "signedAt": "2026-08-12"
+    "signedAt": "2026-08-12",
+    "convertedInto": "federal-lei-15567-2026"
   },
   {
     "id": "federal-mp-1384-2026",
@@ -14531,7 +14898,8 @@
       }
     ],
     "number": "1.384",
-    "signedAt": "2026-08-12"
+    "signedAt": "2026-08-12",
+    "convertedInto": "federal-lei-15568-2026"
   },
   {
     "id": "federal-mp-1385-2026",
@@ -15071,7 +15439,8 @@
       }
     ],
     "number": "1.397",
-    "signedAt": "2026-10-20"
+    "signedAt": "2026-10-20",
+    "convertedInto": "federal-lei-15569-2026"
   },
   {
     "id": "federal-mp-1398-2026",
