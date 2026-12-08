@@ -18,12 +18,12 @@
     "lastSuccessAt": "2026-12-07T20:55:26.321Z"
   },
   "crawlers/federal/run.ts": {
-    "id": "47906973252-1-crawlers/federal/run.ts",
+    "id": "48136138646-1-crawlers/federal/run.ts",
     "crawler": "crawlers/federal/run.ts",
-    "status": "success",
-    "startedAt": "2026-12-07T20:04:08.113Z",
-    "finishedAt": "2026-12-07T20:04:28.876Z",
-    "runUrl": "https://github.com/itsmegrave/lei-aberta/actions/runs/47906973252",
+    "status": "running",
+    "startedAt": "2026-12-08T18:56:41.903Z",
+    "finishedAt": null,
+    "runUrl": "https://github.com/itsmegrave/lei-aberta/actions/runs/48136138646",
     "lastSuccessAt": "2026-12-07T20:04:28.876Z"
   },
   "crawlers/municipal/run.ts": {
