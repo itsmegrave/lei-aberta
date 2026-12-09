@@ -64801,6 +64801,300 @@
     "bill": "Projeto de Lei Ordinária nº 253 de 2023"
   },
   {
+    "id": "estadual-pi-lei-9141-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei",
+    "number": "9.141",
+    "title": "Reconhece a Utilidade Pública da Associação de Famílias Atípicas de Piripiri/PI - AFAPI",
+    "summary": "Reconhece a Utilidade Pública da Associação de Famílias Atípicas de Piripiri/PI - AFAPI.",
+    "year": 2026,
+    "presentedAt": "2026-06-23",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Franzé Silva",
+        "kind": "state-deputy",
+        "party": "PT",
+        "uf": "PI"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7257"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7257/sei_0027800983_lei_9141.pdf"
+      }
+    ],
+    "signedAt": "2026-12-02",
+    "bill": "Projeto de Lei Ordinária nº 137 de 2026"
+  },
+  {
+    "id": "estadual-pi-lei-9144-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei",
+    "number": "9.144",
+    "title": "Reconhece a utilidade pública da Associação Hospital Mirocles Veras",
+    "summary": "Reconhece a utilidade pública da Associação Hospital Mirocles Veras.",
+    "year": 2026,
+    "presentedAt": "2026-10-14",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Wilson  Brandão",
+        "kind": "state-deputy",
+        "party": "PP",
+        "uf": "PI"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7259"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7259/sei_0027819793_lei_9144.pdf"
+      }
+    ],
+    "signedAt": "2026-12-03",
+    "bill": "Projeto de Lei Ordinária nº 178 de 2026"
+  },
+  {
+    "id": "estadual-pi-lei-9146-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei",
+    "number": "9.146",
+    "title": "Reconhece a utilidade pública estadual da \"Associação Comunidade Campos Verde\", em…",
+    "summary": "Reconhece a utilidade pública estadual da \"Associação Comunidade Campos Verde\", em Parnaíba – PI.",
+    "year": 2026,
+    "presentedAt": "2026-09-02",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dr Hélio",
+        "kind": "state-deputy",
+        "party": "MDB",
+        "uf": "PI"
+      }
+    ],
+    "parties": [
+      "MDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7261"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7261/sei_0027831078_lei_9146.pdf"
+      }
+    ],
+    "signedAt": "2026-12-03",
+    "bill": "Projeto de Lei Ordinária nº 167 de 2026"
+  },
+  {
+    "id": "estadual-pi-lei-9147-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei",
+    "number": "9.147",
+    "title": "Institui o Roteiro Piauiense de Cicloturismo \"Piauí no Pedal\"",
+    "summary": "Institui o Roteiro Piauiense de Cicloturismo \"Piauí no Pedal\".",
+    "year": 2026,
+    "presentedAt": "2026-05-20",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Flávio Júnior",
+        "kind": "state-deputy",
+        "party": "PT",
+        "uf": "PI"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7254"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7254/sei_0027832823_lei_9147.pdf"
+      }
+    ],
+    "signedAt": "2026-12-03",
+    "bill": "Projeto de Lei Ordinária nº 97 de 2026"
+  },
+  {
+    "id": "estadual-pi-lei-9148-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei",
+    "number": "9.148",
+    "title": "Institui a Semana Estadual de Valorização do Profissional de Educação Física no Estado do…",
+    "summary": "Institui a Semana Estadual de Valorização do Profissional de Educação Física no Estado do Piauí.",
+    "year": 2026,
+    "presentedAt": "2026-09-02",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "João Mádison",
+        "kind": "state-deputy",
+        "party": "MDB",
+        "uf": "PI"
+      }
+    ],
+    "parties": [
+      "MDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7258"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7258/sei_0027835417_lei_9148.pdf"
+      }
+    ],
+    "signedAt": "2026-12-03",
+    "bill": "Projeto de Lei Ordinária nº 171 de 2026"
+  },
+  {
+    "id": "estadual-pi-lei-9149-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei",
+    "number": "9.149",
+    "title": "Institui o Dia Estadual de Observação de Aves, incluindo-o no Calendário Oficial de…",
+    "summary": "Institui o Dia Estadual de Observação de Aves, incluindo-o no Calendário Oficial de Eventos do Estado do Piauí e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2025-10-29",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Francisco Limma",
+        "kind": "state-deputy",
+        "party": "PT",
+        "uf": "PI"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7256"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7256/sei_0027839035_lei_9149.pdf"
+      }
+    ],
+    "signedAt": "2026-12-03",
+    "bill": "Projeto de Lei Ordinária nº 305 de 2025"
+  },
+  {
+    "id": "estadual-pi-lei-9150-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei",
+    "number": "9.150",
+    "title": "Altera a Lei n° 9.015, de 24 de junho de 2026, que reconhece de utilidade pública a…",
+    "summary": "Altera a Lei n° 9.015, de 24 de junho de 2026, que reconhece de utilidade pública a Sociedade Comunitária Habit Piracuruquense - SOCOHAPI.",
+    "year": 2026,
+    "presentedAt": "2026-08-17",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Flávio Júnior",
+        "kind": "state-deputy",
+        "party": "PT",
+        "uf": "PI"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7255"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7255/sei_0027847783_lei_9150.pdf"
+      }
+    ],
+    "signedAt": "2026-12-03",
+    "bill": "Projeto de Lei Ordinária nº 159 de 2026"
+  },
+  {
+    "id": "estadual-pi-lei-9151-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei",
+    "number": "9.151",
+    "title": "Dispõe sobre a reorganização administrativa do Poder Executivo do Estado do Piauí e…",
+    "summary": "Dispõe sobre a reorganização administrativa do Poder Executivo do Estado do Piauí e altera as Leis n° 7.884, de 8 de dezembro de 2022, n° 7.049, de 16 de outubro de 2017, n° 5.318, de 24 de julho de 2003, n° 4.524, de 17 de dezembro de 1992, n° 9.027, de 1° de julho de 2026, e n° 7.990, de 3 de março de 2023.",
+    "year": 2026,
+    "presentedAt": "2026-11-25",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Governo do Estado do Piauí",
+        "kind": "executive",
+        "party": null,
+        "uf": "PI"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7260"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7260/sei_0027842698_lei_9151.pdf"
+      }
+    ],
+    "signedAt": "2026-12-04",
+    "bill": "Projeto de Lei Ordinária do Governo nº 90 de 2026"
+  },
+  {
     "id": "estadual-pi-lei-complementar-332-2026",
     "level": "estadual",
     "jurisdiction": "Piauí",
