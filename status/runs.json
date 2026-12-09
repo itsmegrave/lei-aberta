@@ -29,9 +29,9 @@
   "crawlers/municipal/run.ts": {
     "id": "48156606015-1-crawlers/municipal/run.ts",
     "crawler": "crawlers/municipal/run.ts",
-    "status": "running",
+    "status": "cancelled",
     "startedAt": "2026-12-08T20:41:30.975Z",
-    "finishedAt": null,
+    "finishedAt": "2026-12-09T02:21:34.477Z",
     "runUrl": "https://github.com/itsmegrave/lei-aberta/actions/runs/48156606015",
     "lastSuccessAt": null
   }
