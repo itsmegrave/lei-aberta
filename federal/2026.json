@@ -720,6 +720,81 @@
     ]
   },
   {
+    "id": "federal-lc-241-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei-complementar",
+    "number": "241",
+    "title": "Lei Complementar nº 241/2026",
+    "summary": "Dispõe sobre o acesso da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) às informações fiscais dos agentes regulados para fins de fiscalização e regulação do setor.",
+    "year": 2026,
+    "signedAt": "2026-12-07",
+    "presentedAt": "2025-05-06",
+    "status": "sancionada",
+    "areas": [
+      "economia"
+    ],
+    "authors": [
+      {
+        "name": "Alceu Moreira",
+        "kind": "deputy",
+        "party": "MDB",
+        "uf": "RS"
+      },
+      {
+        "name": "Arnaldo Jardim",
+        "kind": "deputy",
+        "party": "CIDADANIA",
+        "uf": "SP"
+      },
+      {
+        "name": "Flávio Nogueira",
+        "kind": "deputy",
+        "party": "PT",
+        "uf": "PI"
+      },
+      {
+        "name": "Pedro Lupion",
+        "kind": "deputy",
+        "party": "PP",
+        "uf": "PR"
+      },
+      {
+        "name": "Zé Vitor",
+        "kind": "deputy",
+        "party": "PL",
+        "uf": "MG"
+      }
+    ],
+    "parties": [
+      "MDB",
+      "CIDADANIA",
+      "PT",
+      "PP",
+      "PL"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PLP 109/2025",
+    "sources": [
+      {
+        "label": "Lei Complementar nº 241/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:2026-12-07;241"
+      },
+      {
+        "label": "PLP 109/2025 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173581"
+      },
+      {
+        "label": "PLP 109/2025 na Câmara",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2503998"
+      }
+    ]
+  },
+  {
     "id": "federal-lei-15322-2026",
     "level": "federal",
     "jurisdiction": "Brasil",
@@ -12795,6 +12870,178 @@
     ]
   },
   {
+    "id": "federal-lei-15574-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.574",
+    "title": "Lei nº 15.574/2026",
+    "summary": "Altera a Lei nº 9.393, de 19 de dezembro de 1996, para considerar como efetivamente utilizada a área dos imóveis rurais que estejam comprovadamente situados em área de ocorrência de calamidade pública da qual resulte frustração de safras ou destruição de pastagens, para efeitos de Imposto sobre a Propriedade Territorial Rural (ITR).",
+    "year": 2026,
+    "signedAt": "2026-12-07",
+    "presentedAt": "2010-03-23",
+    "status": "sancionada",
+    "areas": [
+      "economia"
+    ],
+    "authors": [
+      {
+        "name": "Antonio Carlos Valadares",
+        "kind": "senator",
+        "party": "PSB",
+        "uf": "SE"
+      }
+    ],
+    "parties": [
+      "PSB"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PLS 72/2010",
+    "sources": [
+      {
+        "label": "Lei nº 15.574/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-07;15574"
+      },
+      {
+        "label": "PLS 72/2010 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/96030"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15575-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.575",
+    "title": "Lei nº 15.575/2026",
+    "summary": "Dispõe sobre as condições de trabalho de mulheres com diagnóstico, em tratamento ou em período de espera de remissão de câncer de mama e institui o Programa Empresa Rosa e o Selo Rosa.",
+    "year": 2026,
+    "signedAt": "2026-12-07",
+    "presentedAt": "2023-11-21",
+    "status": "sancionada",
+    "areas": [
+      "direitos-humanos",
+      "economia"
+    ],
+    "authors": [
+      {
+        "name": "Maria Rosas",
+        "kind": "deputy",
+        "party": "REPUBLICANOS",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "REPUBLICANOS"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 5608/2023",
+    "sources": [
+      {
+        "label": "Lei nº 15.575/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-07;15575"
+      },
+      {
+        "label": "PL 5608/2023 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/162645"
+      },
+      {
+        "label": "PL 5608/2023 na Câmara",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2405120"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15576-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.576",
+    "title": "Lei nº 15.576/2026",
+    "summary": "Altera a Lei nº 15.473, de 22 de julho de 2026, para ampliar o limite de recursos destinados às linhas de financiamento e estabelecer regras para a sua aplicação.",
+    "year": 2026,
+    "signedAt": "2026-12-07",
+    "presentedAt": "2026-07-22",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": null
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "MPV 1379/2026",
+    "sources": [
+      {
+        "label": "Lei nº 15.576/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-07;15576"
+      },
+      {
+        "label": "MPV 1379/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175261"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15577-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.577",
+    "title": "Lei nº 15.577/2026",
+    "summary": "Autoriza a criação de linhas de crédito para composição de dívidas para liquidação ou amortização de operações de crédito rural e de Cédulas de Produto Rural (CPR); autoriza a participação da União em fundo garantidor destinado à cobertura de operações de crédito rural contratadas por produtores rurais afetados por eventos climáticos adversos; e revoga a Medida Provisória nº 1.376, de 15 de julho de 2026.",
+    "year": 2026,
+    "signedAt": "2026-12-07",
+    "presentedAt": "2026-07-15",
+    "status": "sancionada",
+    "areas": [
+      "meio-ambiente",
+      "economia"
+    ],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": null
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "MPV 1376/2026",
+    "sources": [
+      {
+        "label": "Lei nº 15.577/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-07;15577"
+      },
+      {
+        "label": "MPV 1376/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175190"
+      }
+    ]
+  },
+  {
     "id": "federal-mp-1333-2026",
     "level": "federal",
     "jurisdiction": "Brasil",
@@ -15453,32 +15700,32 @@
     "summary": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 300.000.000,00, para o fim que especifica.",
     "year": 2026,
     "presentedAt": "2026-10-20",
-    "status": "em-tramitacao",
+    "status": "convertida",
     "areas": [
       "administracao-publica"
     ],
     "authors": [
       {
-        "uf": null,
-        "kind": "executive",
         "name": "Poder Executivo",
-        "party": null
+        "kind": "executive",
+        "party": null,
+        "uf": null
       }
     ],
     "parties": [],
     "executive": {
       "name": "Luiz Inácio Lula da Silva",
-      "party": "PT",
-      "office": "Presidente"
+      "office": "Presidente",
+      "party": "PT"
     },
     "sources": [
       {
-        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-10-20;1398",
-        "label": "Medida Provisória nº 1.398/2026 (texto oficial)"
+        "label": "Medida Provisória nº 1.398/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-10-20;1398"
       },
       {
-        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176006",
-        "label": "MPV 1398/2026 no Senado"
+        "label": "MPV 1398/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176006"
       },
       {
         "url": "https://www.in.gov.br/web/dou/-/medida-provisoria-n-1.398-de-20-de-outubro-de-2026-739387932",
