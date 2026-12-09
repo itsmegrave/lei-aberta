@@ -936,6 +936,84 @@
     ]
   },
   {
+    "id": "municipal-5002704-lei-7715-2026",
+    "level": "municipal",
+    "jurisdiction": "Campo Grande (MS)",
+    "type": "lei",
+    "number": "7.715",
+    "title": "Institui, no Município de Campo Grande - MS, o Protocolo Círculo do Cuidado, destinado ao…",
+    "summary": "Institui, no Município de Campo Grande - MS, o Protocolo Círculo do Cuidado, destinado ao acolhimento e à orientação de mulheres em situação de violência em estabelecimentos públicos e privados, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial de Campo Grande nº 8560, 07/12/2026",
+        "url": "https://data.queridodiario.ok.org.br/5002704/2026-12-07/76e3bdd7ed38e97cd93fa4cb53997d30e6fdd174.pdf"
+      },
+      {
+        "label": "Prefeitura de Campo Grande: portal oficial",
+        "url": "https://www.campogrande.ms.gov.br"
+      }
+    ]
+  },
+  {
+    "id": "municipal-5002704-lei-7716-2026",
+    "level": "municipal",
+    "jurisdiction": "Campo Grande (MS)",
+    "type": "lei",
+    "number": "7.716",
+    "title": "Dispõe sobre a valorização, a autonomia e o empoderamento da mulher do campo no âmbito do…",
+    "summary": "Dispõe sobre a valorização, a autonomia e o empoderamento da mulher do campo no âmbito do Município de Campo Grande - MS e dá outras providências.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial de Campo Grande nº 8560, 07/12/2026",
+        "url": "https://data.queridodiario.ok.org.br/5002704/2026-12-07/76e3bdd7ed38e97cd93fa4cb53997d30e6fdd174.pdf"
+      },
+      {
+        "label": "Prefeitura de Campo Grande: portal oficial",
+        "url": "https://www.campogrande.ms.gov.br"
+      }
+    ]
+  },
+  {
+    "id": "municipal-5002704-lei-7717-2026",
+    "level": "municipal",
+    "jurisdiction": "Campo Grande (MS)",
+    "type": "lei",
+    "number": "7.717",
+    "title": "Institui diretrizes para a promoção do acesso ao procedimento de micropigmentação…",
+    "summary": "Institui diretrizes para a promoção do acesso ao procedimento de micropigmentação paramédica do complexo aréolo-mamilar para mulheres submetidas à mastectomia no âmbito do Município de Campo Grande - MS e dá outras providências.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial de Campo Grande nº 8560, 07/12/2026",
+        "url": "https://data.queridodiario.ok.org.br/5002704/2026-12-07/76e3bdd7ed38e97cd93fa4cb53997d30e6fdd174.pdf"
+      },
+      {
+        "label": "Prefeitura de Campo Grande: portal oficial",
+        "url": "https://www.campogrande.ms.gov.br"
+      }
+    ]
+  },
+  {
     "id": "municipal-5208707-lc-392-2026",
     "level": "municipal",
     "jurisdiction": "Goiânia (GO)",
@@ -1240,6 +1318,58 @@
       {
         "label": "Diário Oficial de Goiânia nº 8917, 04/12/2026",
         "url": "https://data.queridodiario.ok.org.br/5208707/2026-12-04/e1767b90228d881660cd28c532892745195bda39.pdf"
+      },
+      {
+        "label": "Prefeitura de Goiânia: portal oficial",
+        "url": "https://www.goiania.go.gov.br"
+      }
+    ]
+  },
+  {
+    "id": "municipal-5208707-lei-11765-2026",
+    "level": "municipal",
+    "jurisdiction": "Goiânia (GO)",
+    "type": "lei",
+    "number": "11.765",
+    "title": "Inclui no Calendário Municipal Oficial de Eventos de Goiânia a Festa em Louvor a Nossa…",
+    "summary": "Inclui no Calendário Municipal Oficial de Eventos de Goiânia a Festa em Louvor a Nossa Senhora da Conceição.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial de Goiânia nº 8919, 08/12/2026",
+        "url": "https://data.queridodiario.ok.org.br/5208707/2026-12-08/c66e1de673734f3af61176e880305fe571b81640.pdf"
+      },
+      {
+        "label": "Prefeitura de Goiânia: portal oficial",
+        "url": "https://www.goiania.go.gov.br"
+      }
+    ]
+  },
+  {
+    "id": "municipal-5208707-lei-11766-2026",
+    "level": "municipal",
+    "jurisdiction": "Goiânia (GO)",
+    "type": "lei",
+    "number": "11.766",
+    "title": "Institui o Programa Goiânia – Biblioteca a Céu Aberto – BCA e estabelece diretrizes…",
+    "summary": "Institui o Programa Goiânia – Biblioteca a Céu Aberto – BCA e estabelece diretrizes gerais para o fomento à leitura e à ocupação qualificada de logradouros públicos com mobiliário literário.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial de Goiânia nº 8919, 08/12/2026",
+        "url": "https://data.queridodiario.ok.org.br/5208707/2026-12-08/c66e1de673734f3af61176e880305fe571b81640.pdf"
       },
       {
         "label": "Prefeitura de Goiânia: portal oficial",
