@@ -13042,6 +13042,196 @@
     ]
   },
   {
+    "id": "federal-lei-15578-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.578",
+    "title": "Lei nº 15.578/2026",
+    "summary": "Institui o mês de agosto como o Mês Nacional de Combate à Desigualdade Social e de Enfrentamento à Pobreza.",
+    "year": 2026,
+    "signedAt": "2026-12-09",
+    "presentedAt": "2023-08-21",
+    "status": "sancionada",
+    "areas": [
+      "assistencia-social"
+    ],
+    "authors": [
+      {
+        "name": "Guilherme Boulos",
+        "kind": "deputy",
+        "party": "PSOL",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSOL"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 4035/2023",
+    "sources": [
+      {
+        "label": "Lei nº 15.578/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-09;15578"
+      },
+      {
+        "label": "PL 4035/2023 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/169347"
+      },
+      {
+        "label": "PL 4035/2023 na Câmara",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2381043"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15579-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.579",
+    "title": "Lei nº 15.579/2026",
+    "summary": "Altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), para fixar em 20 (vinte) anos o prazo prescricional de pretensão de reparação civil das vítimas de crimes contra a dignidade sexual de crianças e adolescentes.",
+    "year": 2026,
+    "signedAt": "2026-12-09",
+    "presentedAt": "2021-11-26",
+    "status": "sancionada",
+    "areas": [
+      "direitos-humanos",
+      "seguranca"
+    ],
+    "authors": [
+      {
+        "name": "Fernanda Melchionna",
+        "kind": "deputy",
+        "party": "PSOL",
+        "uf": "RS"
+      },
+      {
+        "name": "Sâmia Bomfim",
+        "kind": "deputy",
+        "party": "PSOL",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSOL"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 4186/2021",
+    "sources": [
+      {
+        "label": "Lei nº 15.579/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-09;15579"
+      },
+      {
+        "label": "PL 4186/2021 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/161596"
+      },
+      {
+        "label": "PL 4186/2021 na Câmara",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2309048"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15580-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.580",
+    "title": "Lei nº 15.580/2026",
+    "summary": "Institui a Mobilização Nacional dos 21 Dias de Ativismo pelo Fim da Violência e do Racismo contra as Mulheres.",
+    "year": 2026,
+    "signedAt": "2026-12-09",
+    "presentedAt": "2025-12-08",
+    "status": "sancionada",
+    "areas": [
+      "direitos-humanos"
+    ],
+    "authors": [
+      {
+        "name": "Ana Paula Lima",
+        "kind": "deputy",
+        "party": "PT",
+        "uf": "SC"
+      },
+      {
+        "name": "Daniela do Waguinho",
+        "kind": "deputy",
+        "party": "UNIÃO",
+        "uf": "RJ"
+      },
+      {
+        "name": "Jandira Feghali",
+        "kind": "deputy",
+        "party": "PCdoB",
+        "uf": "RJ"
+      },
+      {
+        "name": "Laura Carneiro",
+        "kind": "deputy",
+        "party": "PSD",
+        "uf": "RJ"
+      },
+      {
+        "name": "Lídice da Mata",
+        "kind": "deputy",
+        "party": "PSB",
+        "uf": "BA"
+      },
+      {
+        "name": "Maria Arraes",
+        "kind": "deputy",
+        "party": "SOLIDARIEDADE",
+        "uf": "PE"
+      },
+      {
+        "name": "Professora Luciene Cavalcante",
+        "kind": "deputy",
+        "party": "PSOL",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT",
+      "UNIÃO",
+      "PCdoB",
+      "PSD",
+      "PSB",
+      "SOLIDARIEDADE",
+      "PSOL"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 6222/2025",
+    "sources": [
+      {
+        "label": "Lei nº 15.580/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-09;15580"
+      },
+      {
+        "label": "PL 6222/2025 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173216"
+      },
+      {
+        "label": "PL 6222/2025 na Câmara",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2593723"
+      }
+    ]
+  },
+  {
     "id": "federal-mp-1333-2026",
     "level": "federal",
     "jurisdiction": "Brasil",
@@ -16020,6 +16210,46 @@
       {
         "label": "MPV 1405/2026 no Senado",
         "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176732"
+      }
+    ]
+  },
+  {
+    "id": "federal-mp-1406-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "medida-provisoria",
+    "number": "1.406",
+    "title": "Medida Provisória nº 1.406/2026",
+    "summary": "Abre crédito extraordinário, em favor do Ministério de Minas e Energia, no valor de R$ 15.400.000.000,00, para o fim que especifica.",
+    "year": 2026,
+    "signedAt": "2026-12-09",
+    "presentedAt": "2026-12-09",
+    "status": "em-tramitacao",
+    "areas": [
+      "administracao-publica"
+    ],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": null
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "sources": [
+      {
+        "label": "Medida Provisória nº 1.406/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-12-09;1406"
+      },
+      {
+        "label": "MPV 1406/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176917"
       }
     ]
   }
