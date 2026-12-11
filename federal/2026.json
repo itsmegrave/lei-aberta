@@ -13922,32 +13922,32 @@
     "summary": "Altera a Lei nº 11.977, de 7 de julho de 2009, para aprimorar o Fundo Garantidor da Habitação Popular.",
     "year": 2026,
     "presentedAt": "2026-04-15",
-    "status": "em-tramitacao",
+    "status": "perdeu-eficacia",
     "areas": [
       "urbanismo"
     ],
     "authors": [
       {
-        "uf": null,
-        "kind": "executive",
         "name": "Poder Executivo",
-        "party": null
+        "kind": "executive",
+        "party": null,
+        "uf": null
       }
     ],
     "parties": [],
     "executive": {
       "name": "Luiz Inácio Lula da Silva",
-      "party": "PT",
-      "office": "Presidente"
+      "office": "Presidente",
+      "party": "PT"
     },
     "sources": [
       {
-        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-04-15;1350",
-        "label": "Medida Provisória nº 1.350/2026 (texto oficial)"
+        "label": "Medida Provisória nº 1.350/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-04-15;1350"
       },
       {
-        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173672",
-        "label": "MPV 1350/2026 no Senado"
+        "label": "MPV 1350/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173672"
       }
     ],
     "number": "1.350",
@@ -15349,7 +15349,7 @@
     "summary": "Abre crédito extraordinário, em favor do Ministério das Cidades e de Encargos Financeiros da União, no valor de R$ 3.500.000.000,00, para os fins que especifica.",
     "year": 2026,
     "presentedAt": "2026-08-12",
-    "status": "em-tramitacao",
+    "status": "perdeu-eficacia",
     "areas": [
       "administracao-publica",
       "urbanismo",
@@ -15357,26 +15357,26 @@
     ],
     "authors": [
       {
-        "uf": null,
-        "kind": "executive",
         "name": "Poder Executivo",
-        "party": null
+        "kind": "executive",
+        "party": null,
+        "uf": null
       }
     ],
     "parties": [],
     "executive": {
       "name": "Luiz Inácio Lula da Silva",
-      "party": "PT",
-      "office": "Presidente"
+      "office": "Presidente",
+      "party": "PT"
     },
     "sources": [
       {
-        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-08-12;1385",
-        "label": "Medida Provisória nº 1.385/2026 (texto oficial)"
+        "label": "Medida Provisória nº 1.385/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-08-12;1385"
       },
       {
-        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175457",
-        "label": "MPV 1385/2026 no Senado"
+        "label": "MPV 1385/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175457"
       }
     ],
     "number": "1.385",
@@ -16250,6 +16250,44 @@
       {
         "label": "MPV 1406/2026 no Senado",
         "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176917"
+      }
+    ]
+  },
+  {
+    "id": "federal-mp-1407-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "medida-provisoria",
+    "number": "1.407",
+    "title": "Medida Provisória nº 1.407/2026",
+    "summary": "Altera a Lei nº 13.756, de 12 de dezembro de 2018, para ampliar a participação das entidades esportivas no produto da arrecadação da loteria de prognósticos numéricos e destinar parcela dessa arrecadação à Agência Brasileira de Promoção Internacional do Turismo.",
+    "year": 2026,
+    "signedAt": "2026-12-10",
+    "presentedAt": "2026-12-10",
+    "status": "em-tramitacao",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": null
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "sources": [
+      {
+        "label": "Medida Provisória nº 1.407/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-12-10;1407"
+      },
+      {
+        "label": "MPV 1407/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176942"
       }
     ]
   }
