@@ -57691,6 +57691,43 @@
     "bill": "Projeto de Lei Ordinária nº 4692 de 2025"
   },
   {
+    "id": "estadual-pb-lei-14785-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.785",
+    "title": "Estende os benefícios da Lei nº 12.781/2023 aos Pais Solo no Estado da Paraíba",
+    "summary": "Estende os benefícios da Lei nº 12.781/2023 aos Pais Solo no Estado da Paraíba e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2025-10-20",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Francisca Motta",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19345"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2026/19345/lei_14.785.pdf"
+      }
+    ],
+    "signedAt": "2026-12-09",
+    "bill": "Projeto de Lei Ordinária nº 5512 de 2025"
+  },
+  {
     "id": "estadual-pb-lei-complementar-219-2026",
     "level": "estadual",
     "jurisdiction": "Paraíba",
@@ -64838,6 +64875,43 @@
     "bill": "Projeto de Lei Ordinária nº 137 de 2026"
   },
   {
+    "id": "estadual-pi-lei-9142-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei",
+    "number": "9.142",
+    "title": "Reconhece de utilidade pública estadual a Associação Filantrópica Betel, com sede no…",
+    "summary": "Reconhece de utilidade pública estadual a Associação Filantrópica Betel, com sede no município de Teresina, Estado do Piauí.",
+    "year": 2026,
+    "presentedAt": "2026-09-02",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Georgiano Neto",
+        "kind": "state-deputy",
+        "party": "PSD",
+        "uf": "PI"
+      }
+    ],
+    "parties": [
+      "PSD"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7264"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7264/sei_0027805873_lei_9142.pdf"
+      }
+    ],
+    "signedAt": "2026-12-02",
+    "bill": "Projeto de Lei Ordinária nº 168 de 2026"
+  },
+  {
     "id": "estadual-pi-lei-9144-2026",
     "level": "estadual",
     "jurisdiction": "Piauí",
@@ -65095,6 +65169,43 @@
     "bill": "Projeto de Lei Ordinária do Governo nº 90 de 2026"
   },
   {
+    "id": "estadual-pi-lei-9152-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei",
+    "number": "9.152",
+    "title": "Reconhece como de Utilidade Pública do Instituto de Pesca e Aquicultura Mulheres das…",
+    "summary": "Reconhece como de Utilidade Pública do Instituto de Pesca e Aquicultura Mulheres das Águas - IPAMA.",
+    "year": 2026,
+    "presentedAt": "2026-07-08",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Francisco Limma",
+        "kind": "state-deputy",
+        "party": "PT",
+        "uf": "PI"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7263"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7263/sei_0027855260_lei_9152.pdf"
+      }
+    ],
+    "signedAt": "2026-12-04",
+    "bill": "Projeto de Lei Ordinária nº 147 de 2026"
+  },
+  {
     "id": "estadual-pi-lei-complementar-332-2026",
     "level": "estadual",
     "jurisdiction": "Piauí",
@@ -65303,6 +65414,41 @@
     "number": "338",
     "signedAt": "2026-08-04",
     "bill": "Projeto de Lei Complementar nº 7 de 2026"
+  },
+  {
+    "id": "estadual-pi-lei-complementar-341-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei-complementar",
+    "number": "341",
+    "title": "Altera a Lei Complementar Estadual n° 230, de 29 de novembro de 2017, para criação de 1…",
+    "summary": "Altera a Lei Complementar Estadual n° 230, de 29 de novembro de 2017, para criação de 1 (um) cargo de Contador, no Quadro de Pessoal do Tribunal de Justiça do Estado do Piauí, a partir da extinção de 1 (um) cargo vago de Analista Administrativo, ambos pertencentes à carreira de Analista Judiciário.",
+    "year": 2026,
+    "presentedAt": "2026-08-04",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Tribunal de Justiça do Estado do Piauí",
+        "kind": "other-power",
+        "party": null,
+        "uf": "PI"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7262"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7262/sei_0027860323_lei_complementar_341.pdf"
+      }
+    ],
+    "signedAt": "2026-12-04",
+    "bill": "Projeto de Lei Complementar nº 9 de 2026"
   },
   {
     "id": "estadual-ro-emenda-constitucional-179-2026",
