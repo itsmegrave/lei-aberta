@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "files": [
     {
       "level": "estadual",
@@ -227,7 +227,7 @@
       "level": "estadual",
       "year": 2026,
       "path": "estadual/2026.json",
-      "count": 2344
+      "count": 2379
     },
     {
       "level": "federal",

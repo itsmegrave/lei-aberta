@@ -12482,6 +12482,41 @@
     "bill": "Proposta de Emenda à Constituição do Estado nº 7 de 2026"
   },
   {
+    "id": "estadual-am-emenda-constitucional-145-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "emenda-constitucional",
+    "number": "145",
+    "title": "Altera o art. 63 do Ato das Disposições Constitucionais Transitórias da Constituição do…",
+    "summary": "Altera o art. 63 do Ato das Disposições Constitucionais Transitórias da Constituição do Estado do Amazonas para dispor, em caráter excepcional e temporário, sobre remanejamento de recursos do Fundo de Apoio às Micro e Pequenas Empresas e ao Desenvolvimento Social de Estado do Amazonas - FMPES, na forma que especifica.",
+    "year": 2026,
+    "presentedAt": "2026-06-02",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": "AM"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15290"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15290/145.pdf"
+      }
+    ],
+    "signedAt": "2026-11-27",
+    "bill": "Proposta de Emenda à Constituição do Estado nº 5 de 2026"
+  },
+  {
     "id": "estadual-am-lei-7969-2026",
     "level": "estadual",
     "jurisdiction": "Amazonas",
@@ -34603,6 +34638,43 @@
     "bill": "Projeto de Lei Ordinária nº 593 de 2026"
   },
   {
+    "id": "estadual-am-lei-8592-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.592",
+    "title": "Estabelece Diretrizes Estaduais de Referência para Dimensionamento do Efetivo de…",
+    "summary": "Estabelece Diretrizes Estaduais de Referência para Dimensionamento do Efetivo de Segurança Pública no Estado do Amazonas, abrangendo as corporações da Polícia Militar, Corpo de Bombeiros Militar, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2025-11-04",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Comandante Dan",
+        "kind": "state-deputy",
+        "party": "PODE",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PODE"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15282"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15282/8592.pdf"
+      }
+    ],
+    "signedAt": "2026-11-27",
+    "bill": "Projeto de Lei Ordinária nº 944 de 2025"
+  },
+  {
     "id": "estadual-am-lei-8593-2026",
     "level": "estadual",
     "jurisdiction": "Amazonas",
@@ -34712,6 +34784,265 @@
     ],
     "signedAt": "2026-11-24",
     "bill": "Projeto de Lei Ordinária nº 459 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8596-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.596",
+    "title": "Institui o Canal Estadual de Apoio Jurídico e Denúncias para Profissionais de Saúde",
+    "summary": "Institui o Canal Estadual de Apoio Jurídico e Denúncias para Profissionais de Saúde.",
+    "year": 2026,
+    "presentedAt": "2025-12-10",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dra. Mayara Pinheiro",
+        "kind": "state-deputy",
+        "party": "REPUBLICANOS",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "REPUBLICANOS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15283"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15283/8596.pdf"
+      }
+    ],
+    "signedAt": "2026-11-27",
+    "bill": "Projeto de Lei Ordinária nº 1070 de 2025"
+  },
+  {
+    "id": "estadual-am-lei-8597-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.597",
+    "title": "Institui, no âmbito do Estado do Amazonas, a Estratégia Estadual para a criação…",
+    "summary": "Institui, no âmbito do Estado do Amazonas, a Estratégia Estadual para a criação, reconhecimento jurídico e valoração dos repositórios comunitários de conhecimentos tradicionais e saberes locais como Ativos Imateriais Comunitários.",
+    "year": 2026,
+    "presentedAt": "2025-11-04",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adjuto Afonso",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15284"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15284/8597.pdf"
+      }
+    ],
+    "signedAt": "2026-11-27",
+    "bill": "Projeto de Lei Ordinária nº 926 de 2025"
+  },
+  {
+    "id": "estadual-am-lei-8598-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.598",
+    "title": "Declara como Patrimônio Cultural e Imaterial do Estado do Amazonas a “Corrida da…",
+    "summary": "Declara como Patrimônio Cultural e Imaterial do Estado do Amazonas a “Corrida da Infantaria”, promovida anualmente pelo Exército Brasileiro no Estado do Amazonas.",
+    "year": 2026,
+    "presentedAt": "2026-06-09",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Débora Menezes",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15285"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15285/8598.pdf"
+      }
+    ],
+    "signedAt": "2026-11-27",
+    "bill": "Projeto de Lei Ordinária nº 362 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8599-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.599",
+    "title": "Declara como Patrimônio Cultural de Natureza Imaterial e Material do Estado do Amazonas o…",
+    "summary": "Declara como Patrimônio Cultural de Natureza Imaterial e Material do Estado do Amazonas o Centro de Instrução de Guerra na Selva (CIGS).",
+    "year": 2026,
+    "presentedAt": "2026-06-10",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Comandante Dan",
+        "kind": "state-deputy",
+        "party": "REPUBLICANOS",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "REPUBLICANOS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15286"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15286/8599.pdf"
+      }
+    ],
+    "signedAt": "2026-11-27",
+    "bill": "Projeto de Lei Ordinária nº 369 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8600-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.600",
+    "title": "Declara como Patrimônio Cultural de Natureza Imaterial do Estado do Amazonas o Festejo do…",
+    "summary": "Declara como Patrimônio Cultural de Natureza Imaterial do Estado do Amazonas o Festejo do Divino Espírito Santo do Município de Novo Airão.",
+    "year": 2026,
+    "presentedAt": "2026-06-22",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dr. George Lins",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15287"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15287/8600.pdf"
+      }
+    ],
+    "signedAt": "2026-11-27",
+    "bill": "Projeto de Lei Ordinária nº 416 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8601-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.601",
+    "title": "Declara o Movimento Escoteiro como Patrimônio Cultural de Natureza Imaterial do Estado do…",
+    "summary": "Declara o Movimento Escoteiro como Patrimônio Cultural de Natureza Imaterial do Estado do Amazonas.",
+    "year": 2026,
+    "presentedAt": "2026-06-22",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Comandante Dan",
+        "kind": "state-deputy",
+        "party": "REPUBLICANOS",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "REPUBLICANOS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15288"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15288/8601.pdf"
+      }
+    ],
+    "signedAt": "2026-11-27",
+    "bill": "Projeto de Lei Ordinária nº 420 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8602-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.602",
+    "title": "Declara os instrumentos sagrados dos povos indígenas e das comunidades de terreiro…",
+    "summary": "Declara os instrumentos sagrados dos povos indígenas e das comunidades de terreiro patrimônio cultural de natureza imaterial do Estado do Amazonas, institui regime especial de proteção aos seus suportes materiais, estabelece diretrizes para sua salvaguarda e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-08-12",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Sinésio Campos",
+        "kind": "state-deputy",
+        "party": "PT",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15289"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15289/8602.pdf"
+      }
+    ],
+    "signedAt": "2026-11-27",
+    "bill": "Projeto de Lei Ordinária nº 495 de 2026"
   },
   {
     "id": "estadual-am-lei-8603-2026",
@@ -36083,6 +36414,339 @@
     "bill": "Projeto de Lei Ordinária nº 60 de 2026"
   },
   {
+    "id": "estadual-am-lei-8638-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.638",
+    "title": "Institui, no âmbito do Estado do Amazonas, a Semana Estadual do Pescador e da Pescadora…",
+    "summary": "Institui, no âmbito do Estado do Amazonas, a Semana Estadual do Pescador e da Pescadora, a ser comemorada na penúltima semana do mês de junho, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-05-05",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Comandante Dan",
+        "kind": "state-deputy",
+        "party": "REPUBLICANOS",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "REPUBLICANOS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15299"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15299/8638.pdf"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 283 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8639-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.639",
+    "title": "Declara Utilidade Pública a Associação das Parteiras Tradicionais do Estado do Amazonas…",
+    "summary": "Declara Utilidade Pública a Associação das Parteiras Tradicionais do Estado do Amazonas Algodão Roxo – APTAM.",
+    "year": 2026,
+    "presentedAt": "2026-06-23",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Sinésio Campos",
+        "kind": "state-deputy",
+        "party": "PT",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15300"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15300/8639.pdf"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 437 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8640-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.640",
+    "title": "Declara Utilidade Pública a Associação de Catadores Filhos (as) de Guadalupe do Município…",
+    "summary": "Declara Utilidade Pública a Associação de Catadores Filhos (as) de Guadalupe do Município de Manaus – ASCAFIGUAMA.",
+    "year": 2026,
+    "presentedAt": "2026-05-20",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Sinésio Campos",
+        "kind": "state-deputy",
+        "party": "PT",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15301"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15301/8640.pdf"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 323 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8641-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.641",
+    "title": "Concede o Título de Cidadão do Amazonas ao Senhor Gustavo Picanço Feitoza",
+    "summary": "Concede o Título de Cidadão do Amazonas ao Senhor Gustavo Picanço Feitoza.",
+    "year": 2026,
+    "presentedAt": "2026-10-28",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adjuto Afonso",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15302"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15302/8641.pdf"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 613 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8642-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.642",
+    "title": "Inclui o aniversário do município de Boca do Acre no Calendário Oficial de Eventos do…",
+    "summary": "Inclui o aniversário do município de Boca do Acre no Calendário Oficial de Eventos do Estado do Amazonas.",
+    "year": 2026,
+    "presentedAt": "2026-08-25",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adjuto Afonso",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15303"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15303/8642.pdf"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 530 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8643-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.643",
+    "title": "Declara Utilidade Pública a Associação Somente os Últimos - ASU",
+    "summary": "Declara Utilidade Pública a Associação Somente os Últimos - ASU.",
+    "year": 2026,
+    "presentedAt": "2026-08-05",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Sinésio Campos",
+        "kind": "state-deputy",
+        "party": "PT",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15304"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15304/8643.pdf"
+      }
+    ],
+    "signedAt": "2026-12-02",
+    "bill": "Projeto de Lei Ordinária nº 458 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8644-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.644",
+    "title": "Concede o Título de Cidadã do Amazonas a Drª Adriana da Costa Sousa",
+    "summary": "Concede o Título de Cidadã do Amazonas a Drª Adriana da Costa Sousa.",
+    "year": 2026,
+    "presentedAt": "2026-09-01",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Débora Menezes",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15305"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15305/8644.pdf"
+      }
+    ],
+    "signedAt": "2026-12-02",
+    "bill": "Projeto de Lei Ordinária nº 545 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8645-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.645",
+    "title": "Concede o Título de Cidadã do Amazonas a Senhora Déborah de Queiroz Camely",
+    "summary": "Concede o Título de Cidadã do Amazonas a Senhora Déborah de Queiroz Camely.",
+    "year": 2026,
+    "presentedAt": "2026-10-07",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Alessandra Campêlo",
+        "kind": "state-deputy",
+        "party": "PSD",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PSD"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15306"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15306/8645.pdf"
+      }
+    ],
+    "signedAt": "2026-12-02",
+    "bill": "Projeto de Lei Ordinária nº 586 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8646-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.646",
+    "title": "Concede o Título de Cidadão do Amazonas ao Reverendo Padre José Alex Bento",
+    "summary": "Concede o Título de Cidadão do Amazonas ao Reverendo Padre José Alex Bento.",
+    "year": 2026,
+    "presentedAt": "2026-08-19",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Sinésio Campos",
+        "kind": "state-deputy",
+        "party": "PT",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15307"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15307/8646.pdf"
+      }
+    ],
+    "signedAt": "2026-12-04",
+    "bill": "Projeto de Lei Ordinária nº 516 de 2026"
+  },
+  {
     "id": "estadual-am-lei-complementar-282-2026",
     "level": "estadual",
     "jurisdiction": "Amazonas",
@@ -36538,6 +37202,39 @@
     "number": "62",
     "signedAt": "2026-09-15",
     "bill": "Proposta de Emenda Constitucional nº 26 de 2026"
+  },
+  {
+    "id": "estadual-pb-emenda-constitucional-63-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "emenda-constitucional",
+    "number": "63",
+    "title": "Altera o art. 43 da Constituição do Estado da Paraíba para incluir as Guardas Municipais…",
+    "summary": "Altera o art. 43 da Constituição do Estado da Paraíba para incluir as Guardas Municipais e as Polícias Municipais no Sistema Organizacional da Segurança e da Defesa Social, estabelecer disposições sobre a constituição, a organização e a atuação das Polícias Municipais, disciplinar a transformação das Guardas Municipais em Polícias Municipais e dispor sobre a transferência de recursos do Fundo…",
+    "year": 2026,
+    "presentedAt": "2025-03-12",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Del Wallber Virgolino",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19351"
+      }
+    ],
+    "signedAt": "2026-12-10",
+    "bill": "Proposta de Emenda Constitucional nº 20 de 2025"
   },
   {
     "id": "estadual-pb-lei-14206-2026",
@@ -57726,6 +58423,534 @@
     ],
     "signedAt": "2026-12-09",
     "bill": "Projeto de Lei Ordinária nº 5512 de 2025"
+  },
+  {
+    "id": "estadual-pb-lei-14787-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.787",
+    "title": "Concede o Título de Cidadã Paraibana à Doutora Joana D’arc Morais da Silveira Frade",
+    "summary": "Concede o Título de Cidadã Paraibana à Doutora Joana D’arc Morais da Silveira Frade.",
+    "year": 2026,
+    "presentedAt": "2026-07-21",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Galego Souza",
+        "kind": "state-deputy",
+        "party": "PP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19352"
+      }
+    ],
+    "signedAt": "2026-12-10",
+    "bill": "Projeto de Lei Ordinária nº 7654 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14788-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.788",
+    "title": "Concede o Titulo de Cidadão Paraibano a Dom Edilson Soares Nobre",
+    "summary": "Concede o Titulo de Cidadão Paraibano a Dom Edilson Soares Nobre.",
+    "year": 2026,
+    "presentedAt": "2026-11-09",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Tião Gomes",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19353"
+      }
+    ],
+    "signedAt": "2026-12-10",
+    "bill": "Projeto de Lei Ordinária nº 7990 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14789-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.789",
+    "title": "Reconhece de Utilidade Pública a Educação Cidadania e Formação Integral - ECIFI…",
+    "summary": "Reconhece de Utilidade Pública a Educação Cidadania e Formação Integral - ECIFI, localizada no município de João Pessoa, neste Estado.",
+    "year": 2026,
+    "presentedAt": "2026-09-16",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Tanilson Soares",
+        "kind": "state-deputy",
+        "party": "PP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19354"
+      }
+    ],
+    "signedAt": "2026-12-10",
+    "bill": "Projeto de Lei Ordinária nº 7878 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14790-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.790",
+    "title": "Reconhece de Utilidade Pública a Associação de Imprensa de Sousa, localizada no município…",
+    "summary": "Reconhece de Utilidade Pública a Associação de Imprensa de Sousa, localizada no município de Sousa, neste Estado.",
+    "year": 2026,
+    "presentedAt": "2026-06-02",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luciano Cartaxo",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19355"
+      }
+    ],
+    "signedAt": "2026-12-10",
+    "bill": "Projeto de Lei Ordinária nº 7470 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14791-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.791",
+    "title": "Reconhece de Utilidade Pública a Associação Raízes da Cultura - ASSORAC, localizada no…",
+    "summary": "Reconhece de Utilidade Pública a Associação Raízes da Cultura - ASSORAC, localizada no município de Campina Grande, neste Estado.",
+    "year": 2026,
+    "presentedAt": "2026-09-14",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Chico Mendes",
+        "kind": "state-deputy",
+        "party": "PSB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PSB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19356"
+      }
+    ],
+    "signedAt": "2026-12-10",
+    "bill": "Projeto de Lei Ordinária nº 7866 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14792-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.792",
+    "title": "Reconhece de Utilidade Pública a Colônia Z-20 Pedro Velho de Pescadores Artesanais e…",
+    "summary": "Reconhece de Utilidade Pública a Colônia Z-20 Pedro Velho de Pescadores Artesanais e Aquicultores de Aroeiras, localizada no município de Aroeiras, neste Estado.",
+    "year": 2026,
+    "presentedAt": "2026-10-14",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Jutay Meneses",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19357"
+      }
+    ],
+    "signedAt": "2026-12-10",
+    "bill": "Projeto de Lei Ordinária nº 7931 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14793-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.793",
+    "title": "Reconhece de Utilidade Pública a Associação dos Apicultores e Meliponicultores da Região…",
+    "summary": "Reconhece de Utilidade Pública a Associação dos Apicultores e Meliponicultores da Região do Curimataú Ocidental Paraibano, localizada no município de Cuité, neste Estado.",
+    "year": 2026,
+    "presentedAt": "2025-03-31",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dr. Romualdo",
+        "kind": "state-deputy",
+        "party": "MDB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "MDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19358"
+      }
+    ],
+    "signedAt": "2026-12-10",
+    "bill": "Projeto de Lei Ordinária nº 4033 de 2025"
+  },
+  {
+    "id": "estadual-pb-lei-14794-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.794",
+    "title": "Reconhece de Utilidade Pública a Associação Rural dos Fruticultores do Sitio Bujari…",
+    "summary": "Reconhece de Utilidade Pública a Associação Rural dos Fruticultores do Sitio Bujari, localizada no município de Cuité, neste Estado.",
+    "year": 2026,
+    "presentedAt": "2025-03-31",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dr. Romualdo",
+        "kind": "state-deputy",
+        "party": "MDB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "MDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19359"
+      }
+    ],
+    "signedAt": "2026-12-10",
+    "bill": "Projeto de Lei Ordinária nº 4035 de 2025"
+  },
+  {
+    "id": "estadual-pb-lei-14795-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.795",
+    "title": "Reconhece de Utilidade Pública a Associação Instituto Vida, localizada no município de…",
+    "summary": "Reconhece de Utilidade Pública a Associação Instituto Vida, localizada no município de Mamanguape, neste Estado.",
+    "year": 2026,
+    "presentedAt": "2025-10-27",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Eduardo Brito",
+        "kind": "state-deputy",
+        "party": "SD",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "SD"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19360"
+      }
+    ],
+    "signedAt": "2026-12-10",
+    "bill": "Projeto de Lei Ordinária nº 5582 de 2025"
+  },
+  {
+    "id": "estadual-pb-lei-14796-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.796",
+    "title": "Reconhece de Utilidade Pública a Associação dos Artesãos de Serra Branca - Artesanato da…",
+    "summary": "Reconhece de Utilidade Pública a Associação dos Artesãos de Serra Branca - Artesanato da Serra - ARTSCARIRI, localizada no município de Serra Branca, neste Estado.",
+    "year": 2026,
+    "presentedAt": "2026-11-09",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dr. Romualdo",
+        "kind": "state-deputy",
+        "party": "PCdoB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PCdoB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19361"
+      }
+    ],
+    "signedAt": "2026-12-10",
+    "bill": "Projeto de Lei Ordinária nº 8017 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14797-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.797",
+    "title": "Reconhece de Utilidade Pública o Instituto Inácia Ribeiro, localizado no Município de…",
+    "summary": "Reconhece de Utilidade Pública o Instituto Inácia Ribeiro, localizado no Município de Pocinhos, neste Estado.",
+    "year": 2026,
+    "presentedAt": "2026-10-22",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adriano Galdino",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19362"
+      }
+    ],
+    "signedAt": "2026-12-10",
+    "bill": "Projeto de Lei Ordinária nº 7955 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14798-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.798",
+    "title": "Reconhece de Utilidade Pública a Ação Social Paroquial Maria Fernanda Marabello…",
+    "summary": "Reconhece de Utilidade Pública a Ação Social Paroquial Maria Fernanda Marabello, localizada no município de Cajazeiras, neste Estado.",
+    "year": 2026,
+    "presentedAt": "2026-03-31",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Júnior Araújo",
+        "kind": "state-deputy",
+        "party": "PSB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PSB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19363"
+      }
+    ],
+    "signedAt": "2026-12-10",
+    "bill": "Projeto de Lei Ordinária nº 6907 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14799-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.799",
+    "title": "Reconhece de Utilidade Pública a Associação dos Produtores Rurais da Comunidade Baxio do…",
+    "summary": "Reconhece de Utilidade Pública a Associação dos Produtores Rurais da Comunidade Baxio do Vidéo - APRORCOB, localizada no Município de Conceição, Estado da Paraíba.",
+    "year": 2026,
+    "presentedAt": "2026-10-21",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dr. Aledson Moura",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19364"
+      }
+    ],
+    "signedAt": "2026-12-10",
+    "bill": "Projeto de Lei Ordinária nº 7954 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14800-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.800",
+    "title": "Reconhece de Utilidade Pública a SEMEAGRO - Cooperativa dos Agricultores e Agricultoras…",
+    "summary": "Reconhece de Utilidade Pública a SEMEAGRO - Cooperativa dos Agricultores e Agricultoras Familiares de Cabaceiras e Região, localizada no município de Cabaceiras, neste Estado.",
+    "year": 2026,
+    "presentedAt": "2026-11-09",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "João Paulo Segundo",
+        "kind": "state-deputy",
+        "party": "PP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19365"
+      }
+    ],
+    "signedAt": "2026-12-10",
+    "bill": "Projeto de Lei Ordinária nº 7987 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14801-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.801",
+    "title": "Reconhece de Utilidade Pública a Associação de Pais e Amigos dos Excepcionais de…",
+    "summary": "Reconhece de Utilidade Pública a Associação de Pais e Amigos dos Excepcionais de Queimadas - APAE, localizada no município de Queimadas, neste Estado.",
+    "year": 2026,
+    "presentedAt": "2026-11-09",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "João Paulo Segundo",
+        "kind": "state-deputy",
+        "party": "PP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19366"
+      }
+    ],
+    "signedAt": "2026-12-10",
+    "bill": "Projeto de Lei Ordinária nº 7988 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14802-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.802",
+    "title": "Reconhece de Utilidade Pública a Associação Centro de Cidadania Plena, localizada no…",
+    "summary": "Reconhece de Utilidade Pública a Associação Centro de Cidadania Plena, localizada no município de João Pessoa, neste Estado.",
+    "year": 2026,
+    "presentedAt": "2026-11-09",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Tião Gomes",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19367"
+      }
+    ],
+    "signedAt": "2026-12-10",
+    "bill": "Projeto de Lei Ordinária nº 7986 de 2026"
   },
   {
     "id": "estadual-pb-lei-complementar-219-2026",
