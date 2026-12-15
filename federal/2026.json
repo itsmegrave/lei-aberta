@@ -13232,6 +13232,47 @@
     ]
   },
   {
+    "id": "federal-lei-15581-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.581",
+    "title": "Lei nº 15.581/2026",
+    "summary": "Abre crédito extraordinário em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 300.000.000,00 (trezentos milhões de reais), para o fim que especifica.",
+    "year": 2026,
+    "signedAt": "2026-12-11",
+    "presentedAt": "2026-10-21",
+    "status": "sancionada",
+    "areas": [
+      "administracao-publica"
+    ],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": null
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "MPV 1398/2026",
+    "sources": [
+      {
+        "label": "Lei nº 15.581/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-11;15581"
+      },
+      {
+        "label": "MPV 1398/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176006"
+      }
+    ]
+  },
+  {
     "id": "federal-mp-1333-2026",
     "level": "federal",
     "jurisdiction": "Brasil",
@@ -15923,7 +15964,8 @@
       }
     ],
     "number": "1.398",
-    "signedAt": "2026-10-20"
+    "signedAt": "2026-10-20",
+    "convertedInto": "federal-lei-15581-2026"
   },
   {
     "id": "federal-mp-1399-2026",
