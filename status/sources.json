@@ -3,22 +3,22 @@
     "status": "active",
     "records": 1430,
     "since": 1989,
-    "lastRun": "2026-12-13T22:58:58Z",
-    "lastSuccess": "2026-12-13T22:58:58Z"
+    "lastRun": "2026-12-15T03:54:42Z",
+    "lastSuccess": "2026-12-15T03:54:42Z"
   },
   "assembleia-al": {
     "status": "active",
-    "records": 3036,
+    "records": 3039,
     "since": 1989,
-    "lastRun": "2026-12-13T22:58:58Z",
-    "lastSuccess": "2026-12-13T22:58:58Z"
+    "lastRun": "2026-12-15T03:54:42Z",
+    "lastSuccess": "2026-12-15T03:54:42Z"
   },
   "assembleia-am": {
     "status": "active",
     "records": 7613,
     "since": 1989,
-    "lastRun": "2026-12-13T22:58:58Z",
-    "lastSuccess": "2026-12-13T22:58:58Z"
+    "lastRun": "2026-12-15T03:54:42Z",
+    "lastSuccess": "2026-12-15T03:54:42Z"
   },
   "assembleia-ap": {
     "status": "planned",
@@ -77,10 +77,10 @@
   },
   "assembleia-pb": {
     "status": "active",
-    "records": 9934,
+    "records": 9937,
     "since": 1989,
-    "lastRun": "2026-12-13T22:58:58Z",
-    "lastSuccess": "2026-12-13T22:58:58Z"
+    "lastRun": "2026-12-15T03:54:42Z",
+    "lastSuccess": "2026-12-15T03:54:42Z"
   },
   "assembleia-pe": {
     "status": "planned",
@@ -89,10 +89,10 @@
   },
   "assembleia-pi": {
     "status": "active",
-    "records": 4763,
+    "records": 4765,
     "since": 1989,
-    "lastRun": "2026-12-13T22:58:58Z",
-    "lastSuccess": "2026-12-13T22:58:58Z"
+    "lastRun": "2026-12-15T03:54:42Z",
+    "lastSuccess": "2026-12-15T03:54:42Z"
   },
   "assembleia-pr": {
     "status": "planned",
@@ -113,8 +113,8 @@
     "status": "active",
     "records": 7851,
     "since": 1989,
-    "lastRun": "2026-12-13T22:58:58Z",
-    "lastSuccess": "2026-12-13T22:58:58Z"
+    "lastRun": "2026-12-15T03:54:42Z",
+    "lastSuccess": "2026-12-15T03:54:42Z"
   },
   "assembleia-rr": {
     "status": "planned",
@@ -140,14 +140,14 @@
     "status": "failing",
     "records": 13035,
     "since": 1989,
-    "lastRun": "2026-12-13T22:58:58Z"
+    "lastRun": "2026-12-15T03:54:42Z"
   },
   "assembleia-to": {
     "status": "active",
     "records": 1395,
     "since": 1998,
-    "lastRun": "2026-12-13T22:58:58Z",
-    "lastSuccess": "2026-12-13T22:58:58Z"
+    "lastRun": "2026-12-15T03:54:42Z",
+    "lastSuccess": "2026-12-15T03:54:42Z"
   },
   "camara": {
     "status": "active",

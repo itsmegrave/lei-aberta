@@ -12342,6 +12342,107 @@
     "bill": "PROJETO DE LEI ORDINÁRIA nº 1850 de 2025"
   },
   {
+    "id": "estadual-al-lei-10138-2026",
+    "level": "estadual",
+    "jurisdiction": "Alagoas",
+    "type": "lei",
+    "number": "10.138",
+    "title": "Dispõe sobre a revisão geral anual dos subsídios e remunerações dos servidores efetivos…",
+    "summary": "Dispõe sobre a revisão geral anual dos subsídios e remunerações dos servidores efetivos, comissionados e aposentados do tribunal de contas do estado de alagoas.",
+    "year": 2026,
+    "presentedAt": "2026-10-22",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "TRIBUNAL DE CONTAS",
+        "kind": "other-power",
+        "party": null,
+        "uf": "AL"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Alagoas (SAPL)",
+        "url": "https://sapl.al.al.leg.br/norma/4176"
+      }
+    ],
+    "signedAt": "2026-12-11",
+    "bill": "PROJETO DE LEI ORDINÁRIA nº 2162 de 2026"
+  },
+  {
+    "id": "estadual-al-lei-10139-2026",
+    "level": "estadual",
+    "jurisdiction": "Alagoas",
+    "type": "lei",
+    "number": "10.139",
+    "title": "Altera a lei estadual nº 6.564, de 05 de janeiro de 2005, código de organização…",
+    "summary": "Altera a lei estadual nº 6.564, de 05 de janeiro de 2005, código de organização judiciária do estado de alagoas.",
+    "year": 2026,
+    "presentedAt": "2026-09-30",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "PODER JUDICIÁRIO",
+        "kind": "other-power",
+        "party": null,
+        "uf": "AL"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Alagoas (SAPL)",
+        "url": "https://sapl.al.al.leg.br/norma/4177"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4177/lei_no_10.139_de_10_de_dezembro_de_2026.pdf"
+      }
+    ],
+    "signedAt": "2026-12-10",
+    "bill": "PROJETO DE LEI ORDINÁRIA nº 2141 de 2026"
+  },
+  {
+    "id": "estadual-al-lei-10140-2026",
+    "level": "estadual",
+    "jurisdiction": "Alagoas",
+    "type": "lei",
+    "number": "10.140",
+    "title": "Autoriza o poder executivo a abrir, ao orçamento vigente, crédito suplementar em favor da…",
+    "summary": "Autoriza o poder executivo a abrir, ao orçamento vigente, crédito suplementar em favor da defensoria pública geral do estado de alagoas, no valor que menciona, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-11-17",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "PODER EXECUTIVO ESTADUAL",
+        "kind": "executive",
+        "party": null,
+        "uf": "AL"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Alagoas (SAPL)",
+        "url": "https://sapl.al.al.leg.br/norma/4178"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4178/lei_no_10.140_de_10_de_dezembro_de_2026.pdf"
+      }
+    ],
+    "signedAt": "2026-12-10",
+    "bill": "PROJETO DE LEI ORDINÁRIA nº 2197 de 2026"
+  },
+  {
     "id": "estadual-al-lei-complementar-72-2026",
     "level": "estadual",
     "jurisdiction": "Alagoas",
@@ -58953,6 +59054,99 @@
     "bill": "Projeto de Lei Ordinária nº 7986 de 2026"
   },
   {
+    "id": "estadual-pb-lei-14803-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.803",
+    "title": "Autoriza o Poder Executivo a contratar operações de crédito interno, com ou sem garantia…",
+    "summary": "Autoriza o Poder Executivo a contratar operações de crédito interno, com ou sem garantia da União, junto ao Banco Nacional de Desenvolvimento Econômico e Social, BNDES, até o limite global de R$ 966.000.00,00, destinadas a investimentos nas áreas de saúde, educação, segurança pública e infraestrutura rodoviária, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-12-03",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Governador do Estado da Paraíba",
+        "kind": "executive",
+        "party": null,
+        "uf": "PB"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19368"
+      }
+    ],
+    "signedAt": "2026-12-11",
+    "bill": "Projeto de Lei Ordinária nº 8153 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14804-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.804",
+    "title": "Autoriza o Poder Executivo a doar ao Tribunal de Justiça do Estado da Paraíba os imóveis…",
+    "summary": "Autoriza o Poder Executivo a doar ao Tribunal de Justiça do Estado da Paraíba os imóveis que especifica.",
+    "year": 2026,
+    "presentedAt": "2026-12-03",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Governador do Estado da Paraíba",
+        "kind": "executive",
+        "party": null,
+        "uf": "PB"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19369"
+      }
+    ],
+    "signedAt": "2026-12-11",
+    "bill": "Projeto de Lei Ordinária nº 8147 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14805-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.805",
+    "title": "Autoriza o Poder Executivo a contratar operação de crédito interno com a Caixa Econômica…",
+    "summary": "Autoriza o Poder Executivo a contratar operação de crédito interno com a Caixa Econômica Federal, com a garantia da União e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-12-03",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Governador do Estado da Paraíba",
+        "kind": "executive",
+        "party": null,
+        "uf": "PB"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19370"
+      }
+    ],
+    "signedAt": "2026-12-11",
+    "bill": "Projeto de Lei Ordinária nº 8152 de 2026"
+  },
+  {
     "id": "estadual-pb-lei-complementar-219-2026",
     "level": "estadual",
     "jurisdiction": "Paraíba",
@@ -66429,6 +66623,80 @@
     ],
     "signedAt": "2026-12-04",
     "bill": "Projeto de Lei Ordinária nº 147 de 2026"
+  },
+  {
+    "id": "estadual-pi-lei-9153-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei",
+    "number": "9.153",
+    "title": "Institui o Dia Estadual de Combate aos Crimes Contra a Mulher na Internet e integra no…",
+    "summary": "Institui o Dia Estadual de Combate aos Crimes Contra a Mulher na Internet e integra no Calendário Oficial de Eventos do Estado do Piauí.",
+    "year": 2026,
+    "presentedAt": "2025-04-15",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dr. Marcus Vinícius Kalume",
+        "kind": "state-deputy",
+        "party": "PT",
+        "uf": "PI"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7268"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7268/sei_0027898228_lei_9153.pdf"
+      }
+    ],
+    "signedAt": "2026-12-09",
+    "bill": "Projeto de Lei Ordinária nº 78 de 2025"
+  },
+  {
+    "id": "estadual-pi-lei-9154-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei",
+    "number": "9.154",
+    "title": "Reconhece de Utilidade Pública a Associação dos Moradores e Produtores Rurais do Vale do…",
+    "summary": "Reconhece de Utilidade Pública a Associação dos Moradores e Produtores Rurais do Vale do Riacho das Lages e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-07-24",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Severo Eulálio",
+        "kind": "state-deputy",
+        "party": "MDB",
+        "uf": "PI"
+      }
+    ],
+    "parties": [
+      "MDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7269"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7269/sei_0027949074_lei_9154.pdf"
+      }
+    ],
+    "signedAt": "2026-12-11",
+    "bill": "Projeto de Lei Ordinária nº 154 de 2026"
   },
   {
     "id": "estadual-pi-lei-complementar-332-2026",
