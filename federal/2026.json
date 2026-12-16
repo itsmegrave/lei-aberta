@@ -13273,6 +13273,319 @@
     ]
   },
   {
+    "id": "federal-lei-15582-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.582",
+    "title": "Lei nº 15.582/2026",
+    "summary": "Altera a Lei nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa), para assegurar o acesso a tecnologias direcionadas à preservação da saúde mental e cognitiva da pessoa idosa.",
+    "year": 2026,
+    "signedAt": "2026-12-14",
+    "presentedAt": "2021-04-07",
+    "status": "sancionada",
+    "areas": [
+      "saude",
+      "direitos-humanos",
+      "tecnologia"
+    ],
+    "authors": [
+      {
+        "name": "Paula Belmonte",
+        "kind": "deputy",
+        "party": "CIDADANIA",
+        "uf": "DF"
+      }
+    ],
+    "parties": [
+      "CIDADANIA"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 1257/2021",
+    "sources": [
+      {
+        "label": "Lei nº 15.582/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-14;15582"
+      },
+      {
+        "label": "PL 1257/2021 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172474"
+      },
+      {
+        "label": "PL 1257/2021 na Câmara",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2277100"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15583-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.583",
+    "title": "Lei nº 15.583/2026",
+    "summary": "Dispõe sobre a transformação de cargos vagos no quadro permanente do Tribunal Regional do Trabalho da 18ª Região, sem aumento de despesas.",
+    "year": 2026,
+    "signedAt": "2026-12-14",
+    "presentedAt": "2026-08-06",
+    "status": "sancionada",
+    "areas": [
+      "administracao-publica"
+    ],
+    "authors": [
+      {
+        "name": "Tribunal Superior do Trabalho",
+        "kind": "other",
+        "party": null,
+        "uf": null
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 4921/2026",
+    "sources": [
+      {
+        "label": "Lei nº 15.583/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-14;15583"
+      },
+      {
+        "label": "PL 4921/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175741"
+      },
+      {
+        "label": "PL 4921/2026 na Câmara",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642167"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15584-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.584",
+    "title": "Lei nº 15.584/2026",
+    "summary": "Institui o Plano Nacional de Cultura (PNC) e altera a Lei nº 14.399, de 8 de julho de 2022.",
+    "year": 2026,
+    "signedAt": "2026-12-14",
+    "presentedAt": "2026-10-13",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": null
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 5894/2025",
+    "sources": [
+      {
+        "label": "Lei nº 15.584/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-14;15584"
+      },
+      {
+        "label": "PL 5894/2025 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175950"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15585-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.585",
+    "title": "Lei nº 15.585/2026",
+    "summary": "Denomina Rodovia Raul Anselmo Randon o trecho da rodovia BR-116, entre o Município de Caxias do Sul, no Estado do Rio Grande do Sul, e a divisa com o Estado de Santa Catarina.",
+    "year": 2026,
+    "signedAt": "2026-12-14",
+    "presentedAt": "2022-07-15",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Giovani Feltes",
+        "kind": "deputy",
+        "party": "MDB",
+        "uf": "RS"
+      }
+    ],
+    "parties": [
+      "MDB"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 2071/2022",
+    "sources": [
+      {
+        "label": "Lei nº 15.585/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-14;15585"
+      },
+      {
+        "label": "PL 2071/2022 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174631"
+      },
+      {
+        "label": "PL 2071/2022 na Câmara",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2332773"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15586-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.586",
+    "title": "Lei nº 15.586/2026",
+    "summary": "Cria a Semana Nacional de Conscientização sobre Resíduos Eletroeletrônicos.",
+    "year": 2026,
+    "signedAt": "2026-12-14",
+    "presentedAt": "2021-06-18",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Carlos Henrique Gaguim",
+        "kind": "deputy",
+        "party": "DEM",
+        "uf": "TO"
+      }
+    ],
+    "parties": [
+      "DEM"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 2238/2021",
+    "sources": [
+      {
+        "label": "Lei nº 15.586/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-14;15586"
+      },
+      {
+        "label": "PL 2238/2021 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/165809"
+      },
+      {
+        "label": "PL 2238/2021 na Câmara",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2287572"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15587-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.587",
+    "title": "Lei nº 15.587/2026",
+    "summary": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998 (Lei dos Crimes Ambientais), para tipificar o crime de tráfico de animais silvestres e aumentar penas de crimes nela previstos.",
+    "year": 2026,
+    "signedAt": "2026-12-15",
+    "presentedAt": "2025-11-11",
+    "status": "sancionada",
+    "areas": [
+      "meio-ambiente",
+      "seguranca"
+    ],
+    "authors": [
+      {
+        "name": "Comissão Parlamentar de Inquérito sobre o Tráfico de Animais e Plantas Silvestres",
+        "kind": "committee",
+        "party": null,
+        "uf": null
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 347/2003",
+    "sources": [
+      {
+        "label": "Lei nº 15.587/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-15;15587"
+      },
+      {
+        "label": "PL 5809/2025 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171599"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15588-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.588",
+    "title": "Lei nº 15.588/2026",
+    "summary": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
+    "year": 2026,
+    "signedAt": "2026-12-15",
+    "presentedAt": "2026-12-07",
+    "status": "sancionada",
+    "areas": [
+      "tecnologia",
+      "economia"
+    ],
+    "authors": [
+      {
+        "name": "Paulo Pimenta",
+        "kind": "deputy",
+        "party": "PT",
+        "uf": "RS"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 6155/2026",
+    "sources": [
+      {
+        "label": "Lei nº 15.588/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-15;15588"
+      },
+      {
+        "label": "PL 6155/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176914"
+      },
+      {
+        "label": "PL 6155/2026 na Câmara",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662639"
+      }
+    ]
+  },
+  {
     "id": "federal-mp-1333-2026",
     "level": "federal",
     "jurisdiction": "Brasil",
