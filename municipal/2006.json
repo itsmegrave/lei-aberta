@@ -1,0 +1,5418 @@
+[
+  {
+    "id": "municipal-3550308-lei-14127-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.127",
+    "title": "Dispõe sobre a criação do programa de informação sobre demanda por acesso e permanência…",
+    "summary": "Dispõe sobre a criação do programa de informação sobre demanda por acesso e permanência de crianças jovens e adultos na rede municipal de ensino público e dá outras providências.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Beto Custodio",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      },
+      {
+        "name": "Lucila Pizani Gonçalves",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 312/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=312"
+      }
+    ],
+    "signedAt": "2006-01-05",
+    "bill": "PL 312/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14128-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.128",
+    "title": "Dispõe sobre a denominação do viaduto pompéia como viaduto manoel de mello",
+    "summary": "Dispõe sobre a denominação do viaduto pompéia como viaduto manoel de mello, e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Carlos Bezerra Jr.",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 81/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=81"
+      }
+    ],
+    "signedAt": "2006-01-09",
+    "bill": "PL 81/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14129-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.129",
+    "title": "Institui o programa de parcelamento incentivado - ppi no município de são paulo",
+    "summary": "Institui o programa de parcelamento incentivado - ppi no município de são paulo",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "José Serra",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 388/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=388"
+      }
+    ],
+    "signedAt": "2006-01-11",
+    "bill": "PL 388/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14130-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.130",
+    "title": "Autoriza o poder executivo a instituir a fundação catavento",
+    "summary": "Autoriza o poder executivo a instituir a fundação catavento",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "José Serra",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 469/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=469"
+      }
+    ],
+    "signedAt": "2006-01-11",
+    "bill": "PL 469/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14131-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.131",
+    "title": "Acrescenta alínea \"c\" ao § 1º do artigo 3º da lei nº 10.793, de 21 de dezembro de 1989, e…",
+    "summary": "Acrescenta alínea \"c\" ao § 1º do artigo 3º da lei nº 10.793, de 21 de dezembro de 1989, e dispõe sobre novas contrata- ções de pessoal, por tempo determinado, nas hipóteses que especifica",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "José Serra",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 616/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=616"
+      }
+    ],
+    "signedAt": "2006-01-12",
+    "bill": "PL 616/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14132-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.132",
+    "title": "Dispõe sobre a qualificação de entidades sem fins lucrativos como organizações sociais",
+    "summary": "Dispõe sobre a qualificação de entidades sem fins lucrativos como organizações sociais",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "José Serra",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 318/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=318"
+      }
+    ],
+    "signedAt": "2006-01-24",
+    "bill": "PL 318/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14133-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.133",
+    "title": "Cria o programa de modernização da administração tributária",
+    "summary": "Cria o programa de modernização da administração tributária",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "José Serra",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 793/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=793"
+      }
+    ],
+    "signedAt": "2006-01-24",
+    "bill": "PL 793/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14134-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.134",
+    "title": "Denomina praça jose de souza medeiros, o logradouro publico inominado situado no distrito…",
+    "summary": "Denomina praça jose de souza medeiros, o logradouro publico inominado situado no distrito de vila formosa",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Toninho Paiva",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 72/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=72"
+      }
+    ],
+    "signedAt": "2006-03-09",
+    "bill": "PL 72/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14135-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.135",
+    "title": "Inclui no calendário oficial de eventos do município de são paulo o \"dia das pessoas…",
+    "summary": "Inclui no calendário oficial de eventos do município de são paulo o \"dia das pessoas desaparecidas\", e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Noemi Nonato",
+        "kind": "councilor",
+        "party": "PSB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 150/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=150"
+      }
+    ],
+    "signedAt": "2006-03-13",
+    "bill": "PL 150/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14136-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.136",
+    "title": "Institui no âmbito do município de são paulo, o \"dia do esporte de dardo\", a ser…",
+    "summary": "Institui no âmbito do município de são paulo, o \"dia do esporte de dardo\", a ser comemorado, anualmente no dia 24 de março, e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adolfo Quintas",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 268/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=268"
+      }
+    ],
+    "signedAt": "2006-03-13",
+    "bill": "PL 268/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14137-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.137",
+    "title": "Denomina travessa albano alves gomes o logradouro público localizado no jardim anália…",
+    "summary": "Denomina travessa albano alves gomes o logradouro público localizado no jardim anália franco",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Toninho Paiva",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 449/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=449"
+      }
+    ],
+    "signedAt": "2006-03-16",
+    "bill": "PL 449/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14138-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.138",
+    "title": "Aprova traçado de faixa sanitária no distrito de vila medeiros, na subprefeitura de vila…",
+    "summary": "Aprova traçado de faixa sanitária no distrito de vila medeiros, na subprefeitura de vila MARIA/VILA guilherme.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Marta Suplicy",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 511/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=511"
+      }
+    ],
+    "signedAt": "2006-03-16",
+    "bill": "PL 511/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14139-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.139",
+    "title": "Dispõe sobre a regulamentação para prática de esporte de aventura ou radicais no…",
+    "summary": "Dispõe sobre a regulamentação para prática de esporte de aventura ou radicais no município de são paulo e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Farhat",
+        "kind": "councilor",
+        "party": "PTB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PTB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 460/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=460"
+      }
+    ],
+    "signedAt": "2006-03-24",
+    "bill": "PL 460/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14140-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.140",
+    "title": "Suprime o inciso III do artigo 2. da lei n. 13.333 de 15 de abril de 2002",
+    "summary": "Suprime o inciso III do artigo 2. da lei n. 13.333 de 15 de abril de 2002, e dá outras providências.\" (sobre denominação de próprios municipais que abrigam repartições e serviços públicos.)",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Toninho Paiva",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 14/2003, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2003&COD_PCSS_CMSP=14"
+      }
+    ],
+    "signedAt": "2006-03-27",
+    "bill": "PL 14/2003"
+  },
+  {
+    "id": "municipal-3550308-lei-14141-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.141",
+    "title": "Dispõe sobre o processo administrativo na adminis- tração pública municipal",
+    "summary": "Dispõe sobre o processo administrativo na adminis- tração pública municipal.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Marta Suplicy",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 56/2003, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2003&COD_PCSS_CMSP=56"
+      }
+    ],
+    "signedAt": "2006-03-27",
+    "bill": "PL 56/2003"
+  },
+  {
+    "id": "municipal-3550308-lei-14142-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.142",
+    "title": "Acrescenta alínea \"c\" ao § 1º do artigo 3º da lei nº 10.793, de 21 de dezembro de 1989, e…",
+    "summary": "Acrescenta alínea \"c\" ao § 1º do artigo 3º da lei nº 10.793, de 21 de dezembro de 1989, e dispõe sobre novas contratações de pessoal, por tempo determinado, nas hipóteses que especifica.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "José Serra",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 25/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=25"
+      }
+    ],
+    "signedAt": "2006-04-03",
+    "bill": "PL 25/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14143-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.143",
+    "title": "Aprova modificação no traçado de faixa sanitária aprovada pela Lei nº 9.623, de 12 de…",
+    "summary": "Aprova modificação no traçado de faixa sanitária aprovada pela Lei nº 9.623, de 12 de setembro de 1983, no distrito da Sé.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Marta Suplicy",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 37/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=37"
+      }
+    ],
+    "signedAt": "2006-04-06",
+    "bill": "PL 37/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14144-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.144",
+    "title": "Denomina cei maria da gloria freire lemos, o cei vila cisper, localizada a rua aiquara…",
+    "summary": "Denomina cei maria da gloria freire lemos, o cei vila cisper, localizada a rua aiquara, 17 - vila cisper - subprefeitura de ermelino matarazzo",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Carlos Giannazi",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 35/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=35"
+      }
+    ],
+    "signedAt": "2006-04-06",
+    "bill": "PL 35/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14145-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.145",
+    "title": "Confere nova redação ao artigo 16 da lei nº 13.278, de 07 de janeiro de 2002, que dispõe…",
+    "summary": "Confere nova redação ao artigo 16 da lei nº 13.278, de 07 de janeiro de 2002, que dispõe sobre normas específicas em matéria de licitação e contratos administrativos no âmbito do município de são paulo",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "José Serra",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 615/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=615"
+      }
+    ],
+    "signedAt": "2006-04-07",
+    "bill": "PL 615/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14146-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.146",
+    "title": "Dispõe sobre a circulação de veículos de tração animal e de animais montados, ou não, em…",
+    "summary": "Dispõe sobre a circulação de veículos de tração animal e de animais montados, ou não, em vias do município de são paulo e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Roberto Trípoli",
+        "kind": "councilor",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 772/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=772"
+      }
+    ],
+    "signedAt": "2006-04-11",
+    "bill": "PL 772/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14147-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.147",
+    "title": "Revoga a lei n. 12.271, de 19 de dezembro de 1996, que dispõe sobre a instalação de…",
+    "summary": "Revoga a lei n. 12.271, de 19 de dezembro de 1996, que dispõe sobre a instalação de guaritas de seguran- ça, e dá outras providências.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Marta Suplicy",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 73/2003, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2003&COD_PCSS_CMSP=73"
+      }
+    ],
+    "signedAt": "2006-04-18",
+    "bill": "PL 73/2003"
+  },
+  {
+    "id": "municipal-3550308-lei-14148-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.148",
+    "title": "Denomina \" alça de acesso olavo alves de moura \", a alça de acesso inominada…",
+    "summary": "Denomina \" alça de acesso olavo alves de moura \", a alça de acesso inominada, compreendida entre a rua capitão busse e a rodovia fernão dias, no distrito do parque edu chaves - zona norte",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Jooji Hato",
+        "kind": "councilor",
+        "party": "PMDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PMDB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 475/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=475"
+      }
+    ],
+    "signedAt": "2006-04-19",
+    "bill": "PL 475/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14149-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.149",
+    "title": "Denomina \"dr. antonio bias da costa bueno\" a área livre localizada na av. agua espraiada…",
+    "summary": "Denomina \"dr. antonio bias da costa bueno\" a área livre localizada na av. agua espraiada - cadlog 31.919.8 - COD.7 e dá outras prvidências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Wadih Mutran",
+        "kind": "councilor",
+        "party": "PP",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 530/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=530"
+      }
+    ],
+    "signedAt": "2006-04-25",
+    "bill": "PL 530/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14150-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.150",
+    "title": "Denomina rua cleidenice santos ribas, o logradouro público inominado (rua 10), que tem…",
+    "summary": "Denomina rua cleidenice santos ribas, o logradouro público inominado (rua 10), que tem início na altura do numero 133 da rua josé barbosa de araújo,no jardim santa bárbara, subprefeitura capela do socorro",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Carlos Giannazi",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 358/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=358"
+      }
+    ],
+    "signedAt": "2006-04-25",
+    "bill": "PL 358/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14151-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.151",
+    "title": "Denomina 'praça amaro paulo de oliveira', o logra- douro público inominado, situado no…",
+    "summary": "Denomina 'praça amaro paulo de oliveira', o logra- douro público inominado, situado no jardim catarina, e dá outras providências.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Celso Jatene",
+        "kind": "councilor",
+        "party": "PTB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PTB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 258/2003, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2003&COD_PCSS_CMSP=258"
+      }
+    ],
+    "signedAt": "2006-04-28",
+    "bill": "PL 258/2003"
+  },
+  {
+    "id": "municipal-3550308-lei-14152-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.152",
+    "title": "Denomina logradouro público inominado, localizado na confluência da rua manuel de leiroz…",
+    "summary": "Denomina logradouro público inominado, localizado na confluência da rua manuel de leiroz com a av. gover- nador carvalho pinto.\" (passa a chamar-se praça rotaract penha.)",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Carlos Bezerra Jr.",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 354/2003, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2003&COD_PCSS_CMSP=354"
+      }
+    ],
+    "signedAt": "2006-04-28",
+    "bill": "PL 354/2003"
+  },
+  {
+    "id": "municipal-3550308-lei-14153-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.153",
+    "title": "Inclui no calendário oficial do município de são paulo o evento primavera dos livros",
+    "summary": "Inclui no calendário oficial do município de são paulo o evento primavera dos livros e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Nabil Bonduki",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 398/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=398"
+      }
+    ],
+    "signedAt": "2006-05-05",
+    "bill": "PL 398/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14154-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.154",
+    "title": "Institui a \" semana municipal de incentivo à doação de medula óssea \"",
+    "summary": "Institui a \" semana municipal de incentivo à doação de medula óssea \", e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Soninha Francine",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 428/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=428"
+      }
+    ],
+    "signedAt": "2006-05-10",
+    "bill": "PL 428/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14155-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.155",
+    "title": "Altera a redação do parágrafo único do ART.1º da li nº 13.481/03",
+    "summary": "Altera a redação do parágrafo único do ART.1º da li nº 13.481/03, e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "William Woo",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 580/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=580"
+      }
+    ],
+    "signedAt": "2006-05-10",
+    "bill": "PL 580/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14156-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.156",
+    "title": "Denomina praça luiz de arruda área municipal inominada sita ao final da rua renato viana…",
+    "summary": "Denomina praça luiz de arruda área municipal inominada sita ao final da rua renato viana, no bairro jardim marajoara, e dá outras providências.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "William Woo",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 516/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=516"
+      }
+    ],
+    "signedAt": "2006-05-11",
+    "bill": "PL 516/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14157-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.157",
+    "title": "Institui o dia 27 de novembro como o dia dos tecnicos de segurança do trabalho",
+    "summary": "Institui o dia 27 de novembro como o dia dos tecnicos de segurança do trabalho",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Cláudio Prado",
+        "kind": "councilor",
+        "party": "PDT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PDT"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 142/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=142"
+      }
+    ],
+    "signedAt": "2006-05-12",
+    "bill": "PL 142/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14158-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.158",
+    "title": "Institui o \"dia do controle do stress\" e o inclui no calendário oficial de datas e…",
+    "summary": "Institui o \"dia do controle do stress\" e o inclui no calendário oficial de datas e eventos do município de são paulo, e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "William Woo",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 421/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=421"
+      }
+    ],
+    "signedAt": "2006-05-12",
+    "bill": "PL 421/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14159-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.159",
+    "title": "Dispõe sobre o pagamento da ajuda de custo que especifica aos agentes de campo que vierem…",
+    "summary": "Dispõe sobre o pagamento da ajuda de custo que especifica aos agentes de campo que vierem a atuar em campanhas de imunização ou campanhas emergenciais de saúde pública; acrescenta o inciso XI ao artigo 2º da lei nº 10.513, de 11 de maio de 1988",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "José Serra",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 718/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=718"
+      }
+    ],
+    "signedAt": "2006-05-16",
+    "bill": "PL 718/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14160-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.160",
+    "title": "Dispõe sobre a implantação permanente e oficialização da semana cultural da consciência…",
+    "summary": "Dispõe sobre a implantação permanente e oficialização da semana cultural da consciência negra no município de são paulo, e dá outras providências.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Claudinho de Souza",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 192/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=192"
+      }
+    ],
+    "signedAt": "2006-05-23",
+    "bill": "PL 192/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14161-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.161",
+    "title": "Denomina praça reinaldo dias da silva espaço inominado conhecido como área verde 4B…",
+    "summary": "Denomina praça reinaldo dias da silva espaço inominado conhecido como área verde 4B, existente entre a avenida josé higino neves e a rua utaro kanai, no conjunto habitacional presidente jucelino kubitcheck, no distrito de guaianases",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Beto Custodio",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 523/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=523"
+      }
+    ],
+    "signedAt": "2006-05-23",
+    "bill": "PL 523/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14162-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.162",
+    "title": "Cria a unidade de conservação - área de proteção ambiental municipal bororé - itaim",
+    "summary": "Cria a unidade de conservação - área de proteção ambiental municipal bororé - itaim",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Marta Suplicy",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 384/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=384"
+      }
+    ],
+    "signedAt": "2006-05-24",
+    "bill": "PL 384/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14163-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.163",
+    "title": "Denomina escola municipal de ensino fundamental professora philó gonçalves dos santos…",
+    "summary": "Denomina escola municipal de ensino fundamental professora philó gonçalves dos santos, localizada na cohab camillo ashcar, vila flamengo, distrito perus",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Claudinho de Souza",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 706/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=706"
+      }
+    ],
+    "signedAt": "2006-05-26",
+    "bill": "PL 706/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14164-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.164",
+    "title": "Dispõe sobre aquisição de área destinada a implantação de unidade de proteção integral…",
+    "summary": "Dispõe sobre aquisição de área destinada a implantação de unidade de proteção integral, na subprefeitura de parelheiros",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Marta Suplicy",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 451/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=451"
+      }
+    ],
+    "signedAt": "2006-05-29",
+    "bill": "PL 451/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14165-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.165",
+    "title": "Dispõe sobre a desafetação da área municipal, situada na avenida padre josé maria…",
+    "summary": "Dispõe sobre a desafetação da área municipal, situada na avenida padre josé maria, distrito de santo amaro, e autoriza sua doação à universidade federal de são paulo escola paulista de medicina",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "José Serra",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 214/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=214"
+      }
+    ],
+    "signedAt": "2006-06-05",
+    "bill": "PL 214/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14166-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.166",
+    "title": "Regulamenta uso de símbolos oficiais do município",
+    "summary": "Regulamenta uso de símbolos oficiais do município",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Carlos Giannazi",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 267/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=267"
+      }
+    ],
+    "signedAt": "2006-06-06",
+    "bill": "PL 267/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14167-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.167",
+    "title": "Dispõe sobre a cassação do auto de licença de funcionamento de lojistas e da permissão de…",
+    "summary": "Dispõe sobre a cassação do auto de licença de funcionamento de lojistas e da permissão de uso de ambulantes que comercializem produtos irregulares",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Gilson Barreto",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 152/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=152"
+      }
+    ],
+    "signedAt": "2006-06-06",
+    "bill": "PL 152/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14168-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.168",
+    "title": "Institui e dispõe sobre o parcelamento de multas de transito na cidade de são paulo",
+    "summary": "Institui e dispõe sobre o parcelamento de multas de transito na cidade de são paulo e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adilson Amadeu",
+        "kind": "councilor",
+        "party": "PTB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PTB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 783/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=783"
+      }
+    ],
+    "signedAt": "2006-06-09",
+    "bill": "PL 783/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14169-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.169",
+    "title": "Institui no município de são paulo o projeto \" espaço musical adoniran barbosa",
+    "summary": "Institui no município de são paulo o projeto \" espaço musical adoniran barbosa",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Agnaldo Timóteo",
+        "kind": "councilor",
+        "party": "PP",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 697/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=697"
+      }
+    ],
+    "signedAt": "2006-06-09",
+    "bill": "PL 697/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14170-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.170",
+    "title": "Oficializa a bandeira da moóca",
+    "summary": "Oficializa a bandeira da moóca e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Myryam Athie",
+        "kind": "councilor",
+        "party": "PPS",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PPS"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 49/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=49"
+      }
+    ],
+    "signedAt": "2006-06-09",
+    "bill": "PL 49/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14171-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.171",
+    "title": "Dispõe sobre a denominação de praça agostinho nohama a atual área sem denominação, na…",
+    "summary": "Dispõe sobre a denominação de praça agostinho nohama a atual área sem denominação, na confluência da rua padre jose allamano rua humberto boccione e rua manuel pacheco no conjunto residencial santo antonio - subprefeitura SANTANA/TUCURUVI",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Ushitaro Kamia",
+        "kind": "councilor",
+        "party": "PFL",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PFL"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 527/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=527"
+      }
+    ],
+    "signedAt": "2006-06-14",
+    "bill": "PL 527/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14172-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.172",
+    "title": "Denomina praça zozima andrade, o logradouro inominado localizado na confluência da av.…",
+    "summary": "Denomina praça zozima andrade, o logradouro inominado localizado na confluência da av. nossa senhora do sabará altura do nº 5000 com a av. emérico richter - jardim piratininga",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Antonio Carlos Rodrigues",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 83/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=83"
+      }
+    ],
+    "signedAt": "2006-06-22",
+    "bill": "PL 83/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14173-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.173",
+    "title": "Estabelece indicadores de desempenho relativos à qualidade dos serviços públicos no…",
+    "summary": "Estabelece indicadores de desempenho relativos à qualidade dos serviços públicos no município de são paulo e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Police",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 170/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=170"
+      }
+    ],
+    "signedAt": "2006-06-26",
+    "bill": "PL 170/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14174-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.174",
+    "title": "Dispõe sobre a institucionalização do \"hino oficial do distrito de itaim paulista",
+    "summary": "Dispõe sobre a institucionalização do \"hino oficial do distrito de itaim paulista",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "José Ferreira (zelão)",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 710/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=710"
+      }
+    ],
+    "signedAt": "2006-06-28",
+    "bill": "PL 710/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14175-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.175",
+    "title": "Institui o dia do cliente",
+    "summary": "Institui o dia do cliente",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Myryam Athie",
+        "kind": "councilor",
+        "party": "PPS",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PPS"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 357/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=357"
+      }
+    ],
+    "signedAt": "2006-06-28",
+    "bill": "PL 357/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14176-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.176",
+    "title": "Institui no âmbito do município de são paulo o \"dia do bairro da aclimação\" a ser…",
+    "summary": "Institui no âmbito do município de são paulo o \"dia do bairro da aclimação\" a ser comemorado anualmente no dia 14 de maio",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Attila Russomanno",
+        "kind": "councilor",
+        "party": "PP",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 371/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=371"
+      }
+    ],
+    "signedAt": "2006-06-28",
+    "bill": "PL 371/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14177-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.177",
+    "title": "Cria o \"dia municipal do gestor de hotelaria hospitalar\", no município de são paulo",
+    "summary": "Cria o \"dia municipal do gestor de hotelaria hospitalar\", no município de são paulo, e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Carlos Giannazi",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 593/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=593"
+      }
+    ],
+    "signedAt": "2006-06-28",
+    "bill": "PL 593/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14178-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.178",
+    "title": "Institui o \" dia municipal sem carro\"",
+    "summary": "Institui o \" dia municipal sem carro\" e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Abou Anni",
+        "kind": "councilor",
+        "party": "PV",
+        "uf": "SP"
+      },
+      {
+        "name": "Ademir da Guia",
+        "kind": "councilor",
+        "party": "PCdoB",
+        "uf": "SP"
+      },
+      {
+        "name": "Adilson Amadeu",
+        "kind": "councilor",
+        "party": "PTB",
+        "uf": "SP"
+      },
+      {
+        "name": "Adolfo Quintas",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      },
+      {
+        "name": "Agnaldo Timóteo",
+        "kind": "councilor",
+        "party": "PP",
+        "uf": "SP"
+      },
+      {
+        "name": "Antonio Carlos Rodrigues",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      },
+      {
+        "name": "Antonio Donato",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      },
+      {
+        "name": "Arselino Tatto",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      },
+      {
+        "name": "Atílio Francisco",
+        "kind": "councilor",
+        "party": "PTB",
+        "uf": "SP"
+      },
+      {
+        "name": "Attila Russomanno",
+        "kind": "councilor",
+        "party": "PP",
+        "uf": "SP"
+      },
+      {
+        "name": "Aurélio Miguel",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      },
+      {
+        "name": "Aurélio Nomura",
+        "kind": "councilor",
+        "party": "PV",
+        "uf": "SP"
+      },
+      {
+        "name": "Beto Custodio",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      },
+      {
+        "name": "Carlos Apolinario",
+        "kind": "councilor",
+        "party": "PDT",
+        "uf": "SP"
+      },
+      {
+        "name": "Carlos Bezerra Jr.",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      },
+      {
+        "name": "Carlos Giannazi",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      },
+      {
+        "name": "Celso Jatene",
+        "kind": "councilor",
+        "party": "PTB",
+        "uf": "SP"
+      },
+      {
+        "name": "Chico Macena",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      },
+      {
+        "name": "Claudete Alves",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      },
+      {
+        "name": "Claudinho de Souza",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      },
+      {
+        "name": "Cláudio Prado",
+        "kind": "councilor",
+        "party": "PDT",
+        "uf": "SP"
+      },
+      {
+        "name": "Dalton Silvano",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      },
+      {
+        "name": "Francisco Chagas",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      },
+      {
+        "name": "Gilson Barreto",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      },
+      {
+        "name": "Goulart",
+        "kind": "councilor",
+        "party": "PMDB",
+        "uf": "SP"
+      },
+      {
+        "name": "João Antonio",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      },
+      {
+        "name": "Jooji Hato",
+        "kind": "councilor",
+        "party": "PMDB",
+        "uf": "SP"
+      },
+      {
+        "name": "Jorge Borges",
+        "kind": "councilor",
+        "party": "PP",
+        "uf": "SP"
+      },
+      {
+        "name": "Jorge Tadeu",
+        "kind": "councilor",
+        "party": "PMDB",
+        "uf": "SP"
+      },
+      {
+        "name": "Jose Americo",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      },
+      {
+        "name": "José Aníbal",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      },
+      {
+        "name": "José Ferreira (zelão)",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      },
+      {
+        "name": "Juscelino Gadelha",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      },
+      {
+        "name": "Lenice Lemos",
+        "kind": "councilor",
+        "party": "PFL",
+        "uf": "SP"
+      },
+      {
+        "name": "Marcos Zerbini",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      },
+      {
+        "name": "Mario Dias",
+        "kind": "councilor",
+        "party": "PTB",
+        "uf": "SP"
+      },
+      {
+        "name": "Marta Costa",
+        "kind": "councilor",
+        "party": "PFL",
+        "uf": "SP"
+      },
+      {
+        "name": "Milton Leite",
+        "kind": "councilor",
+        "party": "PMDB",
+        "uf": "SP"
+      },
+      {
+        "name": "Myryam Athie",
+        "kind": "councilor",
+        "party": "PPS",
+        "uf": "SP"
+      },
+      {
+        "name": "Noemi Nonato",
+        "kind": "councilor",
+        "party": "PSB",
+        "uf": "SP"
+      },
+      {
+        "name": "Paulo Fiorilo",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      },
+      {
+        "name": "Paulo Frange",
+        "kind": "councilor",
+        "party": "PTB",
+        "uf": "SP"
+      },
+      {
+        "name": "Paulo Teixeira",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      },
+      {
+        "name": "Police",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      },
+      {
+        "name": "Quito Formiga",
+        "kind": "councilor",
+        "party": null,
+        "uf": "SP"
+      },
+      {
+        "name": "Ricardo Montoro",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      },
+      {
+        "name": "Roberto Trípoli",
+        "kind": "councilor",
+        "party": null,
+        "uf": "SP"
+      },
+      {
+        "name": "Soninha Francine",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      },
+      {
+        "name": "Tião Farias",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      },
+      {
+        "name": "Toninho Paiva",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      },
+      {
+        "name": "Ushitaro Kamia",
+        "kind": "councilor",
+        "party": "PFL",
+        "uf": "SP"
+      },
+      {
+        "name": "Wadih Mutran",
+        "kind": "councilor",
+        "party": "PP",
+        "uf": "SP"
+      },
+      {
+        "name": "William Woo",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PCdoB",
+      "PDT",
+      "PFL",
+      "PL*",
+      "PMDB",
+      "PP",
+      "PPS",
+      "PSB",
+      "PSDB",
+      "PT",
+      "PTB",
+      "PV"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 680/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=680"
+      }
+    ],
+    "signedAt": "2006-06-28",
+    "bill": "PL 680/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14179-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.179",
+    "title": "Denomina praça adelino polettine filho, o logradouro sem denominação, situado no distrito…",
+    "summary": "Denomina praça adelino polettine filho, o logradouro sem denominação, situado no distrito da mooca",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Toninho Paiva",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 164/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=164"
+      }
+    ],
+    "signedAt": "2006-06-28",
+    "bill": "PL 164/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14180-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.180",
+    "title": "Denomina praça celina maria de souza babbini valentino, o logradouro público inominado…",
+    "summary": "Denomina praça celina maria de souza babbini valentino, o logradouro público inominado, situado no distrito raposo tavares e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Roberto Trípoli",
+        "kind": "councilor",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 541/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=541"
+      }
+    ],
+    "signedAt": "2006-06-28",
+    "bill": "PL 541/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14181-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.181",
+    "title": "Dispõe sobre o ensino religioso na rede pública municipal de ensino fundamental",
+    "summary": "Dispõe sobre o ensino religioso na rede pública municipal de ensino fundamental",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Domingos Dissei",
+        "kind": "councilor",
+        "party": "PFL",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PFL"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 540/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=540"
+      }
+    ],
+    "signedAt": "2006-06-30",
+    "bill": "PL 540/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14182-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.182",
+    "title": "Altera dispositivos da lei nº 10.779, de 5 de dezembro de 1989, para fim de dispor sobre…",
+    "summary": "Altera dispositivos da lei nº 10.779, de 5 de dezembro de 1989, para fim de dispor sobre a antecipação de parte do pagamento de 13º (decimo terceiro) salário devido aos servidores municipais, na forma que especifica",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Gilberto Kassab",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 301/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=301"
+      }
+    ],
+    "signedAt": "2006-07-03",
+    "bill": "PL 301/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14183-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.183",
+    "title": "Introduz modificações na forma de pagamento da gratificação por desenvolvimento…",
+    "summary": "Introduz modificações na forma de pagamento da gratificação por desenvolvimento educacional, instituída pelas leis nº 13.273 e nº 13.274, ambas de 4 de janeiro de 2002",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Gilberto Kassab",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 344/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=344"
+      }
+    ],
+    "signedAt": "2006-07-03",
+    "bill": "PL 344/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14184-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.184",
+    "title": "Dispõe sobre o parcelamento dos honorários advocatícios nas cobranças extra-judiciais da…",
+    "summary": "Dispõe sobre o parcelamento dos honorários advocatícios nas cobranças extra-judiciais da dívida ativa do tesouro municipal.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Marcos Zerbini",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 10/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=10"
+      }
+    ],
+    "signedAt": "2006-07-03",
+    "bill": "PL 10/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14185-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.185",
+    "title": "Dispõe sobre a criação de cargos de engenheiro agrônomo no quadro dos profissionais do…",
+    "summary": "Dispõe sobre a criação de cargos de engenheiro agrônomo no quadro dos profissionais do desenvolvimento urbano qpdu da prefeitura do município de são paulo",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "José Serra",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 51/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=51"
+      }
+    ],
+    "signedAt": "2006-07-03",
+    "bill": "PL 51/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14186-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.186",
+    "title": "Institui o 'programa municipal de silvicultura urba- na'",
+    "summary": "Institui o 'programa municipal de silvicultura urba- na', e dá outras providências.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Paulo Frange",
+        "kind": "councilor",
+        "party": "PTB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PTB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 182/2003, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2003&COD_PCSS_CMSP=182"
+      }
+    ],
+    "signedAt": "2006-07-04",
+    "bill": "PL 182/2003"
+  },
+  {
+    "id": "municipal-3550308-lei-14187-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.187",
+    "title": "Dispõe sobre denominação de emei, nova unidade escolar que está sendo construída pela…",
+    "summary": "Dispõe sobre denominação de emei, nova unidade escolar que está sendo construída pela prefeitura municipal de são paulo e terá como sede o bairro jardim helena, e dá novas providências.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Jose Laurindo",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 267/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=267"
+      }
+    ],
+    "signedAt": "2006-07-17",
+    "bill": "PL 267/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14188-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.188",
+    "title": "Denomina emef terezinha mota de figueiredo a emef cohab valo velho, localizada à rua…",
+    "summary": "Denomina emef terezinha mota de figueiredo a emef cohab valo velho, localizada à rua cantorias paulistas, 20 jardim são bento novo, sub-prefeitura de campo limpo",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Carlos Giannazi",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 335/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=335"
+      }
+    ],
+    "signedAt": "2006-07-17",
+    "bill": "PL 335/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14189-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.189",
+    "title": "Institui o \" dia municipal do deficiente surdocego \"",
+    "summary": "Institui o \" dia municipal do deficiente surdocego \", e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Carlos Neder",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 481/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=481"
+      }
+    ],
+    "signedAt": "2006-07-17",
+    "bill": "PL 481/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14190-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.190",
+    "title": "Dispõe sobre as diretrizes orçamentárias para o exercício de 2007",
+    "summary": "Dispõe sobre as diretrizes orçamentárias para o exercício de 2007.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Gilberto Kassab",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 248/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=248"
+      }
+    ],
+    "signedAt": "2006-07-18",
+    "bill": "PL 248/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14191-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.191",
+    "title": "Altera a denominação da praça manuel da costa negreiros, na subprefeitura de casa VERDE/…",
+    "summary": "Altera a denominação da praça manuel da costa negreiros, na subprefeitura de casa VERDE/ cachoeirinha",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "José Serra",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 125/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=125"
+      }
+    ],
+    "signedAt": "2006-08-07",
+    "bill": "PL 125/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14192-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.192",
+    "title": "Denomina Praça Daniel Lopes , o logradouro público localizado na confluência da rua…",
+    "summary": "Denomina Praça Daniel Lopes , o logradouro público localizado na confluência da rua Justiniano Serpa com Av. G al. Cavalcante de Albuquerque - Vila Sônia.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Antonio Carlos Rodrigues",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 20/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=20"
+      }
+    ],
+    "signedAt": "2006-08-18",
+    "bill": "PL 20/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14193-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.193",
+    "title": "Aprova plano de melhoramentos na avenida santo amaro desde a avenida presidente juscelino…",
+    "summary": "Aprova plano de melhoramentos na avenida santo amaro desde a avenida presidente juscelino kubitschek até a avenida dos bandeirantes.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Marta Suplicy",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 109/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=109"
+      }
+    ],
+    "signedAt": "2006-08-25",
+    "bill": "PL 109/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14194-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.194",
+    "title": "Denomina flavio jose matarezio verdi, o logradouro publico localizado em uma travessa da…",
+    "summary": "Denomina flavio jose matarezio verdi, o logradouro publico localizado em uma travessa da rua ananai com a rua avinhado, no bairro da vila nova curuça, e da outras providências.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Paulo Frange",
+        "kind": "councilor",
+        "party": "PTB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PTB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 77/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=77"
+      }
+    ],
+    "signedAt": "2006-08-25",
+    "bill": "PL 77/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14195-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.195",
+    "title": "Institui o dia do jovem adventista, a ser comemorado no 3º sábado do mês de setembro da…",
+    "summary": "Institui o dia do jovem adventista, a ser comemorado no 3º sábado do mês de setembro da cada ano, no âmbito do município de são paulo e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Antonio Carlos Rodrigues",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 546/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=546"
+      }
+    ],
+    "signedAt": "2006-08-28",
+    "bill": "PL 546/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14196-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.196",
+    "title": "Institui o dia da festa de santa edwiges, a ser comemorado no dia 16 de outubro de cada…",
+    "summary": "Institui o dia da festa de santa edwiges, a ser comemorado no dia 16 de outubro de cada ano no âmbito do município de são paulo e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Antonio Carlos Rodrigues",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 387/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=387"
+      }
+    ],
+    "signedAt": "2006-08-28",
+    "bill": "PL 387/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14197-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.197",
+    "title": "Altera a lei nº 13.774, de 3 de fevereiro de 2004 que dispõe sobre a instituição da…",
+    "summary": "Altera a lei nº 13.774, de 3 de fevereiro de 2004 que dispõe sobre a instituição da semana da capoeira e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Paulo Frange",
+        "kind": "councilor",
+        "party": "PTB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PTB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 409/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=409"
+      }
+    ],
+    "signedAt": "2006-09-01",
+    "bill": "PL 409/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14198-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.198",
+    "title": "Dispõe sobre a reserva de vagas em apartamentos térreos para idosos e deficientes…",
+    "summary": "Dispõe sobre a reserva de vagas em apartamentos térreos para idosos e deficientes fisicos, nos conjuntos habitacionais populares e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Farhat",
+        "kind": "councilor",
+        "party": "PTB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PTB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 64/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=64"
+      }
+    ],
+    "signedAt": "2006-09-01",
+    "bill": "PL 64/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14199-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.199",
+    "title": "Institui o \"dia da saudade\" no município de são paulo",
+    "summary": "Institui o \"dia da saudade\" no município de são paulo e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Agnaldo Timóteo",
+        "kind": "councilor",
+        "party": "PP",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 481/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=481"
+      }
+    ],
+    "signedAt": "2006-09-11",
+    "bill": "PL 481/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14200-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.200",
+    "title": "Inclui no calendário oficial de eventos da cidade de são paulo o \"dia do jardim das…",
+    "summary": "Inclui no calendário oficial de eventos da cidade de são paulo o \"dia do jardim das fontes\" , e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Mario Dias",
+        "kind": "councilor",
+        "party": "PTB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PTB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 637/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=637"
+      }
+    ],
+    "signedAt": "2006-09-11",
+    "bill": "PL 637/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14201-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.201",
+    "title": "Institui o \"dia de apoio ao portador de esclerose múltipla\" no município de são paulo",
+    "summary": "Institui o \"dia de apoio ao portador de esclerose múltipla\" no município de são paulo, e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Ushitaro Kamia",
+        "kind": "councilor",
+        "party": "PFL",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PFL"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 646/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=646"
+      }
+    ],
+    "signedAt": "2006-09-11",
+    "bill": "PL 646/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14202-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.202",
+    "title": "Institui no âmbito do município de são paulo o\"dia da reciclagem de lixo\" a ser…",
+    "summary": "Institui no âmbito do município de são paulo o\"dia da reciclagem de lixo\" a ser comemorado anualmente no dia 28 de março e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Attila Russomanno",
+        "kind": "councilor",
+        "party": "PP",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 728/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=728"
+      }
+    ],
+    "signedAt": "2006-09-11",
+    "bill": "PL 728/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14203-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.203",
+    "title": "Denomina praça mary margaret anderson o espaço livre sem denominação, situado no distrito…",
+    "summary": "Denomina praça mary margaret anderson o espaço livre sem denominação, situado no distrito da mooca.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Toninho Paiva",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 177/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=177"
+      }
+    ],
+    "signedAt": "2006-09-15",
+    "bill": "PL 177/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14204-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.204",
+    "title": "Denomina praça joão vieira de lima ,o logradouro sem denominação, situado no distrito da…",
+    "summary": "Denomina praça joão vieira de lima ,o logradouro sem denominação, situado no distrito da vila matilde",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Toninho Paiva",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 276/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=276"
+      }
+    ],
+    "signedAt": "2006-09-15",
+    "bill": "PL 276/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14205-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.205",
+    "title": "Denomina praça oswaldo de souza pereira o logradouro sem denominação, localizado na…",
+    "summary": "Denomina praça oswaldo de souza pereira o logradouro sem denominação, localizado na confluência das ruas ari josé liglóri e inácio vitório zuasnabar, em itaquera",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Gilson Barreto",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 573/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=573"
+      }
+    ],
+    "signedAt": "2006-09-15",
+    "bill": "PL 573/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14206-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.206",
+    "title": "Inclui a prova pedestre da \"meia maratona corpore - cidade de são paulo\" no calendário…",
+    "summary": "Inclui a prova pedestre da \"meia maratona corpore - cidade de são paulo\" no calendário oficial de datas e eventos do município de são paulo, e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Aurélio Miguel",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 686/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=686"
+      }
+    ],
+    "signedAt": "2006-09-15",
+    "bill": "PL 686/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14207-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.207",
+    "title": "Institui, no município de são paulo, o \"dia municipal de ação de graças\" a ser realizado…",
+    "summary": "Institui, no município de são paulo, o \"dia municipal de ação de graças\" a ser realizado anualmente na 3ª (TERCEIRA) quinta feira do mes de novembro e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Marta Costa",
+        "kind": "councilor",
+        "party": "PFL",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PFL"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 768/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=768"
+      }
+    ],
+    "signedAt": "2006-09-15",
+    "bill": "PL 768/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14208-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.208",
+    "title": "Institui o dia do passarinheiro",
+    "summary": "Institui o dia do passarinheiro.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Myryam Athie",
+        "kind": "councilor",
+        "party": "PPS",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PPS"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 202/2004, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2004&COD_PCSS_CMSP=202"
+      }
+    ],
+    "signedAt": "2006-09-15",
+    "bill": "PL 202/2004"
+  },
+  {
+    "id": "municipal-3550308-lei-14209-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.209",
+    "title": "Institui o \"dia do softbol\" no município de são paulo",
+    "summary": "Institui o \"dia do softbol\" no município de são paulo, e dá outras providências .",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Ushitaro Kamia",
+        "kind": "councilor",
+        "party": "PFL",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PFL"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 802/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=802"
+      }
+    ],
+    "signedAt": "2006-09-15",
+    "bill": "PL 802/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14210-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.210",
+    "title": "Institui o \"dia do bairro da vila gumercindo\" a ser comemorado no dia 23 de fevereiro no…",
+    "summary": "Institui o \"dia do bairro da vila gumercindo\" a ser comemorado no dia 23 de fevereiro no município de são paulo, e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Attila Russomanno",
+        "kind": "councilor",
+        "party": "PP",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 12/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=12"
+      }
+    ],
+    "signedAt": "2006-09-15",
+    "bill": "PL 12/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14211-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.211",
+    "title": "Institui no calendário oficial do município de são paulo o \"dia do enfermeiro…",
+    "summary": "Institui no calendário oficial do município de são paulo o \"dia do enfermeiro intensivista\" e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Paulo Frange",
+        "kind": "councilor",
+        "party": "PTB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PTB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 607/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=607"
+      }
+    ],
+    "signedAt": "2006-09-15",
+    "bill": "PL 607/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14212-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.212",
+    "title": "Institui o \"dia da família mineira\" no município de são paulo",
+    "summary": "Institui o \"dia da família mineira\" no município de são paulo e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Agnaldo Timóteo",
+        "kind": "councilor",
+        "party": "PP",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 701/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=701"
+      }
+    ],
+    "signedAt": "2006-09-15",
+    "bill": "PL 701/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14213-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.213",
+    "title": "Inclui no calendário oficial de eventos da cidade de são paulo o \"dia do comerciário\"",
+    "summary": "Inclui no calendário oficial de eventos da cidade de são paulo o \"dia do comerciário\", e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Goulart",
+        "kind": "councilor",
+        "party": "PMDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PMDB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 734/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=734"
+      }
+    ],
+    "signedAt": "2006-09-15",
+    "bill": "PL 734/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14214-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.214",
+    "title": "Denomina praça irmã lourdes maria riedi, o logradouro público, situado no distrito de…",
+    "summary": "Denomina praça irmã lourdes maria riedi, o logradouro público, situado no distrito de itaquera",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Toninho Paiva",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 46/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=46"
+      }
+    ],
+    "signedAt": "2006-09-20",
+    "bill": "PL 46/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14215-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.215",
+    "title": "Dispõe sobre denominação de logradouro público",
+    "summary": "Dispõe sobre denominação de logradouro público e dá outras providências.\"praça jackson gouveia de barros",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Milton Leite",
+        "kind": "councilor",
+        "party": "PMDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PMDB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 136/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=136"
+      }
+    ],
+    "signedAt": "2006-09-20",
+    "bill": "PL 136/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14216-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.216",
+    "title": "Denomina praça doutor danilo stefanelli o logradouro público sem denominação situado no…",
+    "summary": "Denomina praça doutor danilo stefanelli o logradouro público sem denominação situado no distrito da mooca",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Toninho Paiva",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 206/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=206"
+      }
+    ],
+    "signedAt": "2006-09-20",
+    "bill": "PL 206/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14217-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.217",
+    "title": "Denomina rua henrique cecílio gomes, a rua sem saída localizada na altura do nº 250 da…",
+    "summary": "Denomina rua henrique cecílio gomes, a rua sem saída localizada na altura do nº 250 da rua bacio de felicaia parque santa edwiges - zona sul",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Antonio Carlos Rodrigues",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 226/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=226"
+      }
+    ],
+    "signedAt": "2006-09-20",
+    "bill": "PL 226/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14218-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.218",
+    "title": "Denomina rua ronaldo leandro vieira, a rua sem saída localizada na altura do nº 425 da…",
+    "summary": "Denomina rua ronaldo leandro vieira, a rua sem saída localizada na altura do nº 425 da rua bacio de felicaia parque santa edwiges - zona sul",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Antonio Carlos Rodrigues",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 227/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=227"
+      }
+    ],
+    "signedAt": "2006-09-20",
+    "bill": "PL 227/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14219-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.219",
+    "title": "Denomina praça severina cabral carneiro, o espaço livre sem denominação, localizado no…",
+    "summary": "Denomina praça severina cabral carneiro, o espaço livre sem denominação, localizado no distrito de aricanduva",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Toninho Paiva",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 254/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=254"
+      }
+    ],
+    "signedAt": "2006-09-20",
+    "bill": "PL 254/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14220-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.220",
+    "title": "Denomina praça ronald golias, atual área verde, confluência da rua dos açores com rua…",
+    "summary": "Denomina praça ronald golias, atual área verde, confluência da rua dos açores com rua nun' alvares, no setor 041 quadra 069, localizada no bairro jardim luzitania / ibirapuera da subprefeitura da vila mariana",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Attila Russomanno",
+        "kind": "councilor",
+        "party": "PP",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 630/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=630"
+      }
+    ],
+    "signedAt": "2006-09-20",
+    "bill": "PL 630/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14221-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.221",
+    "title": "Denomina logradouro público inominado, situado no parque são rafael, subprefeitura de são…",
+    "summary": "Denomina logradouro público inominado, situado no parque são rafael, subprefeitura de são mateus, e dá outras providências.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Francisco Chagas",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 500/2003, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2003&COD_PCSS_CMSP=500"
+      }
+    ],
+    "signedAt": "2006-09-20",
+    "bill": "PL 500/2003"
+  },
+  {
+    "id": "municipal-3550308-lei-14222-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.222",
+    "title": "Denomina travessa franciele rodrigues de souza, o logradouro inominado que se inicia na…",
+    "summary": "Denomina travessa franciele rodrigues de souza, o logradouro inominado que se inicia na rua armindo guaraná com a rua marechal barbacena e termina na rua maria otília- jardim anália franco.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Antonio Carlos Rodrigues",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 872/2003, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2003&COD_PCSS_CMSP=872"
+      }
+    ],
+    "signedAt": "2006-09-20",
+    "bill": "PL 872/2003"
+  },
+  {
+    "id": "municipal-3550308-lei-14223-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.223",
+    "title": "Dispõe sobre a ordenação dos elementos que compõem a paisagem urbana do município de são…",
+    "summary": "Dispõe sobre a ordenação dos elementos que compõem a paisagem urbana do município de são paulo",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Gilberto Kassab",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 379/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=379"
+      }
+    ],
+    "signedAt": "2006-09-26",
+    "bill": "PL 379/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14224-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.224",
+    "title": "Denomina praça vila ernesto, o logradouro inominado localizado na confluência das ruas…",
+    "summary": "Denomina praça vila ernesto, o logradouro inominado localizado na confluência das ruas cedro de abaeté, tupanciretã e antonio alves vale - vila ernesto",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Antonio Carlos Rodrigues",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 305/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=305"
+      }
+    ],
+    "signedAt": "2006-09-27",
+    "bill": "PL 305/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14225-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.225",
+    "title": "Denomina rua waldemar seyssel - palhaço arrelia, atual rua inominada - cadlog 12.422-6…",
+    "summary": "Denomina rua waldemar seyssel - palhaço arrelia, atual rua inominada - cadlog 12.422-6 setor 27 quadra 88, localizada no bairro do brás subprefeitura da mooca",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Attila Russomanno",
+        "kind": "councilor",
+        "party": "PP",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 311/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=311"
+      }
+    ],
+    "signedAt": "2006-09-27",
+    "bill": "PL 311/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14226-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.226",
+    "title": "Denomina a ubs - chácara santo antonio, ubs dr. marcílio de arruda penteado filho",
+    "summary": "Denomina a ubs - chácara santo antonio, ubs dr. marcílio de arruda penteado filho",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Edivaldo Estima",
+        "kind": "councilor",
+        "party": "PPS",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PPS"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 399/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=399"
+      }
+    ],
+    "signedAt": "2006-09-27",
+    "bill": "PL 399/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14227-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.227",
+    "title": "Altera os dispositivos da lei 10.733 de 22/06/1989, que versa sobre a semana de prevenção…",
+    "summary": "Altera os dispositivos da lei 10.733 de 22/06/1989, que versa sobre a semana de prevenção ao glaucoma",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Paulo Fiorilo",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      },
+      {
+        "name": "Paulo Frange",
+        "kind": "councilor",
+        "party": "PTB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT",
+      "PTB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 59/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=59"
+      }
+    ],
+    "signedAt": "2006-10-04",
+    "bill": "PL 59/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14228-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.228",
+    "title": "Cria o disque-idoso, linha telefônica de três algarismos, gratuito, com os principais…",
+    "summary": "Cria o disque-idoso, linha telefônica de três algarismos, gratuito, com os principais serviços da cidade de são paulo, e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Attila Russomanno",
+        "kind": "councilor",
+        "party": "PP",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 437/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=437"
+      }
+    ],
+    "signedAt": "2006-10-10",
+    "bill": "PL 437/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14229-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.229",
+    "title": "Institui o dia do são paulo futebol clube no município de são paulo, ou seja, o dia…",
+    "summary": "Institui o dia do são paulo futebol clube no município de são paulo, ou seja, o dia tricolor, e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Aurélio Miguel",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 648/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=648"
+      }
+    ],
+    "signedAt": "2006-10-11",
+    "bill": "PL 648/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14230-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.230",
+    "title": "Denomina travessa luiz antonio pivato, o espaço livre inominado, situado no distrito da…",
+    "summary": "Denomina travessa luiz antonio pivato, o espaço livre inominado, situado no distrito da ponte rasa",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Toninho Paiva",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 522/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=522"
+      }
+    ],
+    "signedAt": "2006-10-23",
+    "bill": "PL 522/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14231-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.231",
+    "title": "Denomina praça manoel poço, o espaço livre sem denominação, situado no distrito da lapa",
+    "summary": "Denomina praça manoel poço, o espaço livre sem denominação, situado no distrito da lapa",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Toninho Paiva",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 551/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=551"
+      }
+    ],
+    "signedAt": "2006-10-23",
+    "bill": "PL 551/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14232-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.232",
+    "title": "Institui o dia municipal da cultura evangélica",
+    "summary": "Institui o dia municipal da cultura evangélica, e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Atílio Francisco",
+        "kind": "councilor",
+        "party": "PTB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PTB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 654/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=654"
+      }
+    ],
+    "signedAt": "2006-11-07",
+    "bill": "PL 654/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14233-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.233",
+    "title": "Institui o 'dia do perdão - yom kipur' e o inclui no calendário oficial de datas e…",
+    "summary": "Institui o 'dia do perdão - yom kipur' e o inclui no calendário oficial de datas e eventos do município de são paulo, e dá outras providências.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "William Woo",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 708/2003, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2003&COD_PCSS_CMSP=708"
+      }
+    ],
+    "signedAt": "2006-11-07",
+    "bill": "PL 708/2003"
+  },
+  {
+    "id": "municipal-3550308-lei-14234-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.234",
+    "title": "Inclui no calendário oficial de eventos da cidade de são paulo o \" congresso saber\"",
+    "summary": "Inclui no calendário oficial de eventos da cidade de são paulo o \" congresso saber\", e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Goulart",
+        "kind": "councilor",
+        "party": "PMDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PMDB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 55/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=55"
+      }
+    ],
+    "signedAt": "2006-11-07",
+    "bill": "PL 55/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14235-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.235",
+    "title": "Institui, no calendário do município de são paulo, o dia do desbravador, a ser comemorado…",
+    "summary": "Institui, no calendário do município de são paulo, o dia do desbravador, a ser comemorado no quarto sábado de abril de cada ano e dá outras providências.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Antonio Carlos Rodrigues",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 76/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=76"
+      }
+    ],
+    "signedAt": "2006-11-07",
+    "bill": "PL 76/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14236-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.236",
+    "title": "Inclui no calendario oficial do município de são paulo o desfile do bloco carnavalesco…",
+    "summary": "Inclui no calendario oficial do município de são paulo o desfile do bloco carnavalesco \"veterano cidade dutra",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Goulart",
+        "kind": "councilor",
+        "party": "PMDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PMDB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 83/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=83"
+      }
+    ],
+    "signedAt": "2006-11-07",
+    "bill": "PL 83/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14237-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.237",
+    "title": "Institui o \"dia do naturopata",
+    "summary": "Institui o \"dia do naturopata",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Celso Jatene",
+        "kind": "councilor",
+        "party": "PTB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PTB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 160/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=160"
+      }
+    ],
+    "signedAt": "2006-11-07",
+    "bill": "PL 160/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14238-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.238",
+    "title": "Institui no calendário oficial do município, o dia dos grupos de socorro voluntário e do…",
+    "summary": "Institui no calendário oficial do município, o dia dos grupos de socorro voluntário e do socorrista, e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Attila Russomanno",
+        "kind": "councilor",
+        "party": "PP",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 181/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=181"
+      }
+    ],
+    "signedAt": "2006-11-07",
+    "bill": "PL 181/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14239-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.239",
+    "title": "Institui \"o dia da associação brasileira de busca e defesa a crianças desaparecidas…",
+    "summary": "Institui \"o dia da associação brasileira de busca e defesa a crianças desaparecidas (ABCD) - mães da sé\", e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Toninho Paiva",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 198/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=198"
+      }
+    ],
+    "signedAt": "2006-11-07",
+    "bill": "PL 198/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14240-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.240",
+    "title": "Denomina praça milton heliodoro o espaço público inominado localizado na confluência das…",
+    "summary": "Denomina praça milton heliodoro o espaço público inominado localizado na confluência das ruas mateus josé pires, augusta reimberg, altura dos números 6 e 7, e final da rua dr. paulo de barro whitaker, no bairro 3ª divisão de interlagos, antigo jd. satélite II.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Carlos Giannazi",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 101/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=101"
+      }
+    ],
+    "signedAt": "2006-11-10",
+    "bill": "PL 101/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14241-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.241",
+    "title": "Denomina praça amaro galdino da silva, o espaço livre sem denominação, situado no…",
+    "summary": "Denomina praça amaro galdino da silva, o espaço livre sem denominação, situado no distrito de cangaíba",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Toninho Paiva",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 590/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=590"
+      }
+    ],
+    "signedAt": "2006-11-10",
+    "bill": "PL 590/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14242-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.242",
+    "title": "Dispõe sobre a concessão de incentivos à implantação de hotéis, hospitais, escolas…",
+    "summary": "Dispõe sobre a concessão de incentivos à implantação de hotéis, hospitais, escolas, cinemas e teatros.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "José Serra",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 173/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=173"
+      }
+    ],
+    "signedAt": "2006-11-28",
+    "bill": "PL 173/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14243-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.243",
+    "title": "Denomina praça antonio domingos padula, o logradouro inominado localizado na confluência…",
+    "summary": "Denomina praça antonio domingos padula, o logradouro inominado localizado na confluência das ruas santiago ferrer, vaticano e inácio cervantes - parque ipê - zona sul. .",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Antonio Carlos Rodrigues",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 100/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=100"
+      }
+    ],
+    "signedAt": "2006-11-28",
+    "bill": "PL 100/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14244-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.244",
+    "title": "Institui a gratificação de regência, a gratificação de ativi dade educativa, a…",
+    "summary": "Institui a gratificação de regência, a gratificação de ativi dade educativa, a gratificação de apoio educacional, a grati ficação de atribuição educacional, a gratificação especial para especialistas, a gratificação por desenvolvimento sócio-educativo e o abono complementar, a serem concedidos aos servidores que especifica.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Gilberto Kassab",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 625/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=625"
+      }
+    ],
+    "signedAt": "2006-11-29",
+    "bill": "PL 625/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14245-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.245",
+    "title": "Aprova traçado de faixa de terreno no distrito de jardim ângela, na subprefeitura de…",
+    "summary": "Aprova traçado de faixa de terreno no distrito de jardim ângela, na subprefeitura de m'boi mirim",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "José Serra",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 63/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=63"
+      }
+    ],
+    "signedAt": "2006-12-04",
+    "bill": "PL 63/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14246-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.246",
+    "title": "Institui a \"semana monteiro lobato de literatura infantil\" no calendário de eventos…",
+    "summary": "Institui a \"semana monteiro lobato de literatura infantil\" no calendário de eventos oficiais no âmbito municipal e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Attila Russomanno",
+        "kind": "councilor",
+        "party": "PP",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 7/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=7"
+      }
+    ],
+    "signedAt": "2006-12-08",
+    "bill": "PL 7/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14247-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.247",
+    "title": "Dispõe sobre o programa municipal de conscientização e combate a violência contra…",
+    "summary": "Dispõe sobre o programa municipal de conscientização e combate a violência contra crianças e adolescentes, e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Carlos Bezerra Jr.",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 230/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=230"
+      }
+    ],
+    "signedAt": "2006-12-08",
+    "bill": "PL 230/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14248-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.248",
+    "title": "Institui as \" semanas de conscientização sobre a síndrome das lajes\" nas escolas creches…",
+    "summary": "Institui as \" semanas de conscientização sobre a síndrome das lajes\" nas escolas creches, subprefeituras e hospitais da rede municipal de são paulo",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Mario Dias",
+        "kind": "councilor",
+        "party": "PTB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PTB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 636/2005, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2005&COD_PCSS_CMSP=636"
+      }
+    ],
+    "signedAt": "2006-12-08",
+    "bill": "PL 636/2005"
+  },
+  {
+    "id": "municipal-3550308-lei-14249-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.249",
+    "title": "Proíbe a comercialização de produtos que especifica nas cantinas das escolas da rede…",
+    "summary": "Proíbe a comercialização de produtos que especifica nas cantinas das escolas da rede municipal de ensi- no.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Goulart",
+        "kind": "councilor",
+        "party": "PMDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PMDB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 228/2002, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2002&COD_PCSS_CMSP=228"
+      }
+    ],
+    "signedAt": "2006-12-08",
+    "bill": "PL 228/2002"
+  },
+  {
+    "id": "municipal-3550308-lei-14250-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.250",
+    "title": "Estabelece a obrigatoriedade de comprovação de procedencia legal da madeira, de origem…",
+    "summary": "Estabelece a obrigatoriedade de comprovação de procedencia legal da madeira, de origem exótica ou de origem nativa, utilizada em móveis e instalações fornecidas ao poder público municipal, administração indireta inclusive, e dá outras providências.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Ricardo Montoro",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 34/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=34"
+      }
+    ],
+    "signedAt": "2006-12-08",
+    "bill": "PL 34/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14251-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.251",
+    "title": "Institui a \"semana do jovem empreendedor\" no município de são paulo",
+    "summary": "Institui a \"semana do jovem empreendedor\" no município de são paulo e dá outras providências",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Carlos Bezerra Jr.",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 139/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=139"
+      }
+    ],
+    "signedAt": "2006-12-12",
+    "bill": "PL 139/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14252-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.252",
+    "title": "Revoga a lei nº 4.959, de 16 de abril de 1956, que aprova plano de abertura de viela…",
+    "summary": "Revoga a lei nº 4.959, de 16 de abril de 1956, que aprova plano de abertura de viela sanitária no distrito de santana",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "José Serra",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 68/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=68"
+      }
+    ],
+    "signedAt": "2006-12-15",
+    "bill": "PL 68/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14253-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.253",
+    "title": "Prorroga até 2007 o prazo previsto no artigo 293 da lei nº 13.430, de 13 de setembro de…",
+    "summary": "Prorroga até 2007 o prazo previsto no artigo 293 da lei nº 13.430, de 13 de setembro de 2002, que institui o plano diretor estratégico.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Gilberto Kassab",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 570/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=570"
+      }
+    ],
+    "signedAt": "2006-12-28",
+    "bill": "PL 570/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14254-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.254",
+    "title": "Dispõe sobre a ampliação das bolsas-treinamento e a revalorização das bolsas-auxílio…",
+    "summary": "Dispõe sobre a ampliação das bolsas-treinamento e a revalorização das bolsas-auxílio previstas na lei nº 13.392, de 17 de julho de 2002.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Gilberto Kassab",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 596/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=596"
+      }
+    ],
+    "signedAt": "2006-12-28",
+    "bill": "PL 596/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14255-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.255",
+    "title": "Dispõe sobre o programa de garantia de renda familiar mínima municipal - pgrfmm no…",
+    "summary": "Dispõe sobre o programa de garantia de renda familiar mínima municipal - pgrfmm no município de são paulo.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Gilberto Kassab",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 698/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=698"
+      }
+    ],
+    "signedAt": "2006-12-28",
+    "bill": "PL 698/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14256-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.256",
+    "title": "Institui o parcelamento administrativo de débitos tributários - pat no município de são…",
+    "summary": "Institui o parcelamento administrativo de débitos tributários - pat no município de são paulo e altera a legislação tributária municipal que especifica, bem como dispositivos das leis nº 8.645, de 21 de novembro de 1977, nº 14.094, de 6 de dezembro de 2005, nº 14.096, de 8 de de- zembro de 2005, nº 14.107, de 12 de dezembro de 2005 , e nº 14.133, de 24 de janeiro de 2006, e dá prov. correlatas.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Gilberto Kassab",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 552/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=552"
+      }
+    ],
+    "signedAt": "2006-12-29",
+    "bill": "PL 552/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14257-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.257",
+    "title": "Confere nova redação aos artigos 1º, 4º e 5º da lei nº 11.716, de 3 de janeiro de 1995…",
+    "summary": "Confere nova redação aos artigos 1º, 4º e 5º da lei nº 11.716, de 3 de janeiro de 1995, alterada pelas leis nº 13.493, de 7 de janeiro de 2003, e nº 13.652, de 25 de setembro de 2003, e dá providências correlatas.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Gilberto Kassab",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 706/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=706"
+      }
+    ],
+    "signedAt": "2006-12-29",
+    "bill": "PL 706/2006"
+  },
+  {
+    "id": "municipal-3550308-lei-14258-2006",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "14.258",
+    "title": "Estima a receita e fixa a despesa do município de são paulo para o exercício de 2007",
+    "summary": "Estima a receita e fixa a despesa do município de são paulo para o exercício de 2007.",
+    "year": 2006,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Gilberto Kassab",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "José Serra",
+      "office": "Prefeito(a)",
+      "party": "PSDB",
+      "basis": "election",
+      "election": 2004
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 551/2006, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2006&COD_PCSS_CMSP=551"
+      }
+    ],
+    "signedAt": "2006-12-29",
+    "bill": "PL 551/2006"
+  }
+]

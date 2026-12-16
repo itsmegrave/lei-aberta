@@ -13,7 +13,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Adriane Lopes",
+      "office": "Prefeito(a)",
+      "party": "PP",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Campo Grande nº 8557, 03/12/2026 (edição extra)",

@@ -1,0 +1,3948 @@
+[
+  {
+    "id": "municipal-3550308-lei-11159-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.159",
+    "title": "Institui o dia de Perus, a ser comemorado anualmente no dia 21 de setembro",
+    "summary": "Institui o dia de Perus, a ser comemorado anualmente no dia 21 de setembro.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Jose Viviani Ferraz",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 542/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=542"
+      }
+    ],
+    "signedAt": "1992-02-28",
+    "bill": "PL 542/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11160-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.160",
+    "title": "Denomina o dia 08 de outubro como dia municipal de lutapela dignidade e honestidade",
+    "summary": "Denomina o dia 08 de outubro como dia municipal de lutapela dignidade e honestidade.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Jucelino Silva Neto",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 552/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=552"
+      }
+    ],
+    "signedAt": "1992-02-28",
+    "bill": "PL 552/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11161-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.161",
+    "title": "Denomina José Antunesde Campos a Travessa existente entre a Rua Capitão José Leite, com…",
+    "summary": "Denomina José Antunesde Campos a Travessa existente entre a Rua Capitão José Leite, com término na Rua Teodoro Mascarenhas em Vila Matilde, distrito de Penha de França.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Aurelino de Andrade",
+        "kind": "councilor",
+        "party": "PFL",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PFL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 529/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=529"
+      }
+    ],
+    "signedAt": "1992-02-28",
+    "bill": "PL 529/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11162-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.162",
+    "title": "Autoriza o Executivo a denominar a Praça \"F\", no Jardim Maristela do Bairro Pirituba…",
+    "summary": "Autoriza o Executivo a denominar a Praça \"F\", no Jardim Maristela do Bairro Pirituba, localizada entre as Ruas Galdino Catunda Gondini e Benvindo Vieira Jr., como Praça Luiz Gonzaga.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Lidia Correa",
+        "kind": "councilor",
+        "party": "PMDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PMDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 570/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=570"
+      }
+    ],
+    "signedAt": "1992-02-28",
+    "bill": "PL 570/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11163-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.163",
+    "title": "Denomina Hiroshi Shiozawa a Praça sem nome localizada no bairro de Santo Amaro",
+    "summary": "Denomina Hiroshi Shiozawa a Praça sem nome localizada no bairro de Santo Amaro.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Ushitaro Kamia",
+        "kind": "councilor",
+        "party": "PSB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 549/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=549"
+      }
+    ],
+    "signedAt": "1992-03-06",
+    "bill": "PL 549/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11164-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.164",
+    "title": "Dispõe sobre contratações no âmbito da Secretaria Municipal da Saúde",
+    "summary": "Dispõe sobre contratações no âmbito da Secretaria Municipal da Saúde, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 43/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=43"
+      }
+    ],
+    "signedAt": "1992-03-12",
+    "bill": "PL 43/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11165-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.165",
+    "title": "Denomina \"Praça Democracia Popular\", a praça inominada situada na confluência das ruas…",
+    "summary": "Denomina \"Praça Democracia Popular\", a praça inominada situada na confluência das ruas Guntur e Sílvio Gallicho, no Jardim Vale das Virtudes.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Vital Nolasco",
+        "kind": "councilor",
+        "party": "PCdoB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PCdoB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 351/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=351"
+      }
+    ],
+    "signedAt": "1992-03-19",
+    "bill": "PL 351/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11166-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.166",
+    "title": "Passa a denominar-se Domingos Agnello a Praça sem nome, locali zada no entroncamento das…",
+    "summary": "Passa a denominar-se Domingos Agnello a Praça sem nome, locali zada no entroncamento das Av. Salim Farah Maluf e o Prof. Luiz Inácio de Anhaia Mello, no Bairro da Moóca.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Jose Indio Ferreira do Nascimento",
+        "kind": "councilor",
+        "party": "PST",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PST"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 607/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=607"
+      }
+    ],
+    "signedAt": "1992-03-21",
+    "bill": "PL 607/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11168-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.168",
+    "title": "Dispõe sobre a criação de cargos de Orientador Social e a insti tuição da respectiva…",
+    "summary": "Dispõe sobre a criação de cargos de Orientador Social e a insti tuição da respectiva carreira no Quadro Geral do Pessoal da Pre feitura, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 398/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=398"
+      }
+    ],
+    "signedAt": "1992-03-27",
+    "bill": "PL 398/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11169-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.169",
+    "title": "Institui o dia de Santana, a ser comemorado anualmente, no dia 26 de julho",
+    "summary": "Institui o dia de Santana, a ser comemorado anualmente, no dia 26 de julho.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Antonio Sampaio",
+        "kind": "councilor",
+        "party": "PDS",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PDS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 660/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=660"
+      }
+    ],
+    "signedAt": "1992-03-31",
+    "bill": "PL 660/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11179-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.179",
+    "title": "Dispõe sobre denominação de via pública",
+    "summary": "Dispõe sobre denominação de via pública. Nome indicado:Rua Alípia Cabral Silveira, a atual Rua \"B\", localizada no Jardim Santa Cruz.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Alex Freua Neto",
+        "kind": "councilor",
+        "party": "PTB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PTB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 630/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=630"
+      }
+    ],
+    "signedAt": "1992-04-09",
+    "bill": "PL 630/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11180-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.180",
+    "title": "Denomina Henrique Fausto Lancellotti o acesso que liga a Rua Vieira de Morais com a…",
+    "summary": "Denomina Henrique Fausto Lancellotti o acesso que liga a Rua Vieira de Morais com a Av.Washington Luiz, no Jardim Aeroporto.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Nelson Guerra",
+        "kind": "councilor",
+        "party": "PFL",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PFL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 700/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=700"
+      }
+    ],
+    "signedAt": "1992-04-08",
+    "bill": "PL 700/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11181-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.181",
+    "title": "Fica denominada Rua Dr. Theodoro Migliano a atual Rua 28 CADLOG 39.085-2 Setor 160, que…",
+    "summary": "Fica denominada Rua Dr. Theodoro Migliano a atual Rua 28 CADLOG 39.085-2 Setor 160, que se inicia na Av. Darcy Reis, Parque dos Príncipes, Butantã.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Andrade Figueira",
+        "kind": "councilor",
+        "party": "PMDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PMDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 703/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=703"
+      }
+    ],
+    "signedAt": "1992-04-09",
+    "bill": "PL 703/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11182-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.182",
+    "title": "Denomina José Gomes da Costa a Rua Particular que sai da Rua Benjamim Capusso e fica…",
+    "summary": "Denomina José Gomes da Costa a Rua Particular que sai da Rua Benjamim Capusso e fica entre a Rua Marcílio Rosseto e Luciano Guerra, em Vila Curuçá, distrito de São Miguel Paulista.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Aurelino de Andrade",
+        "kind": "councilor",
+        "party": "PFL",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PFL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 554/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=554"
+      }
+    ],
+    "signedAt": "1992-04-09",
+    "bill": "PL 554/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11183-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.183",
+    "title": "Institui no âmbito do Município de São Paulo, o \"Dia da Lituânia\" a ser comemorado…",
+    "summary": "Institui no âmbito do Município de São Paulo, o \"Dia da Lituânia\" a ser comemorado anualmente no dia 11 de março.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Edson Falanga",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 724/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=724"
+      }
+    ],
+    "signedAt": "1992-04-09",
+    "bill": "PL 724/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11186-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.186",
+    "title": "Denomina Passagem Lituânia Livre, logradouro público inominado localizado no Distrito de…",
+    "summary": "Denomina Passagem Lituânia Livre, logradouro público inominado localizado no Distrito de Vila Prudente.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adriano Diogo",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 18/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=18"
+      }
+    ],
+    "signedAt": "1992-04-29",
+    "bill": "PL 18/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11187-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.187",
+    "title": "Denomina Rua Marietta Lara de Faria a atual Rua \"A\", localizada no Distrito de Guaianazes",
+    "summary": "Denomina Rua Marietta Lara de Faria a atual Rua \"A\", localizada no Distrito de Guaianazes.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adriano Diogo",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 17/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=17"
+      }
+    ],
+    "signedAt": "1992-04-30",
+    "bill": "PL 17/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11188-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.188",
+    "title": "Dispõe sobre alteração de denominação de logradouro público, no bairro do Imirim",
+    "summary": "Dispõe sobre alteração de denominação de logradouro público, no bairro do Imirim. Passa a denominar-se Praça Padre Costanzo Dalbésio, a atual Praça Nossa Senhora de Fátima.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Antonio Sampaio",
+        "kind": "councilor",
+        "party": "PDS",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PDS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 701/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=701"
+      }
+    ],
+    "signedAt": "1992-05-13",
+    "bill": "PL 701/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11190-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.190",
+    "title": "Dá nova redação à alínea \"d\" do art. 3o. da Lei 10.254, de 23 de dezembro de 1986, que…",
+    "summary": "Dá nova redação à alínea \"d\" do art. 3o. da Lei 10.254, de 23 de dezembro de 1986, que concede o uso de área muicipal à Sociedade de Amigos dos Museus.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 92/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=92"
+      }
+    ],
+    "signedAt": "1992-05-14",
+    "bill": "PL 92/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11191-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.191",
+    "title": "Modifica parcialmente os planos de melhoramentos aprovados pelas Leis 8.871, de 21 de…",
+    "summary": "Modifica parcialmente os planos de melhoramentos aprovados pelas Leis 8.871, de 21 de março de 1979, e 7.186, de 19 de setembro de 1968, em Perdizes e Barra Funda, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 685/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=685"
+      }
+    ],
+    "signedAt": "1992-05-14",
+    "bill": "PL 685/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11193-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.193",
+    "title": "Estabelece a divisa entre os Municípios de São Paulo e Osasco,nos termos do | 2. do art.…",
+    "summary": "Estabelece a divisa entre os Municípios de São Paulo e Osasco,nos termos do | 2. do art. 12 do Ato das Disposições Constitucionais Transitórias e do Acordo Constitucional celebrado entre os dois Municípios, em 25 de setembro de 1991.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 550/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=550"
+      }
+    ],
+    "signedAt": "1992-05-14",
+    "bill": "PL 550/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11194-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.194",
+    "title": "Acrescenta parágrafo 4. ao art. 55, da Lei 10.544, de 31/05/88. (Licitações)",
+    "summary": "Acrescenta parágrafo 4. ao art. 55, da Lei 10.544, de 31/05/88. (Licitações).",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiz Carlos Moura",
+        "kind": "councilor",
+        "party": "PCB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PCB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 419/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=419"
+      }
+    ],
+    "signedAt": "1992-05-16",
+    "bill": "PL 419/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11197-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.197",
+    "title": "Altera a denominação da atual Rua Quarena",
+    "summary": "Altera a denominação da atual Rua Quarena, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Edson Falanga",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 461/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=461"
+      }
+    ],
+    "signedAt": "1992-05-16",
+    "bill": "PL 461/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11198-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.198",
+    "title": "Cria o Plano Turístico Municipal-PLATUM",
+    "summary": "Cria o Plano Turístico Municipal-PLATUM e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Marcos Mendonca",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 328/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=328"
+      }
+    ],
+    "signedAt": "1992-05-20",
+    "bill": "PL 328/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11202-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.202",
+    "title": "Fica instituído o dia 26 de fevereiro o \"Dia do Handebol",
+    "summary": "Fica instituído o dia 26 de fevereiro o \"Dia do Handebol",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Nelson Guerra",
+        "kind": "councilor",
+        "party": "PFL",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PFL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 362/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=362"
+      }
+    ],
+    "signedAt": "1992-05-20",
+    "bill": "PL 362/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11203-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.203",
+    "title": "Institui o Dia da Cultura Racional no 3. domingo do mês de março de cada ano, no…",
+    "summary": "Institui o Dia da Cultura Racional no 3. domingo do mês de março de cada ano, no município de São Paulo, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Eder Jofre",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 444/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=444"
+      }
+    ],
+    "signedAt": "1992-05-20",
+    "bill": "PL 444/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11204-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.204",
+    "title": "Obriga as farmácias a fixarem placas informando o nome do farma cêutico responsável e…",
+    "summary": "Obriga as farmácias a fixarem placas informando o nome do farma cêutico responsável e horário de atendimento ao público, no prin cipal núcleo de atendimento ao público, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Roberto Trípoli",
+        "kind": "councilor",
+        "party": "PV",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PV"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 457/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=457"
+      }
+    ],
+    "signedAt": "1992-05-20",
+    "bill": "PL 457/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11205-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.205",
+    "title": "Dispõe sobre o atendimento ao migrante, nas estações rodoviárias do município de São Paulo",
+    "summary": "Dispõe sobre o atendimento ao migrante, nas estações rodoviárias do município de São Paulo, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Eder Jofre",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 504/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=504"
+      }
+    ],
+    "signedAt": "1992-05-20",
+    "bill": "PL 504/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11206-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.206",
+    "title": "Institui no Município de São Paulo o \"Dia da Casa Verde\", a ser comemorado anualmente na…",
+    "summary": "Institui no Município de São Paulo o \"Dia da Casa Verde\", a ser comemorado anualmente na data de 21 de maio.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Walter Abrahao",
+        "kind": "councilor",
+        "party": "PDS",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PDS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 720/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=720"
+      }
+    ],
+    "signedAt": "1992-05-20",
+    "bill": "PL 720/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11207-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.207",
+    "title": "Denomina Maria Josefina da Conceição logradouro público na Zona Sul, Administração…",
+    "summary": "Denomina Maria Josefina da Conceição logradouro público na Zona Sul, Administração Regional de Santo Amaro.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Italo Cardoso",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 66/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=66"
+      }
+    ],
+    "signedAt": "1992-05-21",
+    "bill": "PL 66/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11208-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.208",
+    "title": "Dispõe sobre denominação de logradouro público no Jardim Nossa Senhora da Consolata",
+    "summary": "Dispõe sobre denominação de logradouro público no Jardim Nossa Senhora da Consolata. Nome indicado: Rua Coronel Walfrido de Carvalho.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Antonio Sampaio",
+        "kind": "councilor",
+        "party": "PPR",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PPR"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 39/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=39"
+      }
+    ],
+    "signedAt": "1992-05-21",
+    "bill": "PL 39/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11209-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.209",
+    "title": "Obriga as instituições financeiras a afixarem, em suas agências e postos de serviço…",
+    "summary": "Obriga as instituições financeiras a afixarem, em suas agências e postos de serviço, cartazes onde constem os valores dos serviços cobrados, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Tita Dias",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 713/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=713"
+      }
+    ],
+    "signedAt": "1992-05-21",
+    "bill": "PL 713/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11210-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.210",
+    "title": "Dispõe sobre a colocação de lixeiras nos passeios públicos",
+    "summary": "Dispõe sobre a colocação de lixeiras nos passeios públicos.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Mauricio Faria",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 449/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=449"
+      }
+    ],
+    "signedAt": "1992-05-20",
+    "bill": "PL 449/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11211-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.211",
+    "title": "Autoriza o Executivo Municipal a celebrar contrato de concessão com a Companhia de…",
+    "summary": "Autoriza o Executivo Municipal a celebrar contrato de concessão com a Companhia de Saneamento Básico do Estado de São Paulo SABESP.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Valfredo Ferreira Silva",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 448/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=448"
+      }
+    ],
+    "signedAt": "1992-05-20",
+    "bill": "PL 448/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11213-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.213",
+    "title": "Proíbe a fabricação, comercialização, distribuição ou veiculação de objetos que…",
+    "summary": "Proíbe a fabricação, comercialização, distribuição ou veiculação de objetos que utilizarem a cruz suástica ou gamada, para o fim de divulgação do nazismo.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Walter Feldman",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 489/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=489"
+      }
+    ],
+    "signedAt": "1992-05-21",
+    "bill": "PL 489/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11214-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.214",
+    "title": "Institui, no âmbito do município, o Programa \"Música para a Comunidade\"",
+    "summary": "Institui, no âmbito do município, o Programa \"Música para a Comunidade\", e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Vital Nolasco",
+        "kind": "councilor",
+        "party": "PCdoB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PCdoB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 384/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=384"
+      }
+    ],
+    "signedAt": "1992-05-20",
+    "bill": "PL 384/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11220-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.220",
+    "title": "Institui a divisão geográfica da área do Municipio em Distritos, revoga a Lei no. 10.932…",
+    "summary": "Institui a divisão geográfica da área do Municipio em Distritos, revoga a Lei no. 10.932, de 15 de janeiro de 1991, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 334/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=334"
+      }
+    ],
+    "signedAt": "1992-05-21",
+    "bill": "PL 334/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11221-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.221",
+    "title": "Denomina \"Rua Arlette Mari\" o logradouro público inominado, si tuado entre a Rua…",
+    "summary": "Denomina \"Rua Arlette Mari\" o logradouro público inominado, si tuado entre a Rua Valadares e Av. Petrônio Portela, Jardim Iracema, Vila Brasilândia.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Tereza Cristina de Souza Lajolo",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 46/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=46"
+      }
+    ],
+    "signedAt": "1992-05-22",
+    "bill": "PL 46/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11222-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.222",
+    "title": "Denomina Herculana Ribeiro da Silva, praça inominada no Jardim Luso Administração…",
+    "summary": "Denomina Herculana Ribeiro da Silva, praça inominada no Jardim Luso Administração Regional de Santo Amaro.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Italo Cardoso",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 94/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=94"
+      }
+    ],
+    "signedAt": "1992-06-12",
+    "bill": "PL 94/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11223-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.223",
+    "title": "Denomina Praça Elias Gabriel Cury o logradouro inominado, cadlog 31.559/1, localizado na…",
+    "summary": "Denomina Praça Elias Gabriel Cury o logradouro inominado, cadlog 31.559/1, localizado na Rua Armando Petrella, Jardim Panorama D'Oeste, Zona Sul da Capital, AR-BT.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Bruno Feder",
+        "kind": "councilor",
+        "party": "PPR",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PPR"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 105/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=105"
+      }
+    ],
+    "signedAt": "1992-06-12",
+    "bill": "PL 105/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11224-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.224",
+    "title": "Denomina Antonio Baradel a travessa conhecida como São Jorge no Jardim Miriam Subdistrito…",
+    "summary": "Denomina Antonio Baradel a travessa conhecida como São Jorge no Jardim Miriam Subdistrito de Jabaquara.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Arselino Tatto",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 708/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=708"
+      }
+    ],
+    "signedAt": "1992-06-12",
+    "bill": "PL 708/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11225-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.225",
+    "title": "Aprova plano de alinhamento da Rua Antonio Ortega Haro, em São Miguel Paulista",
+    "summary": "Aprova plano de alinhamento da Rua Antonio Ortega Haro, em São Miguel Paulista, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 45/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=45"
+      }
+    ],
+    "signedAt": "1992-06-17",
+    "bill": "PL 45/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11226-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.226",
+    "title": "Deispõe sobre denominação de logradouro público, no bairro da Casa Verde",
+    "summary": "Deispõe sobre denominação de logradouro público, no bairro da Casa Verde. Nome indicado: Rua Professora Wilma de Oliveira Vieira.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Antonio Sampaio",
+        "kind": "councilor",
+        "party": "PPR",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PPR"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 102/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=102"
+      }
+    ],
+    "signedAt": "1992-06-17",
+    "bill": "PL 102/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11229-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.229",
+    "title": "Dispõe sobre o Estatuto do Magistério Público Municipal",
+    "summary": "Dispõe sobre o Estatuto do Magistério Público Municipal, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 623/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=623"
+      }
+    ],
+    "signedAt": "1992-06-27",
+    "bill": "PL 623/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11230-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.230",
+    "title": "Dispõe sobre denominação de logradouro público no bairro de Jar dim São Bento",
+    "summary": "Dispõe sobre denominação de logradouro público no bairro de Jar dim São Bento. Nome indicado: Praça Vera Lucia Aroca Zan.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Antonio Sampaio",
+        "kind": "councilor",
+        "party": "PPR",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PPR"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 115/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=115"
+      }
+    ],
+    "signedAt": "1992-07-03",
+    "bill": "PL 115/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11231-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.231",
+    "title": "Dispõe sobre a criação de cargos e funções no Quadro de Ativida des Artísticas",
+    "summary": "Dispõe sobre a criação de cargos e funções no Quadro de Ativida des Artísticas; revaloriza a respectiva escala de vencimentos, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 642/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=642"
+      }
+    ],
+    "signedAt": "1992-07-07",
+    "bill": "PL 642/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11232-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.232",
+    "title": "Dispõe sobre as Diretrizes Orçamentárias para o ano de 1993",
+    "summary": "Dispõe sobre as Diretrizes Orçamentárias para o ano de 1993, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 114/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=114"
+      }
+    ],
+    "signedAt": "1992-07-17",
+    "bill": "PL 114/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11234-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.234",
+    "title": "Denomina Esplanada Lina Bo Bardi, o espaço público situado sob o vão livre do Museu de…",
+    "summary": "Denomina Esplanada Lina Bo Bardi, o espaço público situado sob o vão livre do Museu de Arte de São Paulo, à Av. Paulista.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Arnaldo Madeira",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 98/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=98"
+      }
+    ],
+    "signedAt": "1992-08-14",
+    "bill": "PL 98/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11235-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.235",
+    "title": "Institui o \"Dia Municipal de Defesa Civil",
+    "summary": "Institui o \"Dia Municipal de Defesa Civil",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Ushitaro Kamia",
+        "kind": "councilor",
+        "party": "PSB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 149/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=149"
+      }
+    ],
+    "signedAt": "1992-08-19",
+    "bill": "PL 149/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11236-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.236",
+    "title": "Denomina Koichiro Yahara a Viela sem nome, localizada no Distrito de Vila Medeiros",
+    "summary": "Denomina Koichiro Yahara a Viela sem nome, localizada no Distrito de Vila Medeiros.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Ushitaro Kamia",
+        "kind": "councilor",
+        "party": "PSB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 140/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=140"
+      }
+    ],
+    "signedAt": "1992-08-21",
+    "bill": "PL 140/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11237-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.237",
+    "title": "Denomina Praça do Caminhoneiro a Praça sem nome, localizada entre as Av. João Simão de…",
+    "summary": "Denomina Praça do Caminhoneiro a Praça sem nome, localizada entre as Av. João Simão de Castro e Av. do Poeta na Vila Sabrina.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Ushitaro Kamia",
+        "kind": "councilor",
+        "party": "PSB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 155/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=155"
+      }
+    ],
+    "signedAt": "1992-08-20",
+    "bill": "PL 155/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11239-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.239",
+    "title": "Dispõe sobre a criação de cargos de Assistente Social no Quadro Geral do Pessoal",
+    "summary": "Dispõe sobre a criação de cargos de Assistente Social no Quadro Geral do Pessoal, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 263/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=263"
+      }
+    ],
+    "signedAt": "1992-08-25",
+    "bill": "PL 263/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11240-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.240",
+    "title": "Denomina Coronel Alonso Tenório Diniz a Praça sem denominação , situada no Jardim…",
+    "summary": "Denomina Coronel Alonso Tenório Diniz a Praça sem denominação , situada no Jardim Virgínia Bianca - 22o. subdistrito Tucuruvi.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Antonio Sampaio",
+        "kind": "councilor",
+        "party": "PPR",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PPR"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 175/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=175"
+      }
+    ],
+    "signedAt": "1992-09-23",
+    "bill": "PL 175/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11242-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.242",
+    "title": "Dispõe sobre o Grande Conselho Municipal do Idoso",
+    "summary": "Dispõe sobre o Grande Conselho Municipal do Idoso, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 62/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=62"
+      }
+    ],
+    "signedAt": "1992-09-25",
+    "bill": "PL 62/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11244-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.244",
+    "title": "Denomina Antonio Pinto Ferreira Filho a Rua Particular, esquina com a Rua Manuel Bueno da…",
+    "summary": "Denomina Antonio Pinto Ferreira Filho a Rua Particular, esquina com a Rua Manuel Bueno da Fonseca, no Jardim Camargo Novo, distrito de Itaim Paulista.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Aurelino de Andrade",
+        "kind": "councilor",
+        "party": "PFL",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PFL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 171/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=171"
+      }
+    ],
+    "signedAt": "1992-09-29",
+    "bill": "PL 171/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11245-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.245",
+    "title": "Denomina Rua Douglas Labate Filho, a vila sem nome, localizada no número 212 da Rua…",
+    "summary": "Denomina Rua Douglas Labate Filho, a vila sem nome, localizada no número 212 da Rua Alencar Araripe.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Osvaldo Giannotti",
+        "kind": "councilor",
+        "party": "PPR",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PPR"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 154/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=154"
+      }
+    ],
+    "signedAt": "1992-09-29",
+    "bill": "PL 154/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11246-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.246",
+    "title": "Institui, no Município de São Paulo, o \"Dia Nacional da Austria",
+    "summary": "Institui, no Município de São Paulo, o \"Dia Nacional da Austria",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Jamil Achoa",
+        "kind": "councilor",
+        "party": "PMDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PMDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 207/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=207"
+      }
+    ],
+    "signedAt": "1992-09-29",
+    "bill": "PL 207/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11247-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.247",
+    "title": "Cria o Fundo Municipal dos Direitos da Criança e do Adolescente FUMCAD",
+    "summary": "Cria o Fundo Municipal dos Direitos da Criança e do Adolescente FUMCAD, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 83/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=83"
+      }
+    ],
+    "signedAt": "1992-10-01",
+    "bill": "PL 83/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11249-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.249",
+    "title": "Reestabelece cargos de Nutricionista, altera parcialmente a Lei 10.788, de 08 de dezembro…",
+    "summary": "Reestabelece cargos de Nutricionista, altera parcialmente a Lei 10.788, de 08 de dezembro de 1989, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 147/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=147"
+      }
+    ],
+    "signedAt": "1992-10-01",
+    "bill": "PL 147/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11253-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.253",
+    "title": "Dá nova redação aos artigos 1. e 3. da Lei n. 11.021, de 1 de julho de 1991. (Cardápios…",
+    "summary": "Dá nova redação aos artigos 1. e 3. da Lei n. 11.021, de 1 de julho de 1991. (Cardápios de restaurantes).",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Andrade Figueira",
+        "kind": "councilor",
+        "party": "PMDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PMDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 452/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=452"
+      }
+    ],
+    "signedAt": "1992-10-06",
+    "bill": "PL 452/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11254-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.254",
+    "title": "Institui, no Município de São Paulo, o Dia do Treinador Esportivo",
+    "summary": "Institui, no Município de São Paulo, o Dia do Treinador Esportivo, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Walter Abrahao",
+        "kind": "councilor",
+        "party": "PDS",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PDS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 436/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=436"
+      }
+    ],
+    "signedAt": "1992-10-06",
+    "bill": "PL 436/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11256-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.256",
+    "title": "Isenta de pagamento de ingresso em jogos de futebol, oficiais e amistosos, no Estádio…",
+    "summary": "Isenta de pagamento de ingresso em jogos de futebol, oficiais e amistosos, no Estádio Paulo Machado de Carvalho, menores de 12 anos e maiores de 60 anos de idade, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Gabriel Ortega",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 426/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=426"
+      }
+    ],
+    "signedAt": "1992-10-06",
+    "bill": "PL 426/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11257-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.257",
+    "title": "Dispõe sobre a criação do serviço de rádio-perua para pessoas de ficientes físicas no…",
+    "summary": "Dispõe sobre a criação do serviço de rádio-perua para pessoas de ficientes físicas no município de São Paulo, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Arselino Tatto",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 367/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=367"
+      }
+    ],
+    "signedAt": "1992-10-08",
+    "bill": "PL 367/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11258-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.258",
+    "title": "Cria cargos para o Distrito de Saúde de Vila Maria, da Secretaria Municipla da Saúde",
+    "summary": "Cria cargos para o Distrito de Saúde de Vila Maria, da Secretaria Municipla da Saúde, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 328/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=328"
+      }
+    ],
+    "signedAt": "1992-10-08",
+    "bill": "PL 328/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11259-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.259",
+    "title": "Altera a Lei 10.544, de 31/05/88 que dispõe sobre licitações,con cursos e contratações de…",
+    "summary": "Altera a Lei 10.544, de 31/05/88 que dispõe sobre licitações,con cursos e contratações de serviços, obras, compras, alienações, concessões e locações da Administração Direta e das Autarquias do Município e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Italo Cardoso",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 476/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=476"
+      }
+    ],
+    "signedAt": "1992-10-09",
+    "bill": "PL 476/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11261-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.261",
+    "title": "Institui o Dia do Bairro de Engenheiro Goulart",
+    "summary": "Institui o Dia do Bairro de Engenheiro Goulart, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Bruno Feder",
+        "kind": "councilor",
+        "party": "PPR",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PPR"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 228/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=228"
+      }
+    ],
+    "signedAt": "1992-10-17",
+    "bill": "PL 228/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11262-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.262",
+    "title": "Fica instituída a semana que inclui o dia 06 de setembro para co memorar a \"Semana das…",
+    "summary": "Fica instituída a semana que inclui o dia 06 de setembro para co memorar a \"Semana das Ilhas Canárias",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Nelson Guerra",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 286/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=286"
+      }
+    ],
+    "signedAt": "1992-10-17",
+    "bill": "PL 286/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11264-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.264",
+    "title": "Denomina Praça Dom Jose Thuler, o logradouro público inominado localizado entre as Ruas…",
+    "summary": "Denomina Praça Dom Jose Thuler, o logradouro público inominado localizado entre as Ruas Salvador Caruso e Felipe dos Santos e a Travessa Padre Walter Shewiora na Vila Ipojuca AR Lapa.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Paulo Kobayashi",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 271/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=271"
+      }
+    ],
+    "signedAt": "1992-10-17",
+    "bill": "PL 271/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11265-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.265",
+    "title": "Denomina Praça Olimar Feder Agosti o espaço livre (EL) contido no setor 300, entre as…",
+    "summary": "Denomina Praça Olimar Feder Agosti o espaço livre (EL) contido no setor 300, entre as quadras de ns. 10, 29 e 22, na confluência com a Rua Pacoba (cadlog 60893-9) e a Rua Existente (cadlog número 41279-1), Jardim Panorama D´Oeste, AR-BT.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Bruno Feder",
+        "kind": "councilor",
+        "party": "PPR",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PPR"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 250/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=250"
+      }
+    ],
+    "signedAt": "1992-10-17",
+    "bill": "PL 250/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11266-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.266",
+    "title": "Denomina Irmã Aninha, a Praça localizada no Parque Novo Mundo , Distrito de Vila Maria",
+    "summary": "Denomina Irmã Aninha, a Praça localizada no Parque Novo Mundo , Distrito de Vila Maria.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Ushitaro Kamia",
+        "kind": "councilor",
+        "party": "PSB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 258/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=258"
+      }
+    ],
+    "signedAt": "1992-10-20",
+    "bill": "PL 258/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11267-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.267",
+    "title": "Denomina Noemia Ribeiro Azanha a Travessa sem nome localizada na altura do número 1542…",
+    "summary": "Denomina Noemia Ribeiro Azanha a Travessa sem nome localizada na altura do número 1542, da Av. Edu Chaves, no bairro de Parque Edu Chaves, Distrito de Tucuruvi.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Ushitaro Kamia",
+        "kind": "councilor",
+        "party": "PSB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 253/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=253"
+      }
+    ],
+    "signedAt": "1992-10-20",
+    "bill": "PL 253/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11268-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.268",
+    "title": "Fica denominada Rua Semy Jacob José Sauda, a atual Rua 22CADLOG 30.349-6, setor 160, com…",
+    "summary": "Fica denominada Rua Semy Jacob José Sauda, a atual Rua 22CADLOG 30.349-6, setor 160, com início na Av. Darcy Reis (antiga Av. A), Parque dos Príncipes- Butantã.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Andrade Figueira",
+        "kind": "councilor",
+        "party": "PMDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PMDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 260/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=260"
+      }
+    ],
+    "signedAt": "1992-10-22",
+    "bill": "PL 260/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11269-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.269",
+    "title": "Denomina Azerbaijão a viela sem nome localizada na altura do nú mero 180, da Rua Major…",
+    "summary": "Denomina Azerbaijão a viela sem nome localizada na altura do nú mero 180, da Rua Major Roberto dos Santos, no bairro de Vila Medeiros, Distrito de Vila Medeiros.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Ushitaro Kamia",
+        "kind": "councilor",
+        "party": "PSB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 256/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=256"
+      }
+    ],
+    "signedAt": "1992-10-22",
+    "bill": "PL 256/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11270-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.270",
+    "title": "Reorganiza a carreira de Agente Vistor",
+    "summary": "Reorganiza a carreira de Agente Vistor; dá nova redação a dispo sitivos das Leis 10.224, de 15 de dezembro de 1986 e 9.480, de 08 de junho de 1982, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 315/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=315"
+      }
+    ],
+    "signedAt": "1992-10-23",
+    "bill": "PL 315/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11271-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.271",
+    "title": "Denomina \"Ponte Presidente Jânio Quadros\" a Ponte da Vila Maria, sobre o Rio Tietê",
+    "summary": "Denomina \"Ponte Presidente Jânio Quadros\" a Ponte da Vila Maria, sobre o Rio Tietê.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Gabriel Ortega",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 42/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=42"
+      }
+    ],
+    "signedAt": "1992-11-11",
+    "bill": "PL 42/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11272-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.272",
+    "title": "Dispõe sobre a obrigatoriedade de identificação dos estabeleci mentos de ensino em…",
+    "summary": "Dispõe sobre a obrigatoriedade de identificação dos estabeleci mentos de ensino em veículos de transporte escolar, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Antonio Jose da Silva Filho (biro-biro)",
+        "kind": "councilor",
+        "party": "PDS",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PDS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 456/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=456"
+      }
+    ],
+    "signedAt": "1992-11-13",
+    "bill": "PL 456/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11273-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.273",
+    "title": "Dispõe sobre desdobro econômico de lote",
+    "summary": "Dispõe sobre desdobro econômico de lote e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Teresinha Martins",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 445/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=445"
+      }
+    ],
+    "signedAt": "1992-11-13",
+    "bill": "PL 445/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11276-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.276",
+    "title": "Dispõe sobre o ingresso, no serviço público municipal, de pessoas portadores de…",
+    "summary": "Dispõe sobre o ingresso, no serviço público municipal, de pessoas portadores de deficiência física ou sensorial, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 477/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=477"
+      }
+    ],
+    "signedAt": "1992-11-12",
+    "bill": "PL 477/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11277-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.277",
+    "title": "Autoriza o Executivo a conceder o uso de creches e escolas nas horas livres, finais de…",
+    "summary": "Autoriza o Executivo a conceder o uso de creches e escolas nas horas livres, finais de semana e feriados.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Valfredo Ferreira Silva",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 609/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=609"
+      }
+    ],
+    "signedAt": "1992-11-12",
+    "bill": "PL 609/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11278-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.278",
+    "title": "Fica denominada Rua Giuseppina Aristico dos Santos, a atual Rua 50N Cadlog 44.570-3…",
+    "summary": "Fica denominada Rua Giuseppina Aristico dos Santos, a atual Rua 50N Cadlog 44.570-3, setor 78 com início na Rua 48N e término em balão de retorno, 90 m além do início City América II Pirituba.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Alfredo Martins",
+        "kind": "councilor",
+        "party": "PFL",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PFL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 277/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=277"
+      }
+    ],
+    "signedAt": "1992-11-17",
+    "bill": "PL 277/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11280-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.280",
+    "title": "Reestabelece cargos de Assistente Social",
+    "summary": "Reestabelece cargos de Assistente Social; altera parcialmente a Lei 10.788, de 8 de dezembro de 1989, revoga a alínea \"d\" do inci so I do art. 2o. da Lei 10.860, de 28 de junho de 1990, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 221/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=221"
+      }
+    ],
+    "signedAt": "1992-11-18",
+    "bill": "PL 221/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11281-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.281",
+    "title": "Institui, no âmbito do Município de São Paulo, a Mostra Internacional de Cinema",
+    "summary": "Institui, no âmbito do Município de São Paulo, a Mostra Internacional de Cinema.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Edson Falanga",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 273/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=273"
+      }
+    ],
+    "signedAt": "1992-11-18",
+    "bill": "PL 273/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11282-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.282",
+    "title": "Autoriza o Executivo Municipal a alterar a denominação da Rua Pouso do Capim Grosso…",
+    "summary": "Autoriza o Executivo Municipal a alterar a denominação da Rua Pouso do Capim Grosso CADLOG 65.659/3, no Jardim Santo André, para Rua Jorge Carlos de Almeida, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Devanir Ribeiro",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 704/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=704"
+      }
+    ],
+    "signedAt": "1992-11-20",
+    "bill": "PL 704/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11283-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.283",
+    "title": "Denomina Iocinori Hatanaka, a praça sem nome, no Distrito de Vila Medeiros",
+    "summary": "Denomina Iocinori Hatanaka, a praça sem nome, no Distrito de Vila Medeiros.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Ushitaro Kamia",
+        "kind": "councilor",
+        "party": "PSB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 109/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=109"
+      }
+    ],
+    "signedAt": "1992-11-20",
+    "bill": "PL 109/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11284-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.284",
+    "title": "Fica denominada Praça José Procópio da Rocha, a praça inominada , localizada no…",
+    "summary": "Fica denominada Praça José Procópio da Rocha, a praça inominada , localizada no entroncamento das Ruas Tequici e Papanouva, em frente à Praça Ema Itália Bufarah Vila Granada.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Alfredo Martins",
+        "kind": "councilor",
+        "party": "PFL",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PFL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 314/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=314"
+      }
+    ],
+    "signedAt": "1992-11-20",
+    "bill": "PL 314/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11285-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.285",
+    "title": "Fica denominado Praça Orlando Mattos, o espaço livre localizado , na confluência das Ruas…",
+    "summary": "Fica denominado Praça Orlando Mattos, o espaço livre localizado , na confluência das Ruas Grumixaba e do Cepo, no bairro Eldorado.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Alfredo Martins",
+        "kind": "councilor",
+        "party": "PFL",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PFL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 317/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=317"
+      }
+    ],
+    "signedAt": "1992-11-20",
+    "bill": "PL 317/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11286-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.286",
+    "title": "Denomina Campanella AntÔnio,a Rua S/nome, entre a Rua Ovídio Lopes e Guilherme de…",
+    "summary": "Denomina Campanella AntÔnio,a Rua S/nome, entre a Rua Ovídio Lopes e Guilherme de Oliveira Sá, no Parque Boturussu, Ermelino Matarazzo.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Aurelino de Andrade",
+        "kind": "councilor",
+        "party": "PFL",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PFL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 319/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=319"
+      }
+    ],
+    "signedAt": "1992-11-20",
+    "bill": "PL 319/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11287-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.287",
+    "title": "Reorganiza o Conselho Municipal de Cultura",
+    "summary": "Reorganiza o Conselho Municipal de Cultura, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 503/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=503"
+      }
+    ],
+    "signedAt": "1992-11-24",
+    "bill": "PL 503/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11290-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.290",
+    "title": "Institui o Dia do Parque da Aclimação",
+    "summary": "Institui o Dia do Parque da Aclimação, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Roberto Trípoli",
+        "kind": "councilor",
+        "party": "PV",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PV"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 278/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=278"
+      }
+    ],
+    "signedAt": "1992-11-24",
+    "bill": "PL 278/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11293-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.293",
+    "title": "Cria o Acervo da Memória e do Viver Afro-Brasileiro",
+    "summary": "Cria o Acervo da Memória e do Viver Afro-Brasileiro, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Vital Nolasco",
+        "kind": "councilor",
+        "party": "PCdoB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PCdoB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 151/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=151"
+      }
+    ],
+    "signedAt": "1992-11-27",
+    "bill": "PL 151/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11294-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.294",
+    "title": "Dispõe sobre a obrigatoriedade de distribuição, pelas companhias distribuidoras de gás…",
+    "summary": "Dispõe sobre a obrigatoriedade de distribuição, pelas companhias distribuidoras de gás engarrafado de placa indicativa da necessi dade do produto pelos consumidores, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Walter Abrahao",
+        "kind": "councilor",
+        "party": "PPR",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PPR"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 12/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=12"
+      }
+    ],
+    "signedAt": "1992-11-26",
+    "bill": "PL 12/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11296-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.296",
+    "title": "Acrescenta alínea no art. 15 e altera a redação do art. 42, inciso II, Grupo B, ítem XV…",
+    "summary": "Acrescenta alínea no art. 15 e altera a redação do art. 42, inciso II, Grupo B, ítem XV, da Lei 7.329 de 11 de julho de 1969, que estabelece normas para execução de serviço de transporte de passageiro em veículos de aluguel à taxímetro.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adriano Diogo",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 100/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=100"
+      }
+    ],
+    "signedAt": "1992-11-28",
+    "bill": "PL 100/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11297-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.297",
+    "title": "Denomina \"Praça Vereador João Aparecido de Paula\", a atual Praça da Conquista, situada no…",
+    "summary": "Denomina \"Praça Vereador João Aparecido de Paula\", a atual Praça da Conquista, situada no distrito de Vila Matilde, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 212/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=212"
+      }
+    ],
+    "signedAt": "1992-11-28",
+    "bill": "PL 212/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11298-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.298",
+    "title": "Autoriza a abertura de crédito adicional suplementar para a Secre taria Munic.de…",
+    "summary": "Autoriza a abertura de crédito adicional suplementar para a Secre taria Munic.de Transportes-SMT,objetivando o remanejamento de suas dotações,p/dar continuidade à Municipalização dos Transportes Coletivos,e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 356/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=356"
+      }
+    ],
+    "signedAt": "1992-11-27",
+    "bill": "PL 356/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11299-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.299",
+    "title": "Autoriza a abertura de crédito adicional suplementar, objetivando a complementacão de…",
+    "summary": "Autoriza a abertura de crédito adicional suplementar, objetivando a complementacão de recursos necessários à aquisicão de gêneros alimentícios pela Secret. Munic. de abast. de Merenda escolar e Dis.de refei. ãos serv. Municipais e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 321/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=321"
+      }
+    ],
+    "signedAt": "1992-11-28",
+    "bill": "PL 321/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11300-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.300",
+    "title": "Dispõe sobre a criação e orgnização do Serviço de Apoio Jurídico à População Necessitada",
+    "summary": "Dispõe sobre a criação e orgnização do Serviço de Apoio Jurídico à População Necessitada, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 698/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=698"
+      }
+    ],
+    "signedAt": "1992-12-10",
+    "bill": "PL 698/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11302-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.302",
+    "title": "Denomina Praça Antonio Russo, a praça sem denominação sita á Av. Paula Ferreira, altura…",
+    "summary": "Denomina Praça Antonio Russo, a praça sem denominação sita á Av. Paula Ferreira, altura do no. 1789, em Pirituba, Administração Regional Pirituba Jaraguá.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Osvaldo Sanches",
+        "kind": "councilor",
+        "party": "PPR",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PPR"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 75/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=75"
+      }
+    ],
+    "signedAt": "1992-12-16",
+    "bill": "PL 75/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11304-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.304",
+    "title": "Autoriza o Executivo Municipal a denominar de Av. Dr. Bernardino Brito Fonseca de…",
+    "summary": "Autoriza o Executivo Municipal a denominar de Av. Dr. Bernardino Brito Fonseca de Carvalho, a marginal do Córrego Gamelinha Vila Matilde.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Joao Aparecido de Paula",
+        "kind": "councilor",
+        "party": "PFL",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PFL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 665/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=665"
+      }
+    ],
+    "signedAt": "1992-12-16",
+    "bill": "PL 665/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11305-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.305",
+    "title": "Obriga todos os órgãos municipais que usem gás liquefeito a man terem em suas…",
+    "summary": "Obriga todos os órgãos municipais que usem gás liquefeito a man terem em suas instalações, detectores de vazamento de gás nos locais onde haja risco.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Julio Cesar Caligiuri",
+        "kind": "councilor",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 657/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=657"
+      }
+    ],
+    "signedAt": "1992-12-16",
+    "bill": "PL 657/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11306-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.306",
+    "title": "Denomina a rua inominada, Cadlog 31231-1, localizada na Vila Pro gredidor, Caxingui",
+    "summary": "Denomina a rua inominada, Cadlog 31231-1, localizada na Vila Pro gredidor, Caxingui, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Edson Falanga",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 112/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=112"
+      }
+    ],
+    "signedAt": "1992-12-16",
+    "bill": "PL 112/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11307-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.307",
+    "title": "Autoria a abertura de crédito adicional suplementar,objetivando a complementacão de…",
+    "summary": "Autoria a abertura de crédito adicional suplementar,objetivando a complementacão de recursos necessários ao pagamento da Secret. de Serv.e Obras SSO. referentes à operacão e Manutencão de Estacoes de Transbordo, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 322/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=322"
+      }
+    ],
+    "signedAt": "1992-12-15",
+    "bill": "PL 322/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11312-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.312",
+    "title": "Estende,ao Bloco inferior do Edifício Trianon,a concessão adminis trativa de uso…",
+    "summary": "Estende,ao Bloco inferior do Edifício Trianon,a concessão adminis trativa de uso outorgada pela lei 7.192, de 3 de outubro de 1968, ao Museu de Arte de São Paulo \"Assis Chateaubriand\" Masp, atual denominação da Assos.Museu de Arte, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 344/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=344"
+      }
+    ],
+    "signedAt": "1992-12-22",
+    "bill": "PL 344/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11313-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.313",
+    "title": "Institui no âmbito da Secretaria Municipal da Saúde, o Programa de Prevenção à…",
+    "summary": "Institui no âmbito da Secretaria Municipal da Saúde, o Programa de Prevenção à Mortalidade Materna e os Comitês de Mortalidade Materna, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 181/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=181"
+      }
+    ],
+    "signedAt": "1992-12-21",
+    "bill": "PL 181/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11314-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.314",
+    "title": "Autoriza o Executivo a ceder à Ação Social Largo 13, mediante con cessão administrativa…",
+    "summary": "Autoriza o Executivo a ceder à Ação Social Largo 13, mediante con cessão administrativa, o uso de área municipal, e dá outras provi dências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 157/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=157"
+      }
+    ],
+    "signedAt": "1992-12-22",
+    "bill": "PL 157/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11315-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.315",
+    "title": "Dispõe sobre o Conselho Municipal da Pessoa Deficiente CMPD",
+    "summary": "Dispõe sobre o Conselho Municipal da Pessoa Deficiente CMPD, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 267/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=267"
+      }
+    ],
+    "signedAt": "1992-12-22",
+    "bill": "PL 267/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11317-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.317",
+    "title": "Autoriza a Prefeitura a impor restrições à circulação de veículos na área central da…",
+    "summary": "Autoriza a Prefeitura a impor restrições à circulação de veículos na área central da cidade.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Tereza Cristina de Souza Lajolo",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 640/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=640"
+      }
+    ],
+    "signedAt": "1992-12-22",
+    "bill": "PL 640/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11318-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.318",
+    "title": "Determina a obrigatoriedade de publicacão,pelo Executivo, do cronograma físico-financeiro…",
+    "summary": "Determina a obrigatoriedade de publicacão,pelo Executivo, do cronograma físico-financeiro das obras contratadas pela Administracão Direta e Indireta, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Arnaldo Madeira",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 332/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=332"
+      }
+    ],
+    "signedAt": "1992-12-22",
+    "bill": "PL 332/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11319-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.319",
+    "title": "Altera denominação de logradouro público, para Rua Talmud Thorá",
+    "summary": "Altera denominação de logradouro público, para Rua Talmud Thorá.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Marcos Mendonca",
+        "kind": "councilor",
+        "party": "PSDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 216/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=216"
+      }
+    ],
+    "signedAt": "1992-12-22",
+    "bill": "PL 216/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11321-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.321",
+    "title": "Cria a Coordenadoria Especial do Negro CONE",
+    "summary": "Cria a Coordenadoria Especial do Negro CONE, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 61/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=61"
+      }
+    ],
+    "signedAt": "1992-12-23",
+    "bill": "PL 61/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11322-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.322",
+    "title": "Dispõe sobre a criação no âmbito do Municipio de São Paulo, de bo bolsões residênciais",
+    "summary": "Dispõe sobre a criação no âmbito do Municipio de São Paulo, de bo bolsões residênciais, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Chico Whitaker",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 327/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=327"
+      }
+    ],
+    "signedAt": "1992-12-23",
+    "bill": "PL 327/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11323-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.323",
+    "title": "Dispõe sobre a criação do Centro de Tratamento Odontológico para Aidéticos no Município",
+    "summary": "Dispõe sobre a criação do Centro de Tratamento Odontológico para Aidéticos no Município.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Jooji Hato",
+        "kind": "councilor",
+        "party": "PMDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PMDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 483/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=483"
+      }
+    ],
+    "signedAt": "1992-12-24",
+    "bill": "PL 483/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11324-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.324",
+    "title": "Autoriza o Poder Executivo a celebrar convênio e a contrair em préstimo junto ao Governo…",
+    "summary": "Autoriza o Poder Executivo a celebrar convênio e a contrair em préstimo junto ao Governo do Estado de São Paulo, objetivando implementação do Programa de Recuperação Urbana e Saneamento Ambiental da Bacia do Guarapiranga, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 264/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=264"
+      }
+    ],
+    "signedAt": "1992-12-29",
+    "bill": "PL 264/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11325-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.325",
+    "title": "Dispõe sobre a criação de Casas de Cultura na Secretaria Munici pal de Cultura",
+    "summary": "Dispõe sobre a criação de Casas de Cultura na Secretaria Munici pal de Cultura, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 217/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=217"
+      }
+    ],
+    "signedAt": "1992-12-30",
+    "bill": "PL 217/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11327-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.327",
+    "title": "Dispõe sobre a criação do BSP Banco de São Paulo",
+    "summary": "Dispõe sobre a criação do BSP Banco de São Paulo.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Bruno Feder",
+        "kind": "councilor",
+        "party": "PDS",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PDS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 432/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=432"
+      }
+    ],
+    "signedAt": "1992-12-31",
+    "bill": "PL 432/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11331-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.331",
+    "title": "Autoriza a abertura de Credito Adicional Suplementar,para a Secretaria Municipal do Bem…",
+    "summary": "Autoriza a abertura de Credito Adicional Suplementar,para a Secretaria Municipal do Bem Estar Social Sebes, 0bjetivando a Continuidade dos Convênios que visam o atendimento a Criança e Menores, e da outras providencias.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 403/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=403"
+      }
+    ],
+    "signedAt": "1992-12-31",
+    "bill": "PL 403/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11332-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.332",
+    "title": "Autoriza a abertura de crédito adicional suplementar objetivando a complementação de…",
+    "summary": "Autoriza a abertura de crédito adicional suplementar objetivando a complementação de recursos necessários ao pgto de despesas com locação de imóveis utilizados pelas Creches, Centros de Convivência e prédios das SURDES, da SEBES, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 177/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=177"
+      }
+    ],
+    "signedAt": "1992-12-31",
+    "bill": "PL 177/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11333-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.333",
+    "title": "Autoriza a abertura de credito adicional suplementar, para a secretaia de vias…",
+    "summary": "Autoriza a abertura de credito adicional suplementar, para a secretaia de vias publicas-s.v.p., objetivando viabilizar o atendimento de despesas com o consumo de energia eletrica e a manuten cao da rede de iluminacao pública, e da outras providencias.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 399/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=399"
+      }
+    ],
+    "signedAt": "1992-12-31",
+    "bill": "PL 399/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11334-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.334",
+    "title": "Altera a legislacão relativa ao Imposto Predial Urbano,concede isencão do Imposto Predial…",
+    "summary": "Altera a legislacão relativa ao Imposto Predial Urbano,concede isencão do Imposto Predial e taxas remuneratórias para imóveis que especifica,concede desconto no valor da Taxa de Conservacão de Vias e Logradouros Públicos, e dá outras Providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 340/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=340"
+      }
+    ],
+    "signedAt": "1992-12-31",
+    "bill": "PL 340/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11335-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.335",
+    "title": "Concede isencão das Taxas de Conservacão de Vias e Logradouros Públicos,de Limpeza…",
+    "summary": "Concede isencão das Taxas de Conservacão de Vias e Logradouros Públicos,de Limpeza Pública e de Combate a Sinistros, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 339/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=339"
+      }
+    ],
+    "signedAt": "1992-12-31",
+    "bill": "PL 339/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11336-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.336",
+    "title": "Cria a Coordenadoria Especial da Mulher CEM",
+    "summary": "Cria a Coordenadoria Especial da Mulher CEM, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 60/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=60"
+      }
+    ],
+    "signedAt": "1992-12-31",
+    "bill": "PL 60/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11337-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.337",
+    "title": "Estima a Receita e fixa a Despesa das Administracão Direta e Indireta do Municipio de São…",
+    "summary": "Estima a Receita e fixa a Despesa das Administracão Direta e Indireta do Municipio de São Paulo, para o exercício de l993 e, dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 336/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=336"
+      }
+    ],
+    "signedAt": "1992-12-31",
+    "bill": "PL 336/1992"
+  },
+  {
+    "id": "municipal-3550308-lei-11338-1992",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.338",
+    "title": "Concede isencão e desconto do Imposto Territorial Urbano incidente sobre imóveis situados…",
+    "summary": "Concede isencão e desconto do Imposto Territorial Urbano incidente sobre imóveis situados em àrea de Protecão aos Mananciais, e dá outras providências.",
+    "year": 1992,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 338/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=338"
+      }
+    ],
+    "signedAt": "1992-12-31",
+    "bill": "PL 338/1992"
+  }
+]

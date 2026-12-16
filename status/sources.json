@@ -156,6 +156,147 @@
     "lastRun": "2026-12-16T02:35:19Z",
     "lastSuccess": "2026-12-15T02:28:28Z"
   },
+  "camara-municipal-aracaju": {
+    "status": "planned",
+    "records": null,
+    "since": null
+  },
+  "camara-municipal-belem": {
+    "status": "planned",
+    "records": null,
+    "since": null
+  },
+  "camara-municipal-belo-horizonte": {
+    "status": "planned",
+    "records": null,
+    "since": null
+  },
+  "camara-municipal-boa-vista": {
+    "status": "failing",
+    "records": null,
+    "since": null,
+    "lastRun": "2026-12-16T03:55:41Z"
+  },
+  "camara-municipal-campo-grande": {
+    "status": "planned",
+    "records": null,
+    "since": null
+  },
+  "camara-municipal-cuiaba": {
+    "status": "planned",
+    "records": null,
+    "since": null
+  },
+  "camara-municipal-curitiba": {
+    "status": "planned",
+    "records": null,
+    "since": null
+  },
+  "camara-municipal-florianopolis": {
+    "status": "planned",
+    "records": null,
+    "since": null
+  },
+  "camara-municipal-fortaleza": {
+    "status": "failing",
+    "records": null,
+    "since": null,
+    "lastRun": "2026-12-16T03:55:41Z"
+  },
+  "camara-municipal-goiania": {
+    "status": "planned",
+    "records": null,
+    "since": null
+  },
+  "camara-municipal-joao-pessoa": {
+    "status": "failing",
+    "records": null,
+    "since": null,
+    "lastRun": "2026-12-16T03:55:41Z"
+  },
+  "camara-municipal-macapa": {
+    "status": "planned",
+    "records": null,
+    "since": null
+  },
+  "camara-municipal-maceio": {
+    "status": "planned",
+    "records": null,
+    "since": null
+  },
+  "camara-municipal-manaus": {
+    "status": "failing",
+    "records": null,
+    "since": null,
+    "lastRun": "2026-12-16T03:55:41Z"
+  },
+  "camara-municipal-natal": {
+    "status": "failing",
+    "records": null,
+    "since": null,
+    "lastRun": "2026-12-16T03:55:41Z"
+  },
+  "camara-municipal-palmas": {
+    "status": "failing",
+    "records": null,
+    "since": null,
+    "lastRun": "2026-12-16T03:55:41Z"
+  },
+  "camara-municipal-porto-alegre": {
+    "status": "planned",
+    "records": null,
+    "since": null
+  },
+  "camara-municipal-porto-velho": {
+    "status": "failing",
+    "records": null,
+    "since": null,
+    "lastRun": "2026-12-16T03:55:41Z"
+  },
+  "camara-municipal-recife": {
+    "status": "failing",
+    "records": null,
+    "since": null,
+    "lastRun": "2026-12-16T03:55:41Z"
+  },
+  "camara-municipal-rio-branco": {
+    "status": "failing",
+    "records": null,
+    "since": null,
+    "lastRun": "2026-12-16T03:55:41Z"
+  },
+  "camara-municipal-rio-de-janeiro": {
+    "status": "planned",
+    "records": null,
+    "since": null
+  },
+  "camara-municipal-salvador": {
+    "status": "planned",
+    "records": null,
+    "since": null
+  },
+  "camara-municipal-sao-luis": {
+    "status": "planned",
+    "records": null,
+    "since": null
+  },
+  "camara-municipal-sao-paulo": {
+    "status": "active",
+    "records": 7362,
+    "since": 1991,
+    "lastRun": "2026-12-16T03:55:41Z",
+    "lastSuccess": "2026-12-16T03:55:41Z"
+  },
+  "camara-municipal-teresina": {
+    "status": "planned",
+    "records": null,
+    "since": null
+  },
+  "camara-municipal-vitoria": {
+    "status": "planned",
+    "records": null,
+    "since": null
+  },
   "dou": {
     "status": "failing",
     "records": 35,
@@ -176,5 +317,12 @@
     "since": 1988,
     "lastRun": "2026-12-16T02:35:19Z",
     "lastSuccess": "2026-12-15T02:28:28Z"
+  },
+  "tse": {
+    "status": "active",
+    "records": 6359,
+    "since": 1997,
+    "lastRun": "2026-12-16T03:55:41Z",
+    "lastSuccess": "2026-12-16T03:55:41Z"
   }
 }

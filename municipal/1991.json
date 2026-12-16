@@ -1,0 +1,950 @@
+[
+  {
+    "id": "municipal-3550308-lei-11094-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.094",
+    "title": "Denomina Praça Professor Dr. Domingos Delascio (Médico), a atual praça inominada…",
+    "summary": "Denomina Praça Professor Dr. Domingos Delascio (Médico), a atual praça inominada, localizada na confluência das Ruas Honduras e Veneza, no Jardim Paulista.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Walter Abrahao",
+        "kind": "councilor",
+        "party": "PDS",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PDS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 338/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=338"
+      }
+    ],
+    "signedAt": "1991-10-16",
+    "bill": "PL 338/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11095-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.095",
+    "title": "Denomina Avenida Aldo Ribeiro Luz, a atual Avenida Projetada \"A\", cadlog no. 36775-0 fls.…",
+    "summary": "Denomina Avenida Aldo Ribeiro Luz, a atual Avenida Projetada \"A\", cadlog no. 36775-0 fls. 6-E/A2, localizada entre a Avenida Brasilina Vieira Simões e a Rua Barra do Jacaré Vila Herminia.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Jose Viviani Ferraz",
+        "kind": "councilor",
+        "party": "PL*",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PL*"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 349/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=349"
+      }
+    ],
+    "signedAt": "1991-10-19",
+    "bill": "PL 349/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11114-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.114",
+    "title": "Autoriza a abertura de crédito adicional suplementar, visando à conclusão das reformas…",
+    "summary": "Autoriza a abertura de crédito adicional suplementar, visando à conclusão das reformas estruturais e de equipamentos do Hospital Municipal Dr. Carmino Caricchio, no Tatuapé, e dá outras providências.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 356/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=356"
+      }
+    ],
+    "signedAt": "1991-10-31",
+    "bill": "PL 356/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11115-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.115",
+    "title": "Autoriza a abertura de crédito adicional suplementar para atender repasse de recursos…",
+    "summary": "Autoriza a abertura de crédito adicional suplementar para atender repasse de recursos federais via Autorização para Internação Hos pitalar-AIH e Atendimento Médico Ambulatorial destinados ao Fundo Municipal de Saúde FUMDES.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 486/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=486"
+      }
+    ],
+    "signedAt": "1991-10-31",
+    "bill": "PL 486/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11116-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.116",
+    "title": "Autoriza a abertura de crédito adicional suplementar visando a melhoria do sistema de…",
+    "summary": "Autoriza a abertura de crédito adicional suplementar visando a melhoria do sistema de trânsito, gerenciado pelo Departamento de Operação do Sistema Viário, através de sua contratada a Companhia de Engenharia de TráfegoCET, e dá outras providências.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 502/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=502"
+      }
+    ],
+    "signedAt": "1991-10-31",
+    "bill": "PL 502/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11117-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.117",
+    "title": "Dispõe sobre contratações por tempo determinado, no âmbito da Se cretaria Municipal de…",
+    "summary": "Dispõe sobre contratações por tempo determinado, no âmbito da Se cretaria Municipal de Educação, e dá outras providências.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 559/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=559"
+      }
+    ],
+    "signedAt": "1991-11-01",
+    "bill": "PL 559/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11122-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.122",
+    "title": "Autoriza o Executivo a denominar como Mauro Faccio Gonçalves Zacharias a Escola Municipal…",
+    "summary": "Autoriza o Executivo a denominar como Mauro Faccio Gonçalves Zacharias a Escola Municipal criada pelo Decreto 29.506/91.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Armelindo Passoni",
+        "kind": "councilor",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 494/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=494"
+      }
+    ],
+    "signedAt": "1991-11-22",
+    "bill": "PL 494/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11124-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.124",
+    "title": "Revoga o art. 15, da Lei 11.039, de 23/08/91, e dá outras provi dências.(Comércio ou…",
+    "summary": "Revoga o art. 15, da Lei 11.039, de 23/08/91, e dá outras provi dências.(Comércio ou prestação de serviços ambulantes nas vias e logradouros.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Bruno Feder",
+        "kind": "councilor",
+        "party": "PDS",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PDS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 429/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=429"
+      }
+    ],
+    "signedAt": "1991-11-28",
+    "bill": "PL 429/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11126-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.126",
+    "title": "Institui Gratificação Especial pelo Trabalho com Telefonia",
+    "summary": "Institui Gratificação Especial pelo Trabalho com Telefonia, e dá outras providências.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 557/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=557"
+      }
+    ],
+    "signedAt": "1991-11-30",
+    "bill": "PL 557/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11127-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.127",
+    "title": "Institui Jornadas Especiais de Trabalho",
+    "summary": "Institui Jornadas Especiais de Trabalho, e dá outras providências.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 558/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=558"
+      }
+    ],
+    "signedAt": "1991-11-30",
+    "bill": "PL 558/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11128-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.128",
+    "title": "Institui o Dia da Hungria",
+    "summary": "Institui o Dia da Hungria, e dá outras providências.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Bruno Feder",
+        "kind": "councilor",
+        "party": "PDS",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PDS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 390/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=390"
+      }
+    ],
+    "signedAt": "1991-12-03",
+    "bill": "PL 390/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11137-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.137",
+    "title": "Autoriza a abertura de crédito adicional suplementar visando a complementação de recursos…",
+    "summary": "Autoriza a abertura de crédito adicional suplementar visando a complementação de recursos necessários ao atendimento de despesas de pessoal e reflexos, do Tribunalde Contas do Município de São Paulo TCMSP.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 670/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=670"
+      }
+    ],
+    "signedAt": "1991-12-10",
+    "bill": "PL 670/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11138-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.138",
+    "title": "Autoriza a abertura de crédito adicional suplementar objetivando reforçar dotação…",
+    "summary": "Autoriza a abertura de crédito adicional suplementar objetivando reforçar dotação orçamentária da Secretaria Municipal da Habitação e Desenvolvimento Urbano SEHAB.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 671/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=671"
+      }
+    ],
+    "signedAt": "1991-12-10",
+    "bill": "PL 671/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11139-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.139",
+    "title": "Autoriza a abertura de crédito adicional suplementar, objetivando complementação de…",
+    "summary": "Autoriza a abertura de crédito adicional suplementar, objetivando complementação de recursos necessários ao prosseguimento das obras de canalização do Córrego Agua Vermelha, localizado na Regional de São Miguel Paulista, e dá outras providências.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 682/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=682"
+      }
+    ],
+    "signedAt": "1991-12-10",
+    "bill": "PL 682/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11140-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.140",
+    "title": "Denomina Rodolfo Trevisan, uma das vias públicas da capital, ain da sem denominação, de…",
+    "summary": "Denomina Rodolfo Trevisan, uma das vias públicas da capital, ain da sem denominação, de preferência na área da Administração Regional da Lapa.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Almir Guimaraes",
+        "kind": "councilor",
+        "party": "PMDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PMDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 341/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=341"
+      }
+    ],
+    "signedAt": "1991-12-10",
+    "bill": "PL 341/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11141-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.141",
+    "title": "Denomina Prof",
+    "summary": "Denomina Prof. Antônio Ramos, o logradouro público inominado, situado na confluência das Ruas: Capitão Francisco Alcook, Francis co F. de Carvalho e Capitão Rubens, situado no Parque Edu ChavesSP.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Irede Cardoso",
+        "kind": "councilor",
+        "party": "PV",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PV"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 424/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=424"
+      }
+    ],
+    "signedAt": "1991-12-10",
+    "bill": "PL 424/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11142-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.142",
+    "title": "Denomina Jornalista Paulo Zingg, uma das vias públicas da capital ainda sem denominação",
+    "summary": "Denomina Jornalista Paulo Zingg, uma das vias públicas da capital ainda sem denominação.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Almir Guimaraes",
+        "kind": "councilor",
+        "party": "PMDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PMDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 340/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=340"
+      }
+    ],
+    "signedAt": "1991-12-10",
+    "bill": "PL 340/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11143-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.143",
+    "title": "Autoriza a abertura de crédito adicional suplementar visando a continuidade e melhoria na…",
+    "summary": "Autoriza a abertura de crédito adicional suplementar visando a continuidade e melhoria na prestação de serviços de informática pela Companhia de Processamento de Dados do Município de São Paulo - PRODAM.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 355/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=355"
+      }
+    ],
+    "signedAt": "1991-12-10",
+    "bill": "PL 355/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11144-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.144",
+    "title": "Autoriza a abertura de crédito adicional suplementar, para pos sibilitar a continuidade…",
+    "summary": "Autoriza a abertura de crédito adicional suplementar, para pos sibilitar a continuidade dos convênios da Secretaria do Bem Estar Social que visam o atendimento ao menor, e dá outras providências.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 600/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=600"
+      }
+    ],
+    "signedAt": "1991-12-11",
+    "bill": "PL 600/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11145-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.145",
+    "title": "Autoriza a abertura de crédito adicional suplementar, para pos sibilitar a continuidade…",
+    "summary": "Autoriza a abertura de crédito adicional suplementar, para pos sibilitar a continuidade dos convênios da Secretaria Municipal do Bem-Estar Social que visam o atendimento ao menor, e dá outras providências.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 710/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=710"
+      }
+    ],
+    "signedAt": "1991-12-12",
+    "bill": "PL 710/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11146-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.146",
+    "title": "Autoriza a abertura de crédito adicional suplementar, para pos sibilitar a complementação…",
+    "summary": "Autoriza a abertura de crédito adicional suplementar, para pos sibilitar a complementação de recursos necessários ao atendimento de despesas com o consumo de energia elétrica, bem como à manuten ção da rede de iluminação pública do Município e dá outras prov.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 681/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=681"
+      }
+    ],
+    "signedAt": "1991-12-12",
+    "bill": "PL 681/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11147-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.147",
+    "title": "Autoriza a abertura de crédito adicional suplementar para reforçar dotações orçamentárias…",
+    "summary": "Autoriza a abertura de crédito adicional suplementar para reforçar dotações orçamentárias da Secretaria das Administrações Re ionais SAR voltadas à conservação e manutenção de diversos ser viços prestados, e dá outras providências.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 641/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=641"
+      }
+    ],
+    "signedAt": "1991-12-18",
+    "bill": "PL 641/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11148-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.148",
+    "title": "Concede aos servidores que especifica, prazo para convalidação de opção pela jornada…",
+    "summary": "Concede aos servidores que especifica, prazo para convalidação de opção pela jornada semanal de trabalho constante do § 2. do art. 1. da Lei 10.351, de 8 de setembro de 1987, e dá outras providências.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 414/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=414"
+      }
+    ],
+    "signedAt": "1991-12-20",
+    "bill": "PL 414/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11149-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.149",
+    "title": "Dispõe sobre transformação de funções de Atendente de Enferemagem em funções de Auxiliar…",
+    "summary": "Dispõe sobre transformação de funções de Atendente de Enferemagem em funções de Auxiliar de Enfermagem do Quadro de Pessoal do Hospital do Servidor Público Municipal, e dá outras providências.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 479/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=479"
+      }
+    ],
+    "signedAt": "1991-12-20",
+    "bill": "PL 479/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11150-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.150",
+    "title": "Dispõe sobre a criação de cargos de Servente Escolar e Vigia no Quadro Geral do Pessoal…",
+    "summary": "Dispõe sobre a criação de cargos de Servente Escolar e Vigia no Quadro Geral do Pessoal, reestrutura as respectivas carreiras, e dá outras providências.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 442/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=442"
+      }
+    ],
+    "signedAt": "1991-12-20",
+    "bill": "PL 442/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11151-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.151",
+    "title": "Estima a Receita e Fixa a Despesa das Administrações Direta e Indireta do Municipio, para…",
+    "summary": "Estima a Receita e Fixa a Despesa das Administrações Direta e Indireta do Municipio, para o exercício de 1992",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 533/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=533"
+      }
+    ],
+    "signedAt": "1991-12-30",
+    "bill": "PL 533/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11152-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.152",
+    "title": "Altera a legislação relativa aos Impostos Predial e Territorial Urbano e às Taxas de…",
+    "summary": "Altera a legislação relativa aos Impostos Predial e Territorial Urbano e às Taxas de Limpeza Pública e de Conservação de Vias e LogradourosPúblicos, e dá outras providências.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 524/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=524"
+      }
+    ],
+    "signedAt": "1991-12-31",
+    "bill": "PL 524/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11153-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.153",
+    "title": "Dispõe sobre a Unidade de Valor Fiscal do Município de São PauloUFM",
+    "summary": "Dispõe sobre a Unidade de Valor Fiscal do Município de São PauloUFM, e dá outras providências.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 521/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=521"
+      }
+    ],
+    "signedAt": "1991-12-30",
+    "bill": "PL 521/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11155-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.155",
+    "title": "Dispõe sobre a composição das Receitas Correntes a serem conside radas para efeito de…",
+    "summary": "Dispõe sobre a composição das Receitas Correntes a serem conside radas para efeito de reajustamento geral do funcionalismo municipal.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Luiza Erundina",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 731/1991, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1991&COD_PCSS_CMSP=731"
+      }
+    ],
+    "signedAt": "1991-12-31",
+    "bill": "PL 731/1991"
+  },
+  {
+    "id": "municipal-3550308-lei-11263-1991",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "11.263",
+    "title": "Denomina \"Rua Ushikichi Kamiya\" a Estrada de Campo Limpo. locali zada no Bairro de…",
+    "summary": "Denomina \"Rua Ushikichi Kamiya\" a Estrada de Campo Limpo. locali zada no Bairro de Furnas, 22. Subdistrito-Tucuruvi.",
+    "year": 1991,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Ushitaro Kamia",
+        "kind": "councilor",
+        "party": "PSB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 220/1992, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=1992&COD_PCSS_CMSP=220"
+      }
+    ],
+    "signedAt": "1991-10-17",
+    "bill": "PL 220/1992"
+  }
+]
