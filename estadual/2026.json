@@ -12513,6 +12513,78 @@
     "bill": "PROJETO DE LEI COMPLEMENTAR nº 109 de 2026"
   },
   {
+    "id": "estadual-al-lei-complementar-74-2026",
+    "level": "estadual",
+    "jurisdiction": "Alagoas",
+    "type": "lei-complementar",
+    "number": "74",
+    "title": "Dispõe sobre a apresentação, a aprovação, a execução, a transparência e a rastreabilidade…",
+    "summary": "Dispõe sobre a apresentação, a aprovação, a execução, a transparência e a rastreabilidade das emendas de bancada de que trata o art. 177-B da constituição do estado de alagoas, sobre as emendas de comissão, sobre a execução das emendas individuais de que tratam os arts. 177, §§ 12 a 20, e 177-A da mesma constituição, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-11-10",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "DEPUTADO DUDU RONALSA",
+        "kind": "state-deputy",
+        "party": "MDB",
+        "uf": "AL"
+      }
+    ],
+    "parties": [
+      "MDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Alagoas (SAPL)",
+        "url": "https://sapl.al.al.leg.br/norma/4179"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4179/lei_complementar_no_74_de_2_de_dezembro_de_2026.pdf"
+      }
+    ],
+    "signedAt": "2026-12-02",
+    "bill": "PROJETO DE LEI COMPLEMENTAR nº 110 de 2026"
+  },
+  {
+    "id": "estadual-al-lei-complementar-75-2026",
+    "level": "estadual",
+    "jurisdiction": "Alagoas",
+    "type": "lei-complementar",
+    "number": "75",
+    "title": "Altera a lei complementar nº 29, de 1º de dezembro de 2011",
+    "summary": "Altera a lei complementar nº 29, de 1º de dezembro de 2011, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2025-05-19",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "DEFENSORIA PÚBLICA",
+        "kind": "other-power",
+        "party": null,
+        "uf": "AL"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Alagoas (SAPL)",
+        "url": "https://sapl.al.al.leg.br/norma/4180"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4180/lei_complementar_no_75_de_10_de_dezembro_de_2026.pdf"
+      }
+    ],
+    "signedAt": "2026-12-10",
+    "bill": "PROJETO DE LEI COMPLEMENTAR nº 104 de 2025"
+  },
+  {
     "id": "estadual-am-emenda-constitucional-143-2026",
     "level": "estadual",
     "jurisdiction": "Amazonas",
@@ -66699,6 +66771,43 @@
     "bill": "Projeto de Lei Ordinária nº 154 de 2026"
   },
   {
+    "id": "estadual-pi-lei-9158-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei",
+    "number": "9.158",
+    "title": "Disciplina o pagamento de auxílio-saúde de caráter indenizatório aos Procuradores do…",
+    "summary": "Disciplina o pagamento de auxílio-saúde de caráter indenizatório aos Procuradores do Estado do Piauí, com recursos provenientes de honorários advocatícios, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-06-30",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Ziza Carvalho",
+        "kind": "state-deputy",
+        "party": "MDB",
+        "uf": "PI"
+      }
+    ],
+    "parties": [
+      "MDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7272"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7272/sei_0027972408_lei_9158.pdf"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 144 de 2026"
+  },
+  {
     "id": "estadual-pi-lei-complementar-332-2026",
     "level": "estadual",
     "jurisdiction": "Piauí",
@@ -66942,6 +67051,111 @@
     ],
     "signedAt": "2026-12-04",
     "bill": "Projeto de Lei Complementar nº 9 de 2026"
+  },
+  {
+    "id": "estadual-pi-lei-complementar-343-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei-complementar",
+    "number": "343",
+    "title": "Dispõe sobre a unificação das classes Militar I, II e III, escalonadas por patentes, das…",
+    "summary": "Dispõe sobre a unificação das classes Militar I, II e III, escalonadas por patentes, das FC-PM atualmente em vigor no Poder Judiciário do Piauí, para a adoção de uma única \"Função de Segurança Institucional Militar – FSIM, bem como altera dispositivos da Lei Complementar Estadual nº 230, de 29 de novembro de 2017, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-06-18",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Tribunal de Justiça do Estado do Piauí",
+        "kind": "other-power",
+        "party": null,
+        "uf": "PI"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7270"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7270/sei_0027979851_lei_complementar_343.pdf"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Complementar nº 5 de 2026"
+  },
+  {
+    "id": "estadual-pi-lei-complementar-344-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei-complementar",
+    "number": "344",
+    "title": "Altera a Lei Complementar n° 59, de 30 de novembro de 2005",
+    "summary": "Altera a Lei Complementar n° 59, de 30 de novembro de 2005 e dá outras providências. (Define critérios de desempate para remoção de Defensores Públicos).",
+    "year": 2026,
+    "presentedAt": "2026-08-17",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Defensoria Pública",
+        "kind": "other-power",
+        "party": null,
+        "uf": "PI"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7273"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7273/sei_0027975948_lei_complementar_344.pdf"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Complementar nº 10 de 2026"
+  },
+  {
+    "id": "estadual-pi-lei-complementar-345-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei-complementar",
+    "number": "345",
+    "title": "Altera a Lei Complementar n° 335, de 02 de julho de 2026, para corrigir erros materiais…",
+    "summary": "Altera a Lei Complementar n° 335, de 02 de julho de 2026, para corrigir erros materiais constantes do inciso V do art. 10, dos incisos IV, V e XVII do art. 11, do Anexo X e do Quadro XLVIII, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-08-04",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Tribunal de Justiça do Estado do Piauí",
+        "kind": "other-power",
+        "party": null,
+        "uf": "PI"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7271"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7271/sei_0027986040_lei_complementar_345.pdf"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Complementar nº 8 de 2026"
   },
   {
     "id": "estadual-ro-emenda-constitucional-179-2026",
@@ -76493,6 +76707,506 @@
     ],
     "signedAt": "2026-11-24",
     "bill": "Projeto de Lei Ordinária nº 1520 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-6578-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.578",
+    "title": "Declara de Utilidade Pública a Associação Desportiva Amigos do Voleibol - ADAV",
+    "summary": "Declara de Utilidade Pública a Associação Desportiva Amigos do Voleibol - ADAV.",
+    "year": 2026,
+    "presentedAt": "2026-07-01",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "ISMAEL CRISPIN",
+        "kind": "state-deputy",
+        "party": "PP",
+        "uf": "RO"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14372"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14372/l6578.pdf"
+      }
+    ],
+    "signedAt": "2026-11-27",
+    "bill": "Projeto de Lei Ordinária nº 1487 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-6579-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.579",
+    "title": "Dispõe sobre a instituição do Cadastro Estadual da Pessoa com Transtorno do Espectro do…",
+    "summary": "Dispõe sobre a instituição do Cadastro Estadual da Pessoa com Transtorno do Espectro do Autismo (TEA).",
+    "year": 2026,
+    "presentedAt": "2025-11-05",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "ISMAEL CRISPIN",
+        "kind": "state-deputy",
+        "party": null,
+        "uf": "RO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14373"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14373/l6579.pdf"
+      }
+    ],
+    "signedAt": "2026-11-27",
+    "bill": "Projeto de Lei Ordinária nº 1181 de 2025"
+  },
+  {
+    "id": "estadual-ro-lei-6580-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.580",
+    "title": "Institui o Cadastro Estadual de Pessoas com Deficiência Auditiva",
+    "summary": "Institui o Cadastro Estadual de Pessoas com Deficiência Auditiva e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-04-28",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "ISMAEL CRISPIN",
+        "kind": "state-deputy",
+        "party": "PP",
+        "uf": "RO"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14374"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14374/l6580.pdf"
+      }
+    ],
+    "signedAt": "2026-11-27",
+    "bill": "Projeto de Lei Ordinária nº 1379 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-6581-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.581",
+    "title": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de…",
+    "summary": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 1.950.000,00, em favor da unidade orçamentária Fundação de Amparo ao Desenvolvimento das Ações Científicas e Tecnológicas e à Pesquisa do Estado de Rondônia - Fapero.",
+    "year": 2026,
+    "presentedAt": "2026-08-25",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": "RO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14375"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14375/l6581.pdf"
+      }
+    ],
+    "signedAt": "2026-11-27",
+    "bill": "Projeto de Lei Ordinária nº 1514 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-6582-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.582",
+    "title": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o…",
+    "summary": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 660.000,00, em favor da unidade orçamentária Instituto Estadual de Educação em Saúde Pública de Rondônia - Iespro.",
+    "year": 2026,
+    "presentedAt": "2026-08-11",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": "RO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14376"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14376/.pdf"
+      }
+    ],
+    "signedAt": "2026-12-01",
+    "bill": "Projeto de Lei Ordinária nº 1501 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-6583-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.583",
+    "title": "Dispõe sobre o pagamento de Auxílio Extraordinário aos servidores ativos da Defensoria…",
+    "summary": "Dispõe sobre o pagamento de Auxílio Extraordinário aos servidores ativos da Defensoria Pública do Estado de Rondônia para o exercício de 2026.",
+    "year": 2026,
+    "presentedAt": "2026-11-24",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Defensoria Pública do Estado",
+        "kind": "other-power",
+        "party": null,
+        "uf": "RO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14377"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14377/l6583.pdf"
+      }
+    ],
+    "signedAt": "2026-12-02",
+    "bill": "Projeto de Lei Ordinária nº 1604 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-6584-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.584",
+    "title": "Institui a Política Estadual de Saúde Mental para os profissionais da segurança pública…",
+    "summary": "Institui a Política Estadual de Saúde Mental para os profissionais da segurança pública do Estado de Rondônia e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2024-02-28",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "DELEGADO CAMARGO",
+        "kind": "state-deputy",
+        "party": "REPUBLICANOS",
+        "uf": "RO"
+      }
+    ],
+    "parties": [
+      "REPUBLICANOS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14378"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14378/l6584.pdf"
+      }
+    ],
+    "signedAt": "2026-12-02",
+    "bill": "Projeto de Lei Ordinária nº 375 de 2024"
+  },
+  {
+    "id": "estadual-ro-lei-6585-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.585",
+    "title": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de…",
+    "summary": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, e crédito adicional suplementar por anulação, em favor da unidade orçamentária Companhia de Águas e Esgotos de Rondônia - Caerd, até o valor de R$ 40.000.000,00.",
+    "year": 2026,
+    "presentedAt": "2026-10-27",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": "RO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14379"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14379/l6585.pdf"
+      }
+    ],
+    "signedAt": "2026-12-03",
+    "bill": "Projeto de Lei Ordinária nº 1561 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-6586-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.586",
+    "title": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o…",
+    "summary": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 44.889.531,64, em favor da unidade orçamentária Tribunal de Justiça do Estado de Rondônia - TJRO.",
+    "year": 2026,
+    "presentedAt": "2026-12-01",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": "RO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14380"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14380/l6586.pdf"
+      }
+    ],
+    "signedAt": "2026-12-03",
+    "bill": "Projeto de Lei Ordinária nº 1610 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-6587-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.587",
+    "title": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de…",
+    "summary": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 14.091.510,34, em favor da unidade orçamentária Ministério Público do Estado de Rondônia – MPRO.",
+    "year": 2026,
+    "presentedAt": "2026-11-24",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": "RO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14381"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14381/l6587.pdf"
+      }
+    ],
+    "signedAt": "2026-12-03",
+    "bill": "Projeto de Lei Ordinária nº 1602 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-6588-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.588",
+    "title": "Revoga dispositivos da Lei nº 3.166, de 27 de agosto de 2013",
+    "summary": "Revoga dispositivos da Lei nº 3.166, de 27 de agosto de 2013.",
+    "year": 2026,
+    "presentedAt": "2026-11-10",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": "RO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14382"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14382/l6588.pdf"
+      }
+    ],
+    "signedAt": "2026-12-03",
+    "bill": "Projeto de Lei Ordinária nº 1583 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-6589-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.589",
+    "title": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit…",
+    "summary": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, e crédito adicional suplementar por anulação, até o valor de R$ 124.038.595,06.",
+    "year": 2026,
+    "presentedAt": "2026-10-27",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": "RO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14383"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14383/l6589.pdf"
+      }
+    ],
+    "signedAt": "2026-12-09",
+    "bill": "Projeto de Lei Ordinária nº 1562 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-6590-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.590",
+    "title": "Declara de utilidade pública a Associação para Defesa dos Animais - Tudo pelos Animais",
+    "summary": "Declara de utilidade pública a Associação para Defesa dos Animais - Tudo pelos Animais.",
+    "year": 2026,
+    "presentedAt": "2025-02-25",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "LUIS DO HOSPITAL",
+        "kind": "state-deputy",
+        "party": "MDB",
+        "uf": "RO"
+      }
+    ],
+    "parties": [
+      "MDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14384"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14384/l6590.pdf"
+      }
+    ],
+    "signedAt": "2026-12-10",
+    "bill": "Projeto de Lei Ordinária nº 765 de 2025"
+  },
+  {
+    "id": "estadual-ro-lei-6591-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.591",
+    "title": "Declara de Utilidade Pública a Associação dos Agricultores da Linha 634 Rancho dos Amigos…",
+    "summary": "Declara de Utilidade Pública a Associação dos Agricultores da Linha 634 Rancho dos Amigos – A.A.R.A.",
+    "year": 2026,
+    "presentedAt": "2026-06-30",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "LUIS DO HOSPITAL",
+        "kind": "state-deputy",
+        "party": "NOVO",
+        "uf": "RO"
+      }
+    ],
+    "parties": [
+      "NOVO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14385"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14385/l6591.pdf"
+      }
+    ],
+    "signedAt": "2026-12-10",
+    "bill": "Projeto de Lei Ordinária nº 1486 de 2026"
   },
   {
     "id": "estadual-ro-lei-complementar-1315-2026",
