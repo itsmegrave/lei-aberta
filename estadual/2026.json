@@ -36920,6 +36920,117 @@
     "bill": "Projeto de Lei Ordinária nº 516 de 2026"
   },
   {
+    "id": "estadual-am-lei-8647-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.647",
+    "title": "Institui diretrizes para a implantação da Cartilha Estadual de Orientação sobre…",
+    "summary": "Institui diretrizes para a implantação da Cartilha Estadual de Orientação sobre Superendividamento.",
+    "year": 2026,
+    "presentedAt": "2025-04-09",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Mário César Filho",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15310"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15310/8647.pdf"
+      }
+    ],
+    "signedAt": "2026-12-11",
+    "bill": "Projeto de Lei Ordinária nº 314 de 2025"
+  },
+  {
+    "id": "estadual-am-lei-8648-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.648",
+    "title": "Concede o Título de Cidadão do Amazonas à Irmã Rosanna Marchetti",
+    "summary": "Concede o Título de Cidadão do Amazonas à Irmã Rosanna Marchetti.",
+    "year": 2026,
+    "presentedAt": "2026-08-05",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Sinésio Campos",
+        "kind": "state-deputy",
+        "party": "PT",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15311"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15311/8648.pdf"
+      }
+    ],
+    "signedAt": "2026-12-11",
+    "bill": "Projeto de Lei Ordinária nº 455 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8649-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.649",
+    "title": "Concede o Título de Cidadão do Amazonas à Irmã Roselei Bertoldo",
+    "summary": "Concede o Título de Cidadão do Amazonas à Irmã Roselei Bertoldo",
+    "year": 2026,
+    "presentedAt": "2026-08-05",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Sinésio Campos",
+        "kind": "state-deputy",
+        "party": "PT",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15312"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15312/8649.pdf"
+      }
+    ],
+    "signedAt": "2026-12-11",
+    "bill": "Projeto de Lei Ordinária nº 457 de 2026"
+  },
+  {
     "id": "estadual-am-lei-complementar-282-2026",
     "level": "estadual",
     "jurisdiction": "Amazonas",
@@ -37338,6 +37449,41 @@
     "number": "293",
     "signedAt": "2026-09-28",
     "bill": "Projeto de Lei Complementar nº 11 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-complementar-294-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei-complementar",
+    "number": "294",
+    "title": "Altera, na forma que especifica, o Código Tributário do Estado do Amazonas, instituído…",
+    "summary": "Altera, na forma que especifica, o Código Tributário do Estado do Amazonas, instituído pela Lei Complementar n.º 19, de 29 de dezembro de 1997, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-12-04",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": "AM"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15309"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15309/294.pdf"
+      }
+    ],
+    "signedAt": "2026-12-11",
+    "bill": "Projeto de Lei Complementar nº 13 de 2026"
   },
   {
     "id": "estadual-pb-emenda-constitucional-62-2026",
@@ -59219,6 +59365,600 @@
     "bill": "Projeto de Lei Ordinária nº 8152 de 2026"
   },
   {
+    "id": "estadual-pb-lei-14806-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.806",
+    "title": "Concede o Título de Cidadão Paraibano ao Senhor Randolfo Randall Farias Ferreira Brito",
+    "summary": "Concede o Título de Cidadão Paraibano ao Senhor Randolfo Randall Farias Ferreira Brito.",
+    "year": 2026,
+    "presentedAt": "2026-10-16",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adriano Galdino",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19371"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 7938 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14807-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.807",
+    "title": "Concede o Título de Cidadão Paraibano ao Coronel de Engenharia José Freire Furtado Júnior",
+    "summary": "Concede o Título de Cidadão Paraibano ao Coronel de Engenharia José Freire Furtado Júnior.",
+    "year": 2026,
+    "presentedAt": "2026-08-18",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "João Gonçalves",
+        "kind": "state-deputy",
+        "party": "PP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19372"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 7758 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14808-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.808",
+    "title": "Concede o Título de Cidadão Paraibano ao Senhor Louis Philippe Patrick de Jongh",
+    "summary": "Concede o Título de Cidadão Paraibano ao Senhor Louis Philippe Patrick de Jongh.",
+    "year": 2026,
+    "presentedAt": "2026-11-16",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Del Wallber Virgolino",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19373"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 8069 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14809-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.809",
+    "title": "Concede o Título de Cidadão Paraibano ao Excelentíssimo Senhor Ministro Benedito Gonçalves",
+    "summary": "Concede o Título de Cidadão Paraibano ao Excelentíssimo Senhor Ministro Benedito Gonçalves.",
+    "year": 2026,
+    "presentedAt": "2026-08-24",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Chico Mendes",
+        "kind": "state-deputy",
+        "party": "PSB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PSB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19374"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 7791 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14810-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.810",
+    "title": "Concede o Título de Cidadão Paraibano ao Capitão José Aldemar Lopes",
+    "summary": "Concede o Título de Cidadão Paraibano ao Capitão José Aldemar Lopes.",
+    "year": 2026,
+    "presentedAt": "2026-04-28",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "João Gonçalves",
+        "kind": "state-deputy",
+        "party": "PP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19375"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 7152 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14811-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.811",
+    "title": "Dispõe sobre a obrigatoriedade da implementação de acessibilidade aos cadeirantes, com…",
+    "summary": "Dispõe sobre a obrigatoriedade da implementação de acessibilidade aos cadeirantes, com dignidade humana e comodidade, nos projetos habitacionais que contenham recursos do erário no Estado da Paraíba, em conformidade com as normas da ABNT, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-03-18",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Francisca Motta",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19376"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 6787 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14812-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.812",
+    "title": "Estabelece diretrizes para a garantia de acessibilidade e de apoio operacional às pessoas…",
+    "summary": "Estabelece diretrizes para a garantia de acessibilidade e de apoio operacional às pessoas com deficiência nas rodoviárias do Estado da Paraíba, inclusive em viagens intermunicipais e interestaduais, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-04-21",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Wilson Filho",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19377"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 7083 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14813-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.813",
+    "title": "Institui o Programa de Uso Social Compartilhado de Escolas Públicas no Estado da Paraíba…",
+    "summary": "Institui o Programa de Uso Social Compartilhado de Escolas Públicas no Estado da Paraíba, em períodos ociosos, com vista à utilização das instalações por instituições da sociedade civil e organizações não governamentais sem fins lucrativos, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2025-10-20",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Francisca Motta",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19378"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 5513 de 2025"
+  },
+  {
+    "id": "estadual-pb-lei-14814-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.814",
+    "title": "Institui, no âmbito do Estado da Paraíba, a Política Estadual de Apoio e Incentivo às…",
+    "summary": "Institui, no âmbito do Estado da Paraíba, a Política Estadual de Apoio e Incentivo às Cidades Tecnológicas e Sustentáveis - PB Conectada, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2024-11-25",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Danielle do Vale",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19379"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 3197 de 2024"
+  },
+  {
+    "id": "estadual-pb-lei-14815-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.815",
+    "title": "Institui a Política Estadual de Estímulo e Inserção de Jovens e Adultos Atípicos no…",
+    "summary": "Institui a Política Estadual de Estímulo e Inserção de Jovens e Adultos Atípicos no Mercado de Trabalho no Estado da Paraíba.",
+    "year": 2026,
+    "presentedAt": "2026-05-19",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Chico Mendes",
+        "kind": "state-deputy",
+        "party": "PSB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PSB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19380"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 7360 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14816-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.816",
+    "title": "Institui o Dia Estadual de Combate ao Capacitismo no Estado da Paraíba",
+    "summary": "Institui o Dia Estadual de Combate ao Capacitismo no Estado da Paraíba e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2025-11-05",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dr. Romualdo",
+        "kind": "state-deputy",
+        "party": "MDB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "MDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19381"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 5676 de 2025"
+  },
+  {
+    "id": "estadual-pb-lei-14817-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.817",
+    "title": "Denomina de Ernando da Vinci Lima, o trecho da Rodovia PB-147, do entroncamento da PB-177…",
+    "summary": "Denomina de Ernando da Vinci Lima, o trecho da Rodovia PB-147, do entroncamento da PB-177 ao município de Olivedos.",
+    "year": 2026,
+    "presentedAt": "2026-05-13",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adriano Galdino",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19382"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 7295 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14818-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.818",
+    "title": "Denomina de William Ramos Tejo a Casa da Cidadania, localizada no Partage Shopping, no…",
+    "summary": "Denomina de William Ramos Tejo a Casa da Cidadania, localizada no Partage Shopping, no município de Campina Grande, neste Estado.",
+    "year": 2026,
+    "presentedAt": "2023-10-16",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Eduardo Carneiro",
+        "kind": "state-deputy",
+        "party": "SD",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "SD"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19383"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 1176 de 2023"
+  },
+  {
+    "id": "estadual-pb-lei-14819-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.819",
+    "title": "Institui o Dia Estadual da Escuta Protegida de Crianças e Adolescentes Vítimas ou…",
+    "summary": "Institui o Dia Estadual da Escuta Protegida de Crianças e Adolescentes Vítimas ou Testemunhas de Violência, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2025-12-30",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adriano Galdino",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19384"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 6365 de 2025"
+  },
+  {
+    "id": "estadual-pb-lei-14820-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.820",
+    "title": "Institui, no âmbito do Estado da Paraíba, o Dia Paraibano da Indústria de Tecnologia para…",
+    "summary": "Institui, no âmbito do Estado da Paraíba, o Dia Paraibano da Indústria de Tecnologia para a Saúde.",
+    "year": 2026,
+    "presentedAt": "2025-12-10",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dr. Romualdo",
+        "kind": "state-deputy",
+        "party": "MDB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "MDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19385"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 6044 de 2025"
+  },
+  {
+    "id": "estadual-pb-lei-14821-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.821",
+    "title": "Institui, no âmbito do Estado da Paraíba, a Política Estadual de Protetor…",
+    "summary": "Institui, no âmbito do Estado da Paraíba, a Política Estadual de Protetor Microempreendedor Animal.",
+    "year": 2026,
+    "presentedAt": "2025-09-25",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Michel Henrique",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19386"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 5301 de 2025"
+  },
+  {
+    "id": "estadual-pb-lei-14822-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.822",
+    "title": "Estabelece diretrizes e medidas de prevenção e enfrentamento à violência contra a mulher…",
+    "summary": "Estabelece diretrizes e medidas de prevenção e enfrentamento à violência contra a mulher no âmbito esportivo, condiciona a concessão de benefícios e recursos públicos estaduais à adoção de mecanismos de responsabilização disciplinar de atletas envolvidos em tais práticas e estabelece garantias de proporcionalidade, temporalidade e revisão das sanções, no âmbito do Estado da Paraíba.",
+    "year": 2026,
+    "presentedAt": "2026-11-16",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Del Wallber Virgolino",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19387"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 8075 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14823-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.823",
+    "title": "Estabelece restrições à divulgação de publicidade, propaganda, promoção comercial e…",
+    "summary": "Estabelece restrições à divulgação de publicidade, propaganda, promoção comercial e patrocínio de plataformas de conteúdo adulto, serviços de natureza sexual, jogos de azar e apostas em bens, equipamentos, espaços e meios de comunicação institucional do Estado da Paraíba, bem como em eventos promovidos, organizados, patrocinados ou apoiados pelo Poder Público Estadual, e estabelece diretrizes de…",
+    "year": 2026,
+    "presentedAt": "2026-11-16",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Del Wallber Virgolino",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19388"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 8071 de 2026"
+  },
+  {
     "id": "estadual-pb-lei-complementar-219-2026",
     "level": "estadual",
     "jurisdiction": "Paraíba",
@@ -66769,6 +67509,117 @@
     ],
     "signedAt": "2026-12-11",
     "bill": "Projeto de Lei Ordinária nº 154 de 2026"
+  },
+  {
+    "id": "estadual-pi-lei-9155-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei",
+    "number": "9.155",
+    "title": "Reconhece de Utilidade Pública a Associação Piauiense de Dislexia - APD",
+    "summary": "Reconhece de Utilidade Pública a Associação Piauiense de Dislexia - APD.",
+    "year": 2026,
+    "presentedAt": "2026-09-09",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Franzé Silva",
+        "kind": "state-deputy",
+        "party": "PT",
+        "uf": "PI"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7274"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7274/sei_0027952794_lei_9155.pdf"
+      }
+    ],
+    "signedAt": "2026-12-11",
+    "bill": "Projeto de Lei Ordinária nº 175 de 2026"
+  },
+  {
+    "id": "estadual-pi-lei-9156-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei",
+    "number": "9.156",
+    "title": "Reconhece a Utilidade Pública do Instituto Prospera de Transformação Desenvolvimento e…",
+    "summary": "Reconhece a Utilidade Pública do Instituto Prospera de Transformação Desenvolvimento e Assistência Social - AMVIDR, no Município de Teresina - PI.",
+    "year": 2026,
+    "presentedAt": "2026-11-11",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Franzé Silva",
+        "kind": "state-deputy",
+        "party": "PT",
+        "uf": "PI"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7275"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7275/sei_0027971116_lei_9156.pdf"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 182 de 2026"
+  },
+  {
+    "id": "estadual-pi-lei-9157-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei",
+    "number": "9.157",
+    "title": "Denomina o Parque de Exposições do Município de Corrente/PI de \"Parque de Exposições…",
+    "summary": "Denomina o Parque de Exposições do Município de Corrente/PI de \"Parque de Exposições Hélio Fonseca Nogueira Paranaguá\".",
+    "year": 2026,
+    "presentedAt": "2026-08-10",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "João Mádison",
+        "kind": "state-deputy",
+        "party": "MDB",
+        "uf": "PI"
+      }
+    ],
+    "parties": [
+      "MDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7276"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7276/sei_0027966031_lei_9157.pdf"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 157 de 2026"
   },
   {
     "id": "estadual-pi-lei-9158-2026",
