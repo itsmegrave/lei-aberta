@@ -2,9 +2,9 @@
   "crawlers/diarios/run.ts": {
     "id": "49859140258-1-crawlers/diarios/run.ts",
     "crawler": "crawlers/diarios/run.ts",
-    "status": "running",
+    "status": "failure",
     "startedAt": "2026-12-16T17:26:59.036Z",
-    "finishedAt": null,
+    "finishedAt": "2026-12-16T17:29:25.390Z",
     "runUrl": "https://github.com/itsmegrave/lei-aberta/actions/runs/49859140258",
     "lastSuccessAt": "2026-11-26T17:19:06.521Z"
   },
