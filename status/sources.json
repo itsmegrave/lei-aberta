@@ -153,8 +153,8 @@
     "status": "active",
     "records": 2321,
     "since": 1988,
-    "lastRun": "2026-12-16T17:29:43Z",
-    "lastSuccess": "2026-12-16T17:29:43Z"
+    "lastRun": "2026-12-17T13:39:01Z",
+    "lastSuccess": "2026-12-17T13:39:01Z"
   },
   "camara-municipal-aracaju": {
     "status": "planned",
@@ -315,8 +315,8 @@
     "status": "active",
     "records": 11753,
     "since": 1988,
-    "lastRun": "2026-12-16T17:29:43Z",
-    "lastSuccess": "2026-12-16T17:29:43Z"
+    "lastRun": "2026-12-17T13:39:01Z",
+    "lastSuccess": "2026-12-17T13:39:01Z"
   },
   "tse": {
     "status": "active",
