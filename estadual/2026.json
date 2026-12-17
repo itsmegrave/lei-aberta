@@ -37486,6 +37486,41 @@
     "bill": "Projeto de Lei Complementar nº 13 de 2026"
   },
   {
+    "id": "estadual-am-lei-complementar-295-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei-complementar",
+    "number": "295",
+    "title": "Altera a Lei Complementar n.º 261, de 28 de dezembro de 2023 do Estado do Amazonas para…",
+    "summary": "Altera a Lei Complementar n.º 261, de 28 de dezembro de 2023 do Estado do Amazonas para atribuir ao Juízo da Vara do Meio Ambiente o processamento e o julgamento das execuções fiscais relativas à matéria ambiental.",
+    "year": 2026,
+    "presentedAt": "2026-11-19",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Tribunal de Justiça",
+        "kind": "other-power",
+        "party": null,
+        "uf": "AM"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15313"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15313/295.pdf"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Complementar nº 12 de 2026"
+  },
+  {
     "id": "estadual-pb-emenda-constitucional-62-2026",
     "level": "estadual",
     "jurisdiction": "Paraíba",
@@ -59959,6 +59994,237 @@
     "bill": "Projeto de Lei Ordinária nº 8071 de 2026"
   },
   {
+    "id": "estadual-pb-lei-14824-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.824",
+    "title": "Concede o Título de Cidadão Paraibano ao Senhor Newton Marcelo Paulino de Lima",
+    "summary": "Concede o Título de Cidadão Paraibano ao Senhor Newton Marcelo Paulino de Lima.",
+    "year": 2026,
+    "presentedAt": "2026-09-09",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Chico Mendes",
+        "kind": "state-deputy",
+        "party": "PSB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PSB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19397"
+      }
+    ],
+    "signedAt": "2026-12-15",
+    "bill": "Projeto de Lei Ordinária nº 7852 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14825-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.825",
+    "title": "Inclui a Expo Sumé no Calendário Oficial de Eventos do Estado da Paraíba",
+    "summary": "Inclui a Expo Sumé no Calendário Oficial de Eventos do Estado da Paraíba.",
+    "year": 2026,
+    "presentedAt": "2026-04-01",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Tovar",
+        "kind": "state-deputy",
+        "party": "PSDB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PSDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19398"
+      }
+    ],
+    "signedAt": "2026-12-15",
+    "bill": "Projeto de Lei Ordinária nº 6930 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14826-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.826",
+    "title": "Institui a Política Estadual de Incentivo à Oferta Voluntária e Gratuita do Serviço de…",
+    "summary": "Institui a Política Estadual de Incentivo à Oferta Voluntária e Gratuita do Serviço de Aferição de Pressão Arterial por Farmácias e Drogarias, no âmbito do Estado da Paraíba.",
+    "year": 2026,
+    "presentedAt": "2026-06-29",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adriano Galdino",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19399"
+      }
+    ],
+    "signedAt": "2026-12-15",
+    "bill": "Projeto de Lei Ordinária nº 7628 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14827-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.827",
+    "title": "Institui e inclui, no Calendário Oficial do Estado da Paraíba, o Dia Estadual do…",
+    "summary": "Institui e inclui, no Calendário Oficial do Estado da Paraíba, o Dia Estadual do Optometrista.",
+    "year": 2026,
+    "presentedAt": "2026-03-17",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Jutay Meneses",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19400"
+      }
+    ],
+    "signedAt": "2026-12-15",
+    "bill": "Projeto de Lei Ordinária nº 6781 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14828-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.828",
+    "title": "Institui, no âmbito do Estado da Paraíba, o Dia Estadual do Fonoaudiólogo",
+    "summary": "Institui, no âmbito do Estado da Paraíba, o Dia Estadual do Fonoaudiólogo.",
+    "year": 2026,
+    "presentedAt": "2026-04-10",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Sargento Neto",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19401"
+      }
+    ],
+    "signedAt": "2026-12-15",
+    "bill": "Projeto de Lei Ordinária nº 7010 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14829-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.829",
+    "title": "Institui a Política de Apoio e Fomento às Trancistas e o Cadastro Estadual da Pessoa…",
+    "summary": "Institui a Política de Apoio e Fomento às Trancistas e o Cadastro Estadual da Pessoa Trancista no Estado da Paraíba.",
+    "year": 2026,
+    "presentedAt": "2025-12-15",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Anderson Monteiro",
+        "kind": "state-deputy",
+        "party": "MDB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "MDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19402"
+      }
+    ],
+    "signedAt": "2026-12-15",
+    "bill": "Projeto de Lei Ordinária nº 6134 de 2025"
+  },
+  {
+    "id": "estadual-pb-lei-14830-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.830",
+    "title": "Institui o Selo Administração Pública Amiga da Advocacia, no âmbito do Estado da Paraíba…",
+    "summary": "Institui o Selo Administração Pública Amiga da Advocacia, no âmbito do Estado da Paraíba e estabelece critérios para sua concessão.",
+    "year": 2026,
+    "presentedAt": "2025-09-08",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "João Gonçalves",
+        "kind": "state-deputy",
+        "party": "PSB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PSB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19403"
+      }
+    ],
+    "signedAt": "2026-12-15",
+    "bill": "Projeto de Lei Ordinária nº 5077 de 2025"
+  },
+  {
     "id": "estadual-pb-lei-complementar-219-2026",
     "level": "estadual",
     "jurisdiction": "Paraíba",
@@ -60344,6 +60610,84 @@
     ],
     "signedAt": "2026-11-24",
     "bill": "Proposta de Emenda a Constituição nº 1 de 2026"
+  },
+  {
+    "id": "estadual-pi-emenda-constitucional-75-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "emenda-constitucional",
+    "number": "75",
+    "title": "Altera e acrescenta dispositivo à Constituição do Estado do Piauí, para equiparar às…",
+    "summary": "Altera e acrescenta dispositivo à Constituição do Estado do Piauí, para equiparar às escolas públicas, as entidades filantrópicas que atuam como Centros Familiares de Formação por Alternância (CEFFAs), e aos Centros de Atendimento Educacional Especializado.",
+    "year": 2026,
+    "presentedAt": "2026-12-03",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Francisco Limma",
+        "kind": "state-deputy",
+        "party": "PT",
+        "uf": "PI"
+      },
+      {
+        "name": "Franzé Silva",
+        "kind": "state-deputy",
+        "party": "PT",
+        "uf": "PI"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7278"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7278/sei_0028038623_segov_proposicao.pdf"
+      }
+    ],
+    "signedAt": "2026-12-16",
+    "bill": "Proposta de Emenda a Constituição nº 3 de 2026"
+  },
+  {
+    "id": "estadual-pi-emenda-constitucional-76-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "emenda-constitucional",
+    "number": "76",
+    "title": "Retifica o inciso X do art. 40 do Ato das Disposições Constitucionais Transitórias da…",
+    "summary": "Retifica o inciso X do art. 40 do Ato das Disposições Constitucionais Transitórias da Constituição do Estado do Piauí.",
+    "year": 2026,
+    "presentedAt": "2026-12-09",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Governo do Estado do Piauí",
+        "kind": "executive",
+        "party": null,
+        "uf": "PI"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7279"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7279/emenda_constitucional_no_76.pdf"
+      }
+    ],
+    "signedAt": "2026-12-16",
+    "bill": "Proposta de Emenda Constitucional do Governo nº 1 de 2026"
   },
   {
     "id": "estadual-pi-lei-8917-2026",
@@ -67657,6 +68001,43 @@
     ],
     "signedAt": "2026-12-14",
     "bill": "Projeto de Lei Ordinária nº 144 de 2026"
+  },
+  {
+    "id": "estadual-pi-lei-9159-2026",
+    "level": "estadual",
+    "jurisdiction": "Piauí",
+    "type": "lei",
+    "number": "9.159",
+    "title": "Dispõe sobre o reconhecimento de utilidade pública do Grupo Cultural Desportivo Social…",
+    "summary": "Dispõe sobre o reconhecimento de utilidade pública do Grupo Cultural Desportivo Social Bem Viver - GCDS.",
+    "year": 2026,
+    "presentedAt": "2026-04-14",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dr. Thales Coelho",
+        "kind": "state-deputy",
+        "party": "PT",
+        "uf": "PI"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Piauí (SAPL)",
+        "url": "https://sapl.al.pi.leg.br/norma/7277"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2026/7277/sei_0027997987_lei_9159.pdf"
+      }
+    ],
+    "signedAt": "2026-12-15",
+    "bill": "Projeto de Lei Ordinária nº 71 de 2026"
   },
   {
     "id": "estadual-pi-lei-complementar-332-2026",
