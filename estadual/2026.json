@@ -37031,6 +37031,187 @@
     "bill": "Projeto de Lei Ordinária nº 457 de 2026"
   },
   {
+    "id": "estadual-am-lei-8650-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.650",
+    "title": "Altera a Lei Estadual n.º 2.751, de 24 de setembro de 2002, a Lei Estadual n.º 6.636, de…",
+    "summary": "Altera a Lei Estadual n.º 2.751, de 24 de setembro de 2002, a Lei Estadual n.º 6.636, de 13 de dezembro de 2023, a Lei Estadual n.º 7.268, de 23 de dezembro de 2024, a Lei Estadual n.º 7.500, de 16 de maio de 2025 e a Lei Estadual n.º 8.212, de 28 de abril de 2026.",
+    "year": 2026,
+    "presentedAt": "2026-12-04",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Tribunal de Justiça",
+        "kind": "other-power",
+        "party": null,
+        "uf": "AM"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15314"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15314/8650.pdf"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 676 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8651-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.651",
+    "title": "Dispõe sobre a criação do Cadastro de Endereçamento Rural Digital - ERD",
+    "summary": "Dispõe sobre a criação do Cadastro de Endereçamento Rural Digital - ERD.",
+    "year": 2026,
+    "presentedAt": "2025-08-20",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Cristiano D’Angelo",
+        "kind": "state-deputy",
+        "party": "MDB",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "MDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15315"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15315/8651.pdf"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 717 de 2025"
+  },
+  {
+    "id": "estadual-am-lei-8652-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.652",
+    "title": "Altera, na forma que especifica, a Lei nº 4.679, de 5 de novembro de 2018, que “INSTITUI…",
+    "summary": "Altera, na forma que especifica, a Lei nº 4.679, de 5 de novembro de 2018, que “INSTITUI o Estatuto da Pessoa com Câncer no Estado do Amazonas.”",
+    "year": 2026,
+    "presentedAt": "2026-02-05",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Alessandra Campêlo",
+        "kind": "state-deputy",
+        "party": "PODE",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "PODE"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15316"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15316/8652.pdf"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 33 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8653-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.653",
+    "title": "Estabelece diretrizes sustentáveis para o uso de Tecnologias de Pavimentação de Baixo…",
+    "summary": "Estabelece diretrizes sustentáveis para o uso de Tecnologias de Pavimentação de Baixo Impacto Ambiental na infraestrutura viária do Estado do Amazonas.",
+    "year": 2026,
+    "presentedAt": "2025-02-04",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adjuto Afonso",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15317"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15317/8653.pdf"
+      }
+    ],
+    "signedAt": "2026-12-14",
+    "bill": "Projeto de Lei Ordinária nº 20 de 2025"
+  },
+  {
+    "id": "estadual-am-lei-8654-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.654",
+    "title": "Altera, na forma que especifica, a Lei n.º 2.826, de 29 de setembro de 2003, que…",
+    "summary": "Altera, na forma que especifica, a Lei n.º 2.826, de 29 de setembro de 2003, que regulamenta a Política Estadual de Incentivos Fiscais e Extrafiscais.",
+    "year": 2026,
+    "presentedAt": "2026-12-11",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": "AM"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15318"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15318/8654.pdf"
+      }
+    ],
+    "signedAt": "2026-12-15",
+    "bill": "Projeto de Lei Ordinária nº 685 de 2026"
+  },
+  {
     "id": "estadual-am-lei-complementar-282-2026",
     "level": "estadual",
     "jurisdiction": "Amazonas",
