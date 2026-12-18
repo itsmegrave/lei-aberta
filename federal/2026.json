@@ -16028,32 +16028,32 @@
     "summary": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
     "year": 2026,
     "presentedAt": "2026-09-25",
-    "status": "em-tramitacao",
+    "status": "aprovado-o-projeto-de-lei-de-conversao",
     "areas": [
       "economia"
     ],
     "authors": [
       {
-        "uf": null,
-        "kind": "executive",
         "name": "Poder Executivo",
-        "party": null
+        "kind": "executive",
+        "party": null,
+        "uf": null
       }
     ],
     "parties": [],
     "executive": {
       "name": "Luiz Inácio Lula da Silva",
-      "party": "PT",
-      "office": "Presidente"
+      "office": "Presidente",
+      "party": "PT"
     },
     "sources": [
       {
-        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-09-25;1393",
-        "label": "Medida Provisória nº 1.393/2026 (texto oficial)"
+        "label": "Medida Provisória nº 1.393/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-09-25;1393"
       },
       {
-        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175870",
-        "label": "MPV 1393/2026 no Senado"
+        "label": "MPV 1393/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175870"
       }
     ],
     "number": "1.393",
