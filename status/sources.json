@@ -1,24 +1,24 @@
 {
   "assembleia-ac": {
-    "status": "active",
+    "status": "failing",
     "records": 1430,
     "since": 1989,
-    "lastRun": "2026-12-19T13:26:41Z",
+    "lastRun": "2026-12-20T13:37:29Z",
     "lastSuccess": "2026-12-19T13:26:41Z"
   },
   "assembleia-al": {
-    "status": "active",
+    "status": "failing",
     "records": 3041,
     "since": 1989,
-    "lastRun": "2026-12-19T13:26:41Z",
+    "lastRun": "2026-12-20T13:37:29Z",
     "lastSuccess": "2026-12-19T13:26:41Z"
   },
   "assembleia-am": {
     "status": "active",
     "records": 7623,
     "since": 1989,
-    "lastRun": "2026-12-19T13:26:41Z",
-    "lastSuccess": "2026-12-19T13:26:41Z"
+    "lastRun": "2026-12-20T13:37:29Z",
+    "lastSuccess": "2026-12-20T13:37:29Z"
   },
   "assembleia-ap": {
     "status": "planned",
@@ -79,8 +79,8 @@
     "status": "active",
     "records": 9962,
     "since": 1989,
-    "lastRun": "2026-12-19T13:26:41Z",
-    "lastSuccess": "2026-12-19T13:26:41Z"
+    "lastRun": "2026-12-20T13:37:29Z",
+    "lastSuccess": "2026-12-20T13:37:29Z"
   },
   "assembleia-pe": {
     "status": "planned",
@@ -88,10 +88,10 @@
     "since": null
   },
   "assembleia-pi": {
-    "status": "active",
+    "status": "failing",
     "records": 4775,
     "since": 1989,
-    "lastRun": "2026-12-19T13:26:41Z",
+    "lastRun": "2026-12-20T13:37:29Z",
     "lastSuccess": "2026-12-19T13:26:41Z"
   },
   "assembleia-pr": {
@@ -110,10 +110,10 @@
     "since": null
   },
   "assembleia-ro": {
-    "status": "active",
+    "status": "failing",
     "records": 7876,
     "since": 1989,
-    "lastRun": "2026-12-19T13:26:41Z",
+    "lastRun": "2026-12-20T13:37:29Z",
     "lastSuccess": "2026-12-19T13:26:41Z"
   },
   "assembleia-rr": {
@@ -140,14 +140,14 @@
     "status": "failing",
     "records": 13035,
     "since": 1989,
-    "lastRun": "2026-12-19T13:26:41Z"
+    "lastRun": "2026-12-20T13:37:29Z"
   },
   "assembleia-to": {
     "status": "active",
     "records": 1397,
     "since": 1998,
-    "lastRun": "2026-12-19T13:26:41Z",
-    "lastSuccess": "2026-12-19T13:26:41Z"
+    "lastRun": "2026-12-20T13:37:29Z",
+    "lastSuccess": "2026-12-20T13:37:29Z"
   },
   "camara": {
     "status": "failing",
