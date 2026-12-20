@@ -20,9 +20,9 @@
   "crawlers/federal/run.ts": {
     "id": "50626848045-1-crawlers/federal/run.ts",
     "crawler": "crawlers/federal/run.ts",
-    "status": "running",
+    "status": "failure",
     "startedAt": "2026-12-20T12:45:23.114Z",
-    "finishedAt": null,
+    "finishedAt": "2026-12-20T12:46:47.840Z",
     "runUrl": "https://github.com/itsmegrave/lei-aberta/actions/runs/50626848045",
     "lastSuccessAt": "2026-12-18T13:12:26.511Z"
   },

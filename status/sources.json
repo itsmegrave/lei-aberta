@@ -153,7 +153,7 @@
     "status": "failing",
     "records": 2321,
     "since": 1988,
-    "lastRun": "2026-12-19T13:01:09Z",
+    "lastRun": "2026-12-20T12:46:47Z",
     "lastSuccess": "2026-12-18T13:12:23Z"
   },
   "camara-municipal-aracaju": {
@@ -315,7 +315,7 @@
     "status": "failing",
     "records": 11753,
     "since": 1988,
-    "lastRun": "2026-12-19T13:01:09Z",
+    "lastRun": "2026-12-20T12:46:47Z",
     "lastSuccess": "2026-12-18T13:12:23Z"
   },
   "tse": {
