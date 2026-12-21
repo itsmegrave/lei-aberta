@@ -10405,6 +10405,497 @@
     "bill": "PL 805/2026"
   },
   {
+    "id": "municipal-3550308-lei-18586-2026",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "18.586",
+    "title": "Dispõe sobre a instalação preferencial de Instituições de Longa Permanência para Idosos…",
+    "summary": "Dispõe sobre a instalação preferencial de Instituições de Longa Permanência para Idosos –ILPIs nas Subprefeituras do Município de São Paulo e dá outras providências.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Eli Corrêa",
+        "kind": "councilor",
+        "party": "UNIÃO",
+        "uf": "SP"
+      },
+      {
+        "name": "João Jorge",
+        "kind": "councilor",
+        "party": "MDB",
+        "uf": "SP"
+      },
+      {
+        "name": "Marcelo Messias",
+        "kind": "councilor",
+        "party": "MDB",
+        "uf": "SP"
+      },
+      {
+        "name": "Silvinho Leite",
+        "kind": "councilor",
+        "party": "UNIÃO",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "MDB",
+      "UNIÃO"
+    ],
+    "executive": {
+      "name": "Ricardo Nunes",
+      "office": "Prefeito(a)",
+      "party": "MDB",
+      "basis": "election",
+      "election": 2024
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 534/2025, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2025&COD_PCSS_CMSP=534"
+      }
+    ],
+    "signedAt": "2026-12-16",
+    "bill": "PL 534/2025"
+  },
+  {
+    "id": "municipal-3550308-lei-18587-2026",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "18.587",
+    "title": "Altera a Lei nº 14.485, de 19 de julho de 2007, para incluir no Calendário de Eventos da…",
+    "summary": "Altera a Lei nº 14.485, de 19 de julho de 2007, para incluir no Calendário de Eventos da Cidade de São Paulo o Dia de conscientização sobre a Ataxia de Friedreich, a ser comemorado anualmente no dia 3 de setembro, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Amanda Vettorazzo",
+        "kind": "councilor",
+        "party": "UNIÃO",
+        "uf": "SP"
+      },
+      {
+        "name": "Ana Carolina Oliveira",
+        "kind": "councilor",
+        "party": "PODE",
+        "uf": "SP"
+      },
+      {
+        "name": "Silvinho Leite",
+        "kind": "councilor",
+        "party": "UNIÃO",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PODE",
+      "UNIÃO"
+    ],
+    "executive": {
+      "name": "Ricardo Nunes",
+      "office": "Prefeito(a)",
+      "party": "MDB",
+      "basis": "election",
+      "election": 2024
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 712/2025, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2025&COD_PCSS_CMSP=712"
+      }
+    ],
+    "signedAt": "2026-12-16",
+    "bill": "PL 712/2025"
+  },
+  {
+    "id": "municipal-3550308-lei-18588-2026",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "18.588",
+    "title": "Cria o Selo “Condomínio Protetor”, no Município de São Paulo, destinado a reconhecer…",
+    "summary": "Cria o Selo “Condomínio Protetor”, no Município de São Paulo, destinado a reconhecer condomínios que adotem práticas de prevenção e enfrentamento da violência doméstica e familiar contra mulheres, crianças, adolescentes, pessoas idosas e pessoas com deficiência, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dra. Sandra Tadeu",
+        "kind": "councilor",
+        "party": "PL",
+        "uf": "SP"
+      },
+      {
+        "name": "Gilberto Nascimento",
+        "kind": "councilor",
+        "party": "PL",
+        "uf": "SP"
+      },
+      {
+        "name": "João Jorge",
+        "kind": "councilor",
+        "party": "MDB",
+        "uf": "SP"
+      },
+      {
+        "name": "Kenji Ito",
+        "kind": "councilor",
+        "party": "PODE",
+        "uf": "SP"
+      },
+      {
+        "name": "Marcelo Messias",
+        "kind": "councilor",
+        "party": "MDB",
+        "uf": "SP"
+      },
+      {
+        "name": "Sandra Santana",
+        "kind": "councilor",
+        "party": "MDB",
+        "uf": "SP"
+      },
+      {
+        "name": "Silvinho Leite",
+        "kind": "councilor",
+        "party": "UNIÃO",
+        "uf": "SP"
+      },
+      {
+        "name": "Thammy Miranda",
+        "kind": "councilor",
+        "party": "PSD",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "MDB",
+      "PL",
+      "PODE",
+      "PSD",
+      "UNIÃO"
+    ],
+    "executive": {
+      "name": "Ricardo Nunes",
+      "office": "Prefeito(a)",
+      "party": "MDB",
+      "basis": "election",
+      "election": 2024
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 889/2025, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2025&COD_PCSS_CMSP=889"
+      }
+    ],
+    "signedAt": "2026-12-16",
+    "bill": "PL 889/2025"
+  },
+  {
+    "id": "municipal-3550308-lei-18589-2026",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "18.589",
+    "title": "Institui a obrigatoriedade de fixação de placas informativas sobre o direito de mulheres…",
+    "summary": "Institui a obrigatoriedade de fixação de placas informativas sobre o direito de mulheres, idosos e pessoas com deficiência descerem fora dos pontos de ônibus em local visível nas paradas e linhas de ônibus da cidade de São Paulo.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Amanda Paschoal",
+        "kind": "councilor",
+        "party": "PSOL",
+        "uf": "SP"
+      },
+      {
+        "name": "Marina Bragante",
+        "kind": "councilor",
+        "party": "REDE",
+        "uf": "SP"
+      },
+      {
+        "name": "Professor Toninho Vespoli",
+        "kind": "councilor",
+        "party": "PSOL",
+        "uf": "SP"
+      },
+      {
+        "name": "Renata Falzoni",
+        "kind": "councilor",
+        "party": "PSB",
+        "uf": "SP"
+      },
+      {
+        "name": "Silvinho Leite",
+        "kind": "councilor",
+        "party": "UNIÃO",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSB",
+      "PSOL",
+      "REDE",
+      "UNIÃO"
+    ],
+    "executive": {
+      "name": "Ricardo Nunes",
+      "office": "Prefeito(a)",
+      "party": "MDB",
+      "basis": "election",
+      "election": 2024
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 1077/2025, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2025&COD_PCSS_CMSP=1077"
+      }
+    ],
+    "signedAt": "2026-12-16",
+    "bill": "PL 1077/2025"
+  },
+  {
+    "id": "municipal-3550308-lei-18590-2026",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "18.590",
+    "title": "Altera a Lei 14.485, de 19 de julho de 2007, para incluir no Calendário Oficial de…",
+    "summary": "Altera a Lei 14.485, de 19 de julho de 2007, para incluir no Calendário Oficial de Eventos da Cidade de São Paulo, o Dia de Conscientização sobre a DIÁLISE, a ser comemorado anualmente na última quinta-feira do mês de agosto e, dá outras providências.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "André Santos",
+        "kind": "councilor",
+        "party": "Republicanos",
+        "uf": "SP"
+      },
+      {
+        "name": "Keit Lima",
+        "kind": "councilor",
+        "party": "PSOL",
+        "uf": "SP"
+      },
+      {
+        "name": "Marcelo Messias",
+        "kind": "councilor",
+        "party": "MDB",
+        "uf": "SP"
+      },
+      {
+        "name": "Sidney Cruz",
+        "kind": "councilor",
+        "party": "MDB",
+        "uf": "SP"
+      },
+      {
+        "name": "Silvinho Leite",
+        "kind": "councilor",
+        "party": "UNIÃO",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "MDB",
+      "PSOL",
+      "Republicanos",
+      "UNIÃO"
+    ],
+    "executive": {
+      "name": "Ricardo Nunes",
+      "office": "Prefeito(a)",
+      "party": "MDB",
+      "basis": "election",
+      "election": 2024
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 30/2024, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2024&COD_PCSS_CMSP=30"
+      }
+    ],
+    "signedAt": "2026-12-17",
+    "bill": "PL 30/2024"
+  },
+  {
+    "id": "municipal-3550308-lei-18591-2026",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "18.591",
+    "title": "Fica alterada a denominação do “Pronto Atendimento Municipal São Mateus II”, localizada…",
+    "summary": "Fica alterada a denominação do “Pronto Atendimento Municipal São Mateus II”, localizada na Rua Maestro João Balan, 88 - Cidade São Mateus, São Paulo - SP, 03963-030, para “Pronto Atendimento Municipal São Mateus II - Pedro Gonçalves Pereira” e dá outras providências",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Professor Toninho Vespoli",
+        "kind": "councilor",
+        "party": "PSOL",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PSOL"
+    ],
+    "executive": {
+      "name": "Ricardo Nunes",
+      "office": "Prefeito(a)",
+      "party": "MDB",
+      "basis": "election",
+      "election": 2024
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 81/2024, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2024&COD_PCSS_CMSP=81"
+      }
+    ],
+    "signedAt": "2026-12-17",
+    "bill": "PL 81/2024"
+  },
+  {
+    "id": "municipal-3550308-lei-18592-2026",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "18.592",
+    "title": "Oficializa o “Hino do Brás” a fim enaltecer, realçar e abrilhantar as festividades…",
+    "summary": "Oficializa o “Hino do Brás” a fim enaltecer, realçar e abrilhantar as festividades, grandes eventos e cerimônias dessa importante região da Cidade de São Paulo.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "André Santos",
+        "kind": "councilor",
+        "party": "Republicanos",
+        "uf": "SP"
+      },
+      {
+        "name": "Sandra Santana",
+        "kind": "councilor",
+        "party": "MDB",
+        "uf": "SP"
+      },
+      {
+        "name": "Sansão Pereira",
+        "kind": "councilor",
+        "party": "Republicanos",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "MDB",
+      "Republicanos"
+    ],
+    "executive": {
+      "name": "Ricardo Nunes",
+      "office": "Prefeito(a)",
+      "party": "MDB",
+      "basis": "election",
+      "election": 2024
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 495/2024, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2024&COD_PCSS_CMSP=495"
+      }
+    ],
+    "signedAt": "2026-12-17",
+    "bill": "PL 495/2024"
+  },
+  {
+    "id": "municipal-3550308-lei-18593-2026",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "18.593",
+    "title": "Estabelece a obrigatoriedade de realização do teste de Glicemia Capilar nas triagens de…",
+    "summary": "Estabelece a obrigatoriedade de realização do teste de Glicemia Capilar nas triagens de todos os atendimentos de urgência e emergência nos hospitais, prontos-socorros e nas Unidades Básicas de Saúde do Município de São Paulo.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adrilles Jorge",
+        "kind": "councilor",
+        "party": "UNIÃO",
+        "uf": "SP"
+      },
+      {
+        "name": "Marcelo Messias",
+        "kind": "councilor",
+        "party": "MDB",
+        "uf": "SP"
+      },
+      {
+        "name": "Sansão Pereira",
+        "kind": "councilor",
+        "party": "Republicanos",
+        "uf": "SP"
+      },
+      {
+        "name": "Silvão Leite",
+        "kind": "councilor",
+        "party": "UNIÃO",
+        "uf": "SP"
+      },
+      {
+        "name": "Simone Ganem",
+        "kind": "councilor",
+        "party": "PODE",
+        "uf": "SP"
+      },
+      {
+        "name": "Thammy Miranda",
+        "kind": "councilor",
+        "party": "PSD",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "MDB",
+      "PODE",
+      "PSD",
+      "Republicanos",
+      "UNIÃO"
+    ],
+    "executive": {
+      "name": "Ricardo Nunes",
+      "office": "Prefeito(a)",
+      "party": "MDB",
+      "basis": "election",
+      "election": 2024
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 550/2025, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2025&COD_PCSS_CMSP=550"
+      }
+    ],
+    "signedAt": "2026-12-17",
+    "bill": "PL 550/2025"
+  },
+  {
     "id": "municipal-5002704-lc-567-2026",
     "level": "municipal",
     "jurisdiction": "Campo Grande (MS)",
@@ -11186,7 +11677,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Adriane Lopes",
+      "office": "Prefeito(a)",
+      "party": "PP",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Campo Grande nº 8576, 18/12/2026",
@@ -11212,7 +11709,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Adriane Lopes",
+      "office": "Prefeito(a)",
+      "party": "PP",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Campo Grande nº 8576, 18/12/2026",
@@ -11238,7 +11741,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Adriane Lopes",
+      "office": "Prefeito(a)",
+      "party": "PP",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Campo Grande nº 8576, 18/12/2026",
@@ -11264,7 +11773,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Adriane Lopes",
+      "office": "Prefeito(a)",
+      "party": "PP",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Campo Grande nº 8576, 18/12/2026",
@@ -11290,7 +11805,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Adriane Lopes",
+      "office": "Prefeito(a)",
+      "party": "PP",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Campo Grande nº 8576, 18/12/2026",
@@ -11316,7 +11837,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Adriane Lopes",
+      "office": "Prefeito(a)",
+      "party": "PP",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Campo Grande nº 8576, 18/12/2026",
@@ -11342,7 +11869,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Adriane Lopes",
+      "office": "Prefeito(a)",
+      "party": "PP",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Campo Grande nº 8576, 18/12/2026",
@@ -11368,7 +11901,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Adriane Lopes",
+      "office": "Prefeito(a)",
+      "party": "PP",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Campo Grande nº 8576, 18/12/2026",
@@ -11394,7 +11933,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Adriane Lopes",
+      "office": "Prefeito(a)",
+      "party": "PP",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Campo Grande nº 8577, 18/12/2026 (edição extra)",
@@ -11452,7 +11997,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Sandro da Mabel Antônio Scodro",
+      "office": "Prefeito(a)",
+      "party": "UNIÃO",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Goiânia nº 8924, 15/12/2026",
@@ -12054,7 +12605,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Sandro da Mabel Antônio Scodro",
+      "office": "Prefeito(a)",
+      "party": "UNIÃO",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Goiânia nº 8925, 16/12/2026",
@@ -12080,7 +12637,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Sandro da Mabel Antônio Scodro",
+      "office": "Prefeito(a)",
+      "party": "UNIÃO",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Goiânia nº 8926, 17/12/2026",
@@ -12106,7 +12669,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Sandro da Mabel Antônio Scodro",
+      "office": "Prefeito(a)",
+      "party": "UNIÃO",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Goiânia nº 8926, 17/12/2026",
@@ -12132,7 +12701,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Sandro da Mabel Antônio Scodro",
+      "office": "Prefeito(a)",
+      "party": "UNIÃO",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Goiânia nº 8926, 17/12/2026",

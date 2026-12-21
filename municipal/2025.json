@@ -7603,7 +7603,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Sandro da Mabel Antônio Scodro",
+      "office": "Prefeito(a)",
+      "party": "UNIÃO",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Goiânia nº 8925, 16/12/2026",
