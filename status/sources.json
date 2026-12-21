@@ -301,15 +301,15 @@
     "status": "failing",
     "records": 35,
     "since": null,
-    "lastRun": "2026-12-20T12:44:16Z",
+    "lastRun": "2026-12-21T15:56:31Z",
     "lastSuccess": "2026-11-26T17:19:06Z"
   },
   "querido-diario": {
-    "status": "failing",
-    "records": 69,
+    "status": "active",
+    "records": 78,
     "since": null,
-    "lastRun": "2026-12-20T12:44:16Z",
-    "lastSuccess": "2026-12-19T12:59:29Z"
+    "lastRun": "2026-12-21T15:56:31Z",
+    "lastSuccess": "2026-12-21T15:56:31Z"
   },
   "senado": {
     "status": "failing",
