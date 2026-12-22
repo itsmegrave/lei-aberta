@@ -12690,6 +12690,115 @@
     "bill": "Proposta de Emenda à Constituição do Estado nº 5 de 2026"
   },
   {
+    "id": "estadual-am-emenda-constitucional-146-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "emenda-constitucional",
+    "number": "146",
+    "title": "Altera dispositivos da Constituição do Estado do Amazonas para modificar a nomenclatura…",
+    "summary": "Altera dispositivos da Constituição do Estado do Amazonas para modificar a nomenclatura de “idoso” para “pessoa idosa”, utilizada pela Lei Nº 10.741, de 1º de outubro de 2003 – Estatuto da Pessoa Idosa.",
+    "year": 2026,
+    "presentedAt": "2026-03-24",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dr. George Lins",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15327"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15327/146.pdf"
+      }
+    ],
+    "signedAt": "2026-12-18",
+    "bill": "Proposta de Emenda à Constituição do Estado nº 2 de 2026"
+  },
+  {
+    "id": "estadual-am-emenda-constitucional-147-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "emenda-constitucional",
+    "number": "147",
+    "title": "Acrescenta o inciso VI ao artigo 245 da Constituição do Estado do Amazonas (proteção e…",
+    "summary": "Acrescenta o inciso VI ao artigo 245 da Constituição do Estado do Amazonas (proteção e inclusão das pessoas portadoras do Transtorno do Espectro Autista).",
+    "year": 2026,
+    "presentedAt": "2026-03-25",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dr. George Lins",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15328"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15328/147.pdf"
+      }
+    ],
+    "signedAt": "2026-12-18",
+    "bill": "Proposta de Emenda à Constituição do Estado nº 3 de 2026"
+  },
+  {
+    "id": "estadual-am-emenda-constitucional-148-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "emenda-constitucional",
+    "number": "148",
+    "title": "Revoga os incisos II e V do § 1º do art. 75 da Constituição do Estado do Amazonas",
+    "summary": "Revoga os incisos II e V do § 1º do art. 75 da Constituição do Estado do Amazonas, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-12-04",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Coletiva",
+        "kind": "group",
+        "party": null,
+        "uf": "AM"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15329"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15329/e.c.148.doc"
+      }
+    ],
+    "signedAt": "2026-12-18",
+    "bill": "Proposta de Emenda à Constituição do Estado nº 8 de 2026"
+  },
+  {
     "id": "estadual-am-lei-7969-2026",
     "level": "estadual",
     "jurisdiction": "Amazonas",
@@ -37210,6 +37319,43 @@
     ],
     "signedAt": "2026-12-15",
     "bill": "Projeto de Lei Ordinária nº 685 de 2026"
+  },
+  {
+    "id": "estadual-am-lei-8655-2026",
+    "level": "estadual",
+    "jurisdiction": "Amazonas",
+    "type": "lei",
+    "number": "8.655",
+    "title": "Concede a Medalha do Mérito “Ruy Araújo” à Desembargadora Carla Maria Santos dos Reis",
+    "summary": "Concede a Medalha do Mérito “Ruy Araújo” à Desembargadora Carla Maria Santos dos Reis.",
+    "year": 2026,
+    "presentedAt": "2026-12-02",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Brena Dianná",
+        "kind": "state-deputy",
+        "party": "UNIÃO",
+        "uf": "AM"
+      }
+    ],
+    "parties": [
+      "UNIÃO"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Amazonas (SAPL)",
+        "url": "https://sapl.al.am.leg.br/norma/15326"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15326/1185.pdf"
+      }
+    ],
+    "signedAt": "2026-12-15",
+    "bill": "Projeto de Resolução Legislativa nº 53 de 2026"
   },
   {
     "id": "estadual-am-lei-complementar-282-2026",
@@ -68814,6 +68960,41 @@
     "number": "179",
     "signedAt": "2026-06-17",
     "bill": "Proposta de Emenda Constitucional nº 26 de 2026"
+  },
+  {
+    "id": "estadual-ro-emenda-constitucional-180-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "emenda-constitucional",
+    "number": "180",
+    "title": "Acresce dispositivo à Constituição do Estado de Rondônia",
+    "summary": "Acresce dispositivo à Constituição do Estado de Rondônia.",
+    "year": 2026,
+    "presentedAt": "2026-12-16",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": "RO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14408"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14408/sei_0971801_autografo.pdf"
+      }
+    ],
+    "signedAt": "2026-12-18",
+    "bill": "Proposta de Emenda Constitucional nº 28 de 2026"
   },
   {
     "id": "estadual-ro-lei-6308-2026",
