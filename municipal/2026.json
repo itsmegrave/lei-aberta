@@ -10896,6 +10896,45 @@
     "bill": "PL 550/2025"
   },
   {
+    "id": "municipal-3550308-lei-18594-2026",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "18.594",
+    "title": "Altera a Lei nº 14.485, de 19 de julho de 2007, para incluir no Calendário de Eventos da…",
+    "summary": "Altera a Lei nº 14.485, de 19 de julho de 2007, para incluir no Calendário de Eventos da Cidade São Paulo o Dia da Santa Mazu.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "George Hato",
+        "kind": "councilor",
+        "party": "MDB",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "MDB"
+    ],
+    "executive": {
+      "name": "Ricardo Nunes",
+      "office": "Prefeito(a)",
+      "party": "MDB",
+      "basis": "election",
+      "election": 2024
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 1474/2025, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2025&COD_PCSS_CMSP=1474"
+      }
+    ],
+    "signedAt": "2026-12-18",
+    "bill": "PL 1474/2025"
+  },
+  {
     "id": "municipal-5002704-lc-567-2026",
     "level": "municipal",
     "jurisdiction": "Campo Grande (MS)",
@@ -12733,7 +12772,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Sandro da Mabel Antônio Scodro",
+      "office": "Prefeito(a)",
+      "party": "UNIÃO",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Goiânia nº 8928, 21/12/2026",
@@ -12759,7 +12804,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Sandro da Mabel Antônio Scodro",
+      "office": "Prefeito(a)",
+      "party": "UNIÃO",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Goiânia nº 8928, 21/12/2026",
@@ -12785,7 +12836,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Sandro da Mabel Antônio Scodro",
+      "office": "Prefeito(a)",
+      "party": "UNIÃO",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Goiânia nº 8928, 21/12/2026",
@@ -12811,7 +12868,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Sandro da Mabel Antônio Scodro",
+      "office": "Prefeito(a)",
+      "party": "UNIÃO",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Goiânia nº 8928, 21/12/2026",

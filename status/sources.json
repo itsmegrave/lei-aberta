@@ -175,7 +175,7 @@
     "status": "failing",
     "records": null,
     "since": null,
-    "lastRun": "2026-12-21T18:08:12Z"
+    "lastRun": "2026-12-23T15:59:14Z"
   },
   "camara-municipal-campo-grande": {
     "status": "planned",
@@ -201,7 +201,7 @@
     "status": "failing",
     "records": null,
     "since": null,
-    "lastRun": "2026-12-21T18:08:12Z"
+    "lastRun": "2026-12-23T15:59:14Z"
   },
   "camara-municipal-goiania": {
     "status": "planned",
@@ -212,7 +212,7 @@
     "status": "failing",
     "records": null,
     "since": null,
-    "lastRun": "2026-12-21T18:08:12Z"
+    "lastRun": "2026-12-23T15:59:14Z"
   },
   "camara-municipal-macapa": {
     "status": "planned",
@@ -228,19 +228,19 @@
     "status": "failing",
     "records": null,
     "since": null,
-    "lastRun": "2026-12-21T18:08:12Z"
+    "lastRun": "2026-12-23T15:59:14Z"
   },
   "camara-municipal-natal": {
     "status": "failing",
     "records": null,
     "since": null,
-    "lastRun": "2026-12-21T18:08:12Z"
+    "lastRun": "2026-12-23T15:59:14Z"
   },
   "camara-municipal-palmas": {
     "status": "failing",
     "records": null,
     "since": null,
-    "lastRun": "2026-12-21T18:08:12Z"
+    "lastRun": "2026-12-23T15:59:14Z"
   },
   "camara-municipal-porto-alegre": {
     "status": "planned",
@@ -251,19 +251,19 @@
     "status": "failing",
     "records": null,
     "since": null,
-    "lastRun": "2026-12-21T18:08:12Z"
+    "lastRun": "2026-12-23T15:59:14Z"
   },
   "camara-municipal-recife": {
     "status": "failing",
     "records": null,
     "since": null,
-    "lastRun": "2026-12-21T18:08:12Z"
+    "lastRun": "2026-12-23T15:59:14Z"
   },
   "camara-municipal-rio-branco": {
     "status": "failing",
     "records": null,
     "since": null,
-    "lastRun": "2026-12-21T18:08:12Z"
+    "lastRun": "2026-12-23T15:59:14Z"
   },
   "camara-municipal-rio-de-janeiro": {
     "status": "planned",
@@ -282,10 +282,10 @@
   },
   "camara-municipal-sao-paulo": {
     "status": "active",
-    "records": 7370,
+    "records": 7371,
     "since": 1991,
-    "lastRun": "2026-12-21T18:08:12Z",
-    "lastSuccess": "2026-12-21T18:08:12Z"
+    "lastRun": "2026-12-23T15:59:14Z",
+    "lastSuccess": "2026-12-23T15:59:14Z"
   },
   "camara-municipal-teresina": {
     "status": "planned",
@@ -320,9 +320,9 @@
   },
   "tse": {
     "status": "active",
-    "records": 6382,
+    "records": 6387,
     "since": 1997,
-    "lastRun": "2026-12-21T18:08:12Z",
-    "lastSuccess": "2026-12-21T18:08:12Z"
+    "lastRun": "2026-12-23T15:59:14Z",
+    "lastSuccess": "2026-12-23T15:59:14Z"
   }
 }
