@@ -795,6 +795,55 @@
     ]
   },
   {
+    "id": "federal-lc-242-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei-complementar",
+    "number": "242",
+    "title": "Lei Complementar nº 242/2026",
+    "summary": "Dispõe sobre o tratamento tributário das receitas de empresas decorrentes de Parcerias para o Desenvolvimento Produtivo (PDP) no âmbito do Sistema Único de Saúde e dos recursos de fomento cultural; altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para modificar o regime aplicável ao transporte aéreo brasileiro e ao crédito presumido de Imposto sobre Bens e Serviços (IBS) e Contribuição Social sobre Bens e Serviços (CBS) nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento dos tributos no fornecimento de resíduos sólidos e de serviços por eles realizados; dispõe sobre a CBS nas operações das entidades beneficiárias da Copa do Mundo Feminina FIFA 2027; exclui incentivos à cultura e ao esporte da redução prevista no art. 4º da Lei Complementar nº 224, de 26 de dezembro de 2025; e dá outras providências.",
+    "year": 2026,
+    "signedAt": "2026-12-18",
+    "presentedAt": "2026-11-25",
+    "status": "sancionada",
+    "areas": [
+      "saude",
+      "saneamento",
+      "economia"
+    ],
+    "authors": [
+      {
+        "name": "Nilto Tatto",
+        "kind": "deputy",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PLP 321/2026",
+    "sources": [
+      {
+        "label": "Lei Complementar nº 242/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:2026-12-18;242"
+      },
+      {
+        "label": "PLP 321/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177138"
+      },
+      {
+        "label": "PLP 321/2026 na Câmara",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660024"
+      }
+    ]
+  },
+  {
     "id": "federal-lei-15322-2026",
     "level": "federal",
     "jurisdiction": "Brasil",
@@ -13586,6 +13635,53 @@
     ]
   },
   {
+    "id": "federal-lei-15589-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.589",
+    "title": "Lei nº 15.589/2026",
+    "summary": "Institui a Força Nacional do Sistema Único de Saúde (FN-SUS).",
+    "year": 2026,
+    "signedAt": "2026-12-17",
+    "presentedAt": "2019-02-04",
+    "status": "sancionada",
+    "areas": [
+      "saude"
+    ],
+    "authors": [
+      {
+        "name": "Alexandre Padilha",
+        "kind": "deputy",
+        "party": "PT",
+        "uf": "SP"
+      }
+    ],
+    "parties": [
+      "PT"
+    ],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "bill": "PL 351/2019",
+    "sources": [
+      {
+        "label": "Lei nº 15.589/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-17;15589"
+      },
+      {
+        "label": "PL 351/2019 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/169659"
+      },
+      {
+        "label": "PL 351/2019 na Câmara",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2190908"
+      }
+    ]
+  },
+  {
     "id": "federal-mp-1333-2026",
     "level": "federal",
     "jurisdiction": "Brasil",
@@ -16028,7 +16124,7 @@
     "summary": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
     "year": 2026,
     "presentedAt": "2026-09-25",
-    "status": "aprovado-o-projeto-de-lei-de-conversao",
+    "status": "remetida-a-sancao",
     "areas": [
       "economia"
     ],
@@ -16643,6 +16739,46 @@
       {
         "label": "MPV 1407/2026 no Senado",
         "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176942"
+      }
+    ]
+  },
+  {
+    "id": "federal-mp-1408-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "medida-provisoria",
+    "number": "1.408",
+    "title": "Medida Provisória nº 1.408/2026",
+    "summary": "Institui regime jurídico transitório destinado à preservação da integridade e da disponibilidade dos depósitos judiciais, dos depósitos administrativos e dos valores destinados ao pagamento de precatórios e requisições de pequeno valor mantidos no Banco de Brasília S.A., para fins da execução dos termos do acordo homologado pelo Supremo Tribunal Federal nos autos da Ação Cível Originária nº 3.755, e estabelece medidas patrimoniais, financeiras e fiscais necessárias à sua implementação.",
+    "year": 2026,
+    "signedAt": "2026-12-19",
+    "presentedAt": "2026-12-19",
+    "status": "em-tramitacao",
+    "areas": [
+      "economia"
+    ],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": null
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente",
+      "party": "PT"
+    },
+    "sources": [
+      {
+        "label": "Medida Provisória nº 1.408/2026 (texto oficial)",
+        "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-12-19;1408"
+      },
+      {
+        "label": "MPV 1408/2026 no Senado",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177177"
       }
     ]
   }
