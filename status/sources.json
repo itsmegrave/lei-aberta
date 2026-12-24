@@ -3,22 +3,22 @@
     "status": "active",
     "records": 1430,
     "since": 1989,
-    "lastRun": "2026-12-23T15:01:28Z",
-    "lastSuccess": "2026-12-23T15:01:28Z"
+    "lastRun": "2026-12-24T14:58:26Z",
+    "lastSuccess": "2026-12-24T14:58:26Z"
   },
   "assembleia-al": {
     "status": "active",
     "records": 3041,
     "since": 1989,
-    "lastRun": "2026-12-23T15:01:28Z",
-    "lastSuccess": "2026-12-23T15:01:28Z"
+    "lastRun": "2026-12-24T14:58:26Z",
+    "lastSuccess": "2026-12-24T14:58:26Z"
   },
   "assembleia-am": {
     "status": "active",
     "records": 7627,
     "since": 1989,
-    "lastRun": "2026-12-23T15:01:28Z",
-    "lastSuccess": "2026-12-23T15:01:28Z"
+    "lastRun": "2026-12-24T14:58:26Z",
+    "lastSuccess": "2026-12-24T14:58:26Z"
   },
   "assembleia-ap": {
     "status": "planned",
@@ -77,10 +77,10 @@
   },
   "assembleia-pb": {
     "status": "active",
-    "records": 9962,
+    "records": 9972,
     "since": 1989,
-    "lastRun": "2026-12-23T15:01:28Z",
-    "lastSuccess": "2026-12-23T15:01:28Z"
+    "lastRun": "2026-12-24T14:58:26Z",
+    "lastSuccess": "2026-12-24T14:58:26Z"
   },
   "assembleia-pe": {
     "status": "planned",
@@ -91,8 +91,8 @@
     "status": "active",
     "records": 4781,
     "since": 1989,
-    "lastRun": "2026-12-23T15:01:28Z",
-    "lastSuccess": "2026-12-23T15:01:28Z"
+    "lastRun": "2026-12-24T14:58:26Z",
+    "lastSuccess": "2026-12-24T14:58:26Z"
   },
   "assembleia-pr": {
     "status": "planned",
@@ -113,8 +113,8 @@
     "status": "active",
     "records": 7884,
     "since": 1989,
-    "lastRun": "2026-12-23T15:01:28Z",
-    "lastSuccess": "2026-12-23T15:01:28Z"
+    "lastRun": "2026-12-24T14:58:26Z",
+    "lastSuccess": "2026-12-24T14:58:26Z"
   },
   "assembleia-rr": {
     "status": "planned",
@@ -140,14 +140,14 @@
     "status": "failing",
     "records": 13035,
     "since": 1989,
-    "lastRun": "2026-12-23T15:01:28Z"
+    "lastRun": "2026-12-24T14:58:26Z"
   },
   "assembleia-to": {
     "status": "active",
     "records": 1397,
     "since": 1998,
-    "lastRun": "2026-12-23T15:01:28Z",
-    "lastSuccess": "2026-12-23T15:01:28Z"
+    "lastRun": "2026-12-24T14:58:26Z",
+    "lastSuccess": "2026-12-24T14:58:26Z"
   },
   "camara": {
     "status": "failing",
