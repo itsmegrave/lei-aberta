@@ -465,219 +465,231 @@
     },
     {
       "level": "municipal",
+      "year": 1989,
+      "path": "municipal/1989.json",
+      "count": 834
+    },
+    {
+      "level": "municipal",
+      "year": 1990,
+      "path": "municipal/1990.json",
+      "count": 748
+    },
+    {
+      "level": "municipal",
       "year": 1991,
       "path": "municipal/1991.json",
-      "count": 30
+      "count": 875
     },
     {
       "level": "municipal",
       "year": 1992,
       "path": "municipal/1992.json",
-      "count": 122
+      "count": 975
     },
     {
       "level": "municipal",
       "year": 1993,
       "path": "municipal/1993.json",
-      "count": 101
+      "count": 1102
     },
     {
       "level": "municipal",
       "year": 1994,
       "path": "municipal/1994.json",
-      "count": 245
+      "count": 897
     },
     {
       "level": "municipal",
       "year": 1995,
       "path": "municipal/1995.json",
-      "count": 241
+      "count": 948
     },
     {
       "level": "municipal",
       "year": 1996,
       "path": "municipal/1996.json",
-      "count": 327
+      "count": 852
     },
     {
       "level": "municipal",
       "year": 1997,
       "path": "municipal/1997.json",
-      "count": 256
+      "count": 900
     },
     {
       "level": "municipal",
       "year": 1998,
       "path": "municipal/1998.json",
-      "count": 238
+      "count": 844
     },
     {
       "level": "municipal",
       "year": 1999,
       "path": "municipal/1999.json",
-      "count": 181
+      "count": 858
     },
     {
       "level": "municipal",
       "year": 2000,
       "path": "municipal/2000.json",
-      "count": 145
+      "count": 764
     },
     {
       "level": "municipal",
       "year": 2001,
       "path": "municipal/2001.json",
-      "count": 154
+      "count": 811
     },
     {
       "level": "municipal",
       "year": 2002,
       "path": "municipal/2002.json",
-      "count": 216
+      "count": 771
     },
     {
       "level": "municipal",
       "year": 2003,
       "path": "municipal/2003.json",
-      "count": 225
+      "count": 913
     },
     {
       "level": "municipal",
       "year": 2004,
       "path": "municipal/2004.json",
-      "count": 240
+      "count": 766
     },
     {
       "level": "municipal",
       "year": 2005,
       "path": "municipal/2005.json",
-      "count": 182
+      "count": 967
     },
     {
       "level": "municipal",
       "year": 2006,
       "path": "municipal/2006.json",
-      "count": 132
+      "count": 748
     },
     {
       "level": "municipal",
       "year": 2007,
       "path": "municipal/2007.json",
-      "count": 403
+      "count": 1267
     },
     {
       "level": "municipal",
       "year": 2008,
       "path": "municipal/2008.json",
-      "count": 211
+      "count": 899
     },
     {
       "level": "municipal",
       "year": 2009,
       "path": "municipal/2009.json",
-      "count": 218
+      "count": 1038
     },
     {
       "level": "municipal",
       "year": 2010,
       "path": "municipal/2010.json",
-      "count": 266
+      "count": 952
     },
     {
       "level": "municipal",
       "year": 2011,
       "path": "municipal/2011.json",
-      "count": 163
+      "count": 960
     },
     {
       "level": "municipal",
       "year": 2012,
       "path": "municipal/2012.json",
-      "count": 161
+      "count": 607
     },
     {
       "level": "municipal",
       "year": 2013,
       "path": "municipal/2013.json",
-      "count": 270
+      "count": 769
     },
     {
       "level": "municipal",
       "year": 2014,
       "path": "municipal/2014.json",
-      "count": 149
+      "count": 673
     },
     {
       "level": "municipal",
       "year": 2015,
       "path": "municipal/2015.json",
-      "count": 243
+      "count": 715
     },
     {
       "level": "municipal",
       "year": 2016,
       "path": "municipal/2016.json",
-      "count": 266
+      "count": 771
     },
     {
       "level": "municipal",
       "year": 2017,
       "path": "municipal/2017.json",
-      "count": 171
+      "count": 738
     },
     {
       "level": "municipal",
       "year": 2018,
       "path": "municipal/2018.json",
-      "count": 242
+      "count": 908
     },
     {
       "level": "municipal",
       "year": 2019,
       "path": "municipal/2019.json",
-      "count": 236
+      "count": 927
     },
     {
       "level": "municipal",
       "year": 2020,
       "path": "municipal/2020.json",
-      "count": 287
+      "count": 714
     },
     {
       "level": "municipal",
       "year": 2021,
       "path": "municipal/2021.json",
-      "count": 186
+      "count": 898
     },
     {
       "level": "municipal",
       "year": 2022,
       "path": "municipal/2022.json",
-      "count": 150
+      "count": 885
     },
     {
       "level": "municipal",
       "year": 2023,
       "path": "municipal/2023.json",
-      "count": 186
+      "count": 1072
     },
     {
       "level": "municipal",
       "year": 2024,
       "path": "municipal/2024.json",
-      "count": 156
+      "count": 888
     },
     {
       "level": "municipal",
       "year": 2025,
       "path": "municipal/2025.json",
-      "count": 161
+      "count": 1009
     },
     {
       "level": "municipal",
       "year": 2026,
       "path": "municipal/2026.json",
-      "count": 292
+      "count": 1068
     },
     {
       "level": "municipal",
