@@ -80021,6 +80021,726 @@
     "bill": "Projeto de Lei Ordinária nº 1406 de 2026"
   },
   {
+    "id": "estadual-ro-lei-6610-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.610",
+    "title": "Autoriza o Poder Executivo a desvincular, nos termos do art. 76-A do Ato das Disposições…",
+    "summary": "Autoriza o Poder Executivo a desvincular, nos termos do art. 76-A do Ato das Disposições Constitucionais Transitórias - ADCT, e abrir crédito adicional suplementar por anulação, em favor da unidade orçamentária Fundo Estadual de Saúde - FES, até o valor de R$ 20.225.002,89.",
+    "year": 2026,
+    "presentedAt": "2026-12-10",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": "RO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14422"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14422/sei_79997344_lei_n__6.610_.pdf"
+      }
+    ],
+    "signedAt": "2026-12-18",
+    "bill": "Projeto de Lei Ordinária nº 1629 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-6611-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.611",
+    "title": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o…",
+    "summary": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 10.961.322,70, em favor da unidade orçamentária Secretaria de Estado de Justiça- Sejus.",
+    "year": 2026,
+    "presentedAt": "2026-12-10",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": "RO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14423"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14423/sei_80000137_lei_n__6.611_.pdf"
+      }
+    ],
+    "signedAt": "2026-12-18",
+    "bill": "Projeto de Lei Ordinária nº 1627 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-6612-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.612",
+    "title": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit…",
+    "summary": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 516.891,22, em favor da unidade orçamentária Fundação de Hematologia e Hemoterapia de Rondônia - Fhemeron.",
+    "year": 2026,
+    "presentedAt": "2026-11-24",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": "RO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14424"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14424/sei_80000444_lei_n__6.612_.pdf"
+      }
+    ],
+    "signedAt": "2026-12-18",
+    "bill": "Projeto de Lei Ordinária nº 1603 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-6613-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.613",
+    "title": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit…",
+    "summary": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, em favor do Departamento Estadual de Trânsito - Detran/RO, desvincular receita e abrir crédito adicional suplementar por anulação, em favor da unidade orçamentária Secretaria de Estado de Segurança, Defesa e Cidadania - Sesdec, até o valor de R$ 430.000,00.",
+    "year": 2026,
+    "presentedAt": "2026-08-11",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": "RO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14425"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14425/sei_80000698_lei_n__6.613_.pdf"
+      }
+    ],
+    "signedAt": "2026-12-18",
+    "bill": "Projeto de Lei Ordinária nº 1506 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-6614-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.614",
+    "title": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o…",
+    "summary": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 7.270.000,00, em favor da unidade orçamentária Departamento Estadual de Estradas de Rodagem e Transportes - DER/RO.",
+    "year": 2026,
+    "presentedAt": "2026-12-10",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": "RO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14426"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14426/sei_79997407_lei_n__6.614_.pdf"
+      }
+    ],
+    "signedAt": "2026-12-18",
+    "bill": "Projeto de Lei Ordinária nº 1626 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-6615-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.615",
+    "title": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de…",
+    "summary": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 999.817,44, em favor da unidade orçamentária Secretaria de Estado de Patrimônio e Regularização Fundiária - Sepat.",
+    "year": 2026,
+    "presentedAt": "2026-11-24",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": "RO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14427"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14427/sei_80076549_lei_n__6.615_.pdf"
+      }
+    ],
+    "signedAt": "2026-12-22",
+    "bill": "Projeto de Lei Ordinária nº 1595 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-6616-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.616",
+    "title": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de…",
+    "summary": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 568.835,98, em favor da unidade orçamentária Fundação Estadual de Atendimento Socioeducativo - Fease.",
+    "year": 2026,
+    "presentedAt": "2026-12-01",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": "RO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14428"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14428/sei_80077622_lei_n__6.616_.pdf"
+      }
+    ],
+    "signedAt": "2026-12-22",
+    "bill": "Projeto de Lei Ordinária nº 1607 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-6617-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.617",
+    "title": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit…",
+    "summary": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 1.423.232,46, em favor da unidade orçamentária Fundação Estadual de Atendimento Socioeducativo - Fease.",
+    "year": 2026,
+    "presentedAt": "2026-12-01",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": "RO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14430"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14430/sei_80078058_lei_n__6.617_.pdf"
+      }
+    ],
+    "signedAt": "2026-12-22",
+    "bill": "Projeto de Lei Ordinária nº 1608 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-6618-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.618",
+    "title": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de…",
+    "summary": "Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, e crédito adicional suplementar por anulação, em favor da unidade orçamentária Secretaria de Estado da Educação - Seduc, até o valor de R$ 41.886.459,65.",
+    "year": 2026,
+    "presentedAt": "2026-12-21",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": "RO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14429"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14429/sei_80078508_lei_n__6.618_.pdf"
+      }
+    ],
+    "signedAt": "2026-12-22",
+    "bill": "Projeto de Lei Ordinária nº 1642 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-6619-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.619",
+    "title": "Altera e acresce dispositivos à Lei nº 749, de 4 de novembro de 1997",
+    "summary": "Altera e acresce dispositivos à Lei nº 749, de 4 de novembro de 1997.",
+    "year": 2026,
+    "presentedAt": "2026-11-24",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": "RO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14431"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14431/sei_80000976_lei_n__6.619_.pdf"
+      }
+    ],
+    "signedAt": "2026-12-22",
+    "bill": "Projeto de Lei Ordinária nº 1596 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-6620-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.620",
+    "title": "Institui a Semana Estadual do Combate a Violência Obstétrica",
+    "summary": "Institui a Semana Estadual do Combate a Violência Obstétrica.",
+    "year": 2026,
+    "presentedAt": "2024-12-10",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dra. TAÍSSA",
+        "kind": "state-deputy",
+        "party": "PODEMOS",
+        "uf": "RO"
+      }
+    ],
+    "parties": [
+      "PODEMOS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14432"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14432/sei_79562984_lei_n__6.620_.pdf"
+      }
+    ],
+    "signedAt": "2026-12-22",
+    "bill": "Projeto de Lei Ordinária nº 732 de 2024"
+  },
+  {
+    "id": "estadual-ro-lei-6621-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.621",
+    "title": "Dispõe sobre a assinatura online de indicações e proposituras pelos deputados da…",
+    "summary": "Dispõe sobre a assinatura online de indicações e proposituras pelos deputados da Assembleia Legislativa do Estado de Rondônia.",
+    "year": 2026,
+    "presentedAt": "2024-10-08",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dra. TAÍSSA",
+        "kind": "state-deputy",
+        "party": "PODEMOS",
+        "uf": "RO"
+      }
+    ],
+    "parties": [
+      "PODEMOS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14435"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14435/sei_79806870_lei_n__6.621_.pdf"
+      }
+    ],
+    "signedAt": "2026-12-23",
+    "bill": "Projeto de Lei Ordinária nº 659 de 2024"
+  },
+  {
+    "id": "estadual-ro-lei-6622-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.622",
+    "title": "Institui diretrizes para a valorização, recomposição e fortalecimento da atividade…",
+    "summary": "Institui diretrizes para a valorização, recomposição e fortalecimento da atividade musical no âmbito da Polícia Militar do Estado de Rondônia.",
+    "year": 2026,
+    "presentedAt": "2026-06-09",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dra. TAÍSSA",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "RO"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14436"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14436/sei_79758420_lei_n__6.622_.pdf"
+      }
+    ],
+    "signedAt": "2026-12-23",
+    "bill": "Projeto de Lei Ordinária nº 1441 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-6623-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.623",
+    "title": "Estabelecem diretrizes para o atendimento de mulheres em situação de risco e violência no…",
+    "summary": "Estabelecem diretrizes para o atendimento de mulheres em situação de risco e violência no Estado de Rondônia e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2024-12-10",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dra. TAÍSSA",
+        "kind": "state-deputy",
+        "party": "PODEMOS",
+        "uf": "RO"
+      }
+    ],
+    "parties": [
+      "PODEMOS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14437"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14437/sei_80064888_lei_n__6.623_.pdf"
+      }
+    ],
+    "signedAt": "2026-12-23",
+    "bill": "Projeto de Lei Ordinária nº 730 de 2024"
+  },
+  {
+    "id": "estadual-ro-lei-6624-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.624",
+    "title": "Dispõe sobre avaliação para diagnóstico precoce da Esquizofrenia no Estado de Rondônia",
+    "summary": "Dispõe sobre avaliação para diagnóstico precoce da Esquizofrenia no Estado de Rondônia.",
+    "year": 2026,
+    "presentedAt": "2024-12-10",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dra. TAÍSSA",
+        "kind": "state-deputy",
+        "party": "PODEMOS",
+        "uf": "RO"
+      }
+    ],
+    "parties": [
+      "PODEMOS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14438"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14438/sei_79864018_lei_n__6.624_.pdf"
+      }
+    ],
+    "signedAt": "2026-12-23",
+    "bill": "Projeto de Lei Ordinária nº 734 de 2024"
+  },
+  {
+    "id": "estadual-ro-lei-6625-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.625",
+    "title": "Dispõe sobre o reconhecimento do Festival do Tucunaré como evento integrante do…",
+    "summary": "Dispõe sobre o reconhecimento do Festival do Tucunaré como evento integrante do Calendário Estadual de Turismo de Rondônia e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2025-09-16",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dra. TAÍSSA",
+        "kind": "state-deputy",
+        "party": "PODEMOS",
+        "uf": "RO"
+      }
+    ],
+    "parties": [
+      "PODEMOS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14439"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14439/sei_79876966_lei_n__6.625_.pdf"
+      }
+    ],
+    "signedAt": "2026-12-23",
+    "bill": "Projeto de Lei Ordinária nº 1083 de 2025"
+  },
+  {
+    "id": "estadual-ro-lei-6626-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.626",
+    "title": "Dispõe sobre cadeiras de rodas em Instituições de Ensino público do Estado de Rondônia",
+    "summary": "Dispõe sobre cadeiras de rodas em Instituições de Ensino público do Estado de Rondônia e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2025-03-25",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dra. TAÍSSA",
+        "kind": "state-deputy",
+        "party": "PODEMOS",
+        "uf": "RO"
+      }
+    ],
+    "parties": [
+      "PODEMOS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14440"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14440/sei_79908771_lei_n__6.626_.pdf"
+      }
+    ],
+    "signedAt": "2026-12-23",
+    "bill": "Projeto de Lei Ordinária nº 794 de 2025"
+  },
+  {
+    "id": "estadual-ro-lei-6627-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.627",
+    "title": "Dispõe sobre a instituição da Política Estadual de Apoio às Trilhas e Rotas Ecológicas no…",
+    "summary": "Dispõe sobre a instituição da Política Estadual de Apoio às Trilhas e Rotas Ecológicas no Estado de Rondônia e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2024-12-10",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dra. TAÍSSA",
+        "kind": "state-deputy",
+        "party": "PODEMOS",
+        "uf": "RO"
+      }
+    ],
+    "parties": [
+      "PODEMOS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14441"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14441/sei_79938002_lei_n__6.627_.pdf"
+      }
+    ],
+    "signedAt": "2026-12-23",
+    "bill": "Projeto de Lei Ordinária nº 733 de 2024"
+  },
+  {
+    "id": "estadual-ro-lei-6628-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.628",
+    "title": "Institui o Programa Estadual de Identificação e Prevenção da Subnutrição Infantil no…",
+    "summary": "Institui o Programa Estadual de Identificação e Prevenção da Subnutrição Infantil no Estado de Rondônia, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2025-09-02",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dra. TAÍSSA",
+        "kind": "state-deputy",
+        "party": "PODEMOS",
+        "uf": "RO"
+      }
+    ],
+    "parties": [
+      "PODEMOS"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14442"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14442/sei_80127180_lei_n__6.628_.pdf"
+      }
+    ],
+    "signedAt": "2026-12-23",
+    "bill": "Projeto de Lei Ordinária nº 1054 de 2025"
+  },
+  {
+    "id": "estadual-ro-lei-6629-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei",
+    "number": "6.629",
+    "title": "Dispõe sobre diretrizes aplicáveis à analise, celebração e execução de parcerias…",
+    "summary": "Dispõe sobre diretrizes aplicáveis à analise, celebração e execução de parcerias financiadas por emendas parlamentares destinadas à realização de eventos culturais, esportivos, turísticos, agropecuários, tradicionais e de lazer no âmbito do estado de Rondônia.",
+    "year": 2026,
+    "presentedAt": "2026-06-09",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dra. TAÍSSA",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "RO"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14443"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14443/sei_80050966_lei_n__6.629_.pdf"
+      }
+    ],
+    "signedAt": "2026-12-23",
+    "bill": "Projeto de Lei Ordinária nº 1442 de 2026"
+  },
+  {
     "id": "estadual-ro-lei-complementar-1315-2026",
     "level": "estadual",
     "jurisdiction": "Rondônia",
@@ -81320,6 +82040,76 @@
     ],
     "signedAt": "2026-11-16",
     "bill": "Projeto de Lei Complementar nº 209 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-complementar-1352-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei-complementar",
+    "number": "1.352",
+    "title": "Autoriza e regulamenta a conversão em pecúnia de licença-prêmio, no âmbito do Poder…",
+    "summary": "Autoriza e regulamenta a conversão em pecúnia de licença-prêmio, no âmbito do Poder Legislativo do Estado de Rondônia, de servidor público efetivo municipal investido em mandato eletivo.",
+    "year": 2026,
+    "presentedAt": "2026-12-14",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Mesa Diretora",
+        "kind": "board",
+        "party": null,
+        "uf": "RO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14433"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14433/sei_79943175_lei_complementar_n__1.352_.pdf"
+      }
+    ],
+    "signedAt": "2026-12-18",
+    "bill": "Projeto de Lei Complementar nº 211 de 2026"
+  },
+  {
+    "id": "estadual-ro-lei-complementar-1353-2026",
+    "level": "estadual",
+    "jurisdiction": "Rondônia",
+    "type": "lei-complementar",
+    "number": "1.353",
+    "title": "Altera e acresce dispositivos à Lei Complementar nº 366, de 6 de fevereiro de 2007",
+    "summary": "Altera e acresce dispositivos à Lei Complementar nº 366, de 6 de fevereiro de 2007, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-12-16",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": "RO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa de Rondônia (SAPL)",
+        "url": "https://sapl.al.ro.leg.br/norma/14434"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14434/sei_80075729_lei_complementar_n__1.353_.pdf"
+      }
+    ],
+    "signedAt": "2026-12-22",
+    "bill": "Projeto de Lei Complementar nº 213 de 2026"
   },
   {
     "id": "estadual-sp-lei-18387-2026",
