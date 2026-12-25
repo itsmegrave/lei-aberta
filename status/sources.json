@@ -172,10 +172,10 @@
     "since": null
   },
   "camara-municipal-boa-vista": {
-    "status": "active",
+    "status": "failing",
     "records": 2710,
     "since": 1989,
-    "lastRun": "2026-12-24T18:46:12Z",
+    "lastRun": "2026-12-25T15:57:31Z",
     "lastSuccess": "2026-12-24T18:46:12Z"
   },
   "camara-municipal-campo-grande": {
@@ -202,8 +202,8 @@
     "status": "active",
     "records": 5689,
     "since": 1989,
-    "lastRun": "2026-12-24T18:46:12Z",
-    "lastSuccess": "2026-12-24T18:46:12Z"
+    "lastRun": "2026-12-25T15:57:31Z",
+    "lastSuccess": "2026-12-25T15:57:31Z"
   },
   "camara-municipal-goiania": {
     "status": "planned",
@@ -211,10 +211,10 @@
     "since": null
   },
   "camara-municipal-joao-pessoa": {
-    "status": "active",
+    "status": "failing",
     "records": 6459,
     "since": 1989,
-    "lastRun": "2026-12-24T18:46:12Z",
+    "lastRun": "2026-12-25T15:57:31Z",
     "lastSuccess": "2026-12-24T18:46:12Z"
   },
   "camara-municipal-macapa": {
@@ -231,21 +231,21 @@
     "status": "failing",
     "records": null,
     "since": null,
-    "lastRun": "2026-12-24T18:46:12Z"
+    "lastRun": "2026-12-25T15:57:31Z"
   },
   "camara-municipal-natal": {
-    "status": "active",
+    "status": "failing",
     "records": 5045,
     "since": 1989,
-    "lastRun": "2026-12-24T18:46:12Z",
+    "lastRun": "2026-12-25T15:57:31Z",
     "lastSuccess": "2026-12-24T18:46:12Z"
   },
   "camara-municipal-palmas": {
     "status": "active",
     "records": null,
     "since": null,
-    "lastRun": "2026-12-24T18:46:12Z",
-    "lastSuccess": "2026-12-24T18:46:12Z"
+    "lastRun": "2026-12-25T15:57:31Z",
+    "lastSuccess": "2026-12-25T15:57:31Z"
   },
   "camara-municipal-porto-alegre": {
     "status": "planned",
@@ -256,21 +256,21 @@
     "status": "active",
     "records": 3862,
     "since": 1989,
-    "lastRun": "2026-12-24T18:46:12Z",
-    "lastSuccess": "2026-12-24T18:46:12Z"
+    "lastRun": "2026-12-25T15:57:31Z",
+    "lastSuccess": "2026-12-25T15:57:31Z"
   },
   "camara-municipal-recife": {
     "status": "failing",
     "records": null,
     "since": null,
-    "lastRun": "2026-12-24T18:46:12Z"
+    "lastRun": "2026-12-25T15:57:31Z"
   },
   "camara-municipal-rio-branco": {
     "status": "active",
     "records": 2114,
     "since": 1989,
-    "lastRun": "2026-12-24T18:46:12Z",
-    "lastSuccess": "2026-12-24T18:46:12Z"
+    "lastRun": "2026-12-25T15:57:31Z",
+    "lastSuccess": "2026-12-25T15:57:31Z"
   },
   "camara-municipal-rio-de-janeiro": {
     "status": "planned",
@@ -291,8 +291,8 @@
     "status": "active",
     "records": 7371,
     "since": 1991,
-    "lastRun": "2026-12-24T18:46:12Z",
-    "lastSuccess": "2026-12-24T18:46:12Z"
+    "lastRun": "2026-12-25T15:57:31Z",
+    "lastSuccess": "2026-12-25T15:57:31Z"
   },
   "camara-municipal-teresina": {
     "status": "planned",
@@ -329,7 +329,7 @@
     "status": "active",
     "records": 26101,
     "since": 1997,
-    "lastRun": "2026-12-24T18:46:12Z",
-    "lastSuccess": "2026-12-24T18:46:12Z"
+    "lastRun": "2026-12-25T15:57:31Z",
+    "lastSuccess": "2026-12-25T15:57:31Z"
   }
 }
