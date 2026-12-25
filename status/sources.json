@@ -305,17 +305,17 @@
     "since": null
   },
   "dou": {
-    "status": "failing",
-    "records": 35,
+    "status": "active",
+    "records": 98,
     "since": null,
-    "lastRun": "2026-12-24T14:35:05Z",
-    "lastSuccess": "2026-11-26T17:19:06Z"
+    "lastRun": "2026-12-25T14:14:13Z",
+    "lastSuccess": "2026-12-25T14:14:13Z"
   },
   "querido-diario": {
     "status": "failing",
     "records": 82,
     "since": null,
-    "lastRun": "2026-12-24T14:35:05Z",
+    "lastRun": "2026-12-25T14:14:13Z",
     "lastSuccess": "2026-12-23T14:09:58Z"
   },
   "senado": {
