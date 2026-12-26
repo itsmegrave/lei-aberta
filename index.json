@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "files": [
     {
       "level": "estadual",
@@ -689,7 +689,7 @@
       "level": "municipal",
       "year": 2026,
       "path": "municipal/2026.json",
-      "count": 1068
+      "count": 1085
     },
     {
       "level": "municipal",
