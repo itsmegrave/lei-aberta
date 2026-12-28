@@ -308,14 +308,14 @@
     "status": "active",
     "records": 98,
     "since": null,
-    "lastRun": "2026-12-27T13:45:21Z",
-    "lastSuccess": "2026-12-27T13:45:21Z"
+    "lastRun": "2026-12-28T17:03:09Z",
+    "lastSuccess": "2026-12-28T17:03:09Z"
   },
   "querido-diario": {
-    "status": "active",
+    "status": "failing",
     "records": 99,
     "since": null,
-    "lastRun": "2026-12-27T13:45:21Z",
+    "lastRun": "2026-12-28T17:03:09Z",
     "lastSuccess": "2026-12-27T13:45:21Z"
   },
   "senado": {
