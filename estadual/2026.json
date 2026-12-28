@@ -91400,6 +91400,251 @@
     "bill": "Projeto de Lei da Casa nº 155 de 2026"
   },
   {
+    "id": "estadual-to-lei-5103-2026",
+    "level": "estadual",
+    "jurisdiction": "Tocantins",
+    "type": "lei",
+    "number": "5.103",
+    "title": "Declara de Utilidade Pública Estadual a Associação dos Barqueiros da Rampa Ariolino…",
+    "summary": "Declara de Utilidade Pública Estadual a Associação dos Barqueiros da Rampa Ariolino Ribeiro Miranda - ASBRAM, no município de Peixe - TO.",
+    "year": 2026,
+    "presentedAt": "2026-05-21",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "EDUARDO FORTES",
+        "kind": "state-deputy",
+        "party": null,
+        "uf": "TO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Tocantins (SAPL)",
+        "url": "https://sapl.al.to.leg.br/norma/1623"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2026/1623/lei_5103-2026.pdf"
+      }
+    ],
+    "signedAt": "2026-12-04",
+    "bill": "Projeto de Lei da Casa nº 167 de 2026"
+  },
+  {
+    "id": "estadual-to-lei-5104-2026",
+    "level": "estadual",
+    "jurisdiction": "Tocantins",
+    "type": "lei",
+    "number": "5.104",
+    "title": "Declara de Utilidade Pública a Associação Comunitária Lagoinha de Pequenos Produtores…",
+    "summary": "Declara de Utilidade Pública a Associação Comunitária Lagoinha de Pequenos Produtores Rurais – ACLPPR.",
+    "year": 2026,
+    "presentedAt": "2025-11-25",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "GUTIERRES TORQUATO",
+        "kind": "state-deputy",
+        "party": null,
+        "uf": "TO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Tocantins (SAPL)",
+        "url": "https://sapl.al.to.leg.br/norma/1624"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2026/1624/lei_5104-2026.pdf"
+      }
+    ],
+    "signedAt": "2026-12-04",
+    "bill": "Projeto de Lei da Casa nº 490 de 2025"
+  },
+  {
+    "id": "estadual-to-lei-5105-2026",
+    "level": "estadual",
+    "jurisdiction": "Tocantins",
+    "type": "lei",
+    "number": "5.105",
+    "title": "Declara de Utilidade Pública Estadual a Associação dos Moradores Micro e Pequenos…",
+    "summary": "Declara de Utilidade Pública Estadual a Associação dos Moradores Micro e Pequenos Produtores Rurais do Distrito de Natal - AMNA, no Município de Araguatins – TO.",
+    "year": 2026,
+    "presentedAt": "2026-03-04",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "JAIR FARIAS",
+        "kind": "state-deputy",
+        "party": null,
+        "uf": "TO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Tocantins (SAPL)",
+        "url": "https://sapl.al.to.leg.br/norma/1625"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2026/1625/lei_5105-2026.pdf"
+      }
+    ],
+    "signedAt": "2026-12-04",
+    "bill": "Projeto de Lei da Casa nº 77 de 2026"
+  },
+  {
+    "id": "estadual-to-lei-5106-2026",
+    "level": "estadual",
+    "jurisdiction": "Tocantins",
+    "type": "lei",
+    "number": "5.106",
+    "title": "Declara de Utilidade Pública Estadual a Associação Comercial e Industrial de Taquaralto…",
+    "summary": "Declara de Utilidade Pública Estadual a Associação Comercial e Industrial de Taquaralto, Aurenis e Região Sul - ACIT.",
+    "year": 2026,
+    "presentedAt": "2026-04-07",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "LÉO BARBOSA",
+        "kind": "state-deputy",
+        "party": null,
+        "uf": "TO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Tocantins (SAPL)",
+        "url": "https://sapl.al.to.leg.br/norma/1626"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2026/1626/lei_5106-2026.pdf"
+      }
+    ],
+    "signedAt": "2026-12-04",
+    "bill": "Projeto de Lei da Casa nº 129 de 2026"
+  },
+  {
+    "id": "estadual-to-lei-5108-2026",
+    "level": "estadual",
+    "jurisdiction": "Tocantins",
+    "type": "lei",
+    "number": "5.108",
+    "title": "Declara de Utilidade Pública Estadual a Associação dos Pequenos Agricultores Do Projeto…",
+    "summary": "Declara de Utilidade Pública Estadual a Associação dos Pequenos Agricultores Do Projeto de Assentamento Tauari.",
+    "year": 2026,
+    "presentedAt": "2026-05-05",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "PROFESSORA JANAD VALCARI",
+        "kind": "state-deputy",
+        "party": null,
+        "uf": "TO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Tocantins (SAPL)",
+        "url": "https://sapl.al.to.leg.br/norma/1627"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2026/1627/lei_5108-2026.pdf"
+      }
+    ],
+    "signedAt": "2026-12-04",
+    "bill": "Projeto de Lei da Casa nº 163 de 2026"
+  },
+  {
+    "id": "estadual-to-lei-5109-2026",
+    "level": "estadual",
+    "jurisdiction": "Tocantins",
+    "type": "lei",
+    "number": "5.109",
+    "title": "Declara de Utilidade Pública Estadual a Comunidade de Pequenos Produtores e Produtoras…",
+    "summary": "Declara de Utilidade Pública Estadual a Comunidade de Pequenos Produtores e Produtoras Rurais e Urbano do Bico do Papagaio( Comunidade de Produtores do Bico) ,no município de Araguatins-TO.",
+    "year": 2026,
+    "presentedAt": "2026-03-31",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "WISTON GOMES",
+        "kind": "state-deputy",
+        "party": null,
+        "uf": "TO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Tocantins (SAPL)",
+        "url": "https://sapl.al.to.leg.br/norma/1628"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2026/1628/lei_5109-2026.pdf"
+      }
+    ],
+    "signedAt": "2026-12-04",
+    "bill": "Projeto de Lei da Casa nº 121 de 2026"
+  },
+  {
+    "id": "estadual-to-lei-5110-2026",
+    "level": "estadual",
+    "jurisdiction": "Tocantins",
+    "type": "lei",
+    "number": "5.110",
+    "title": "Declara de Utilidade Pública Estadual a Associação dos Pequenos Produtores…",
+    "summary": "Declara de Utilidade Pública Estadual a Associação dos Pequenos Produtores Rurais,Agricultores Familiares e Ribeirinhos de Aparecida do Rio Negro-APRORIO ,no município de Aparecida do Rio Negro-TO.",
+    "year": 2026,
+    "presentedAt": "2026-03-31",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "WISTON GOMES",
+        "kind": "state-deputy",
+        "party": null,
+        "uf": "TO"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa do Tocantins (SAPL)",
+        "url": "https://sapl.al.to.leg.br/norma/1629"
+      },
+      {
+        "label": "Texto integral",
+        "url": "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2026/1629/lei_5110-2026.pdf"
+      }
+    ],
+    "signedAt": "2026-12-04",
+    "bill": "Projeto de Lei da Casa nº 122 de 2026"
+  },
+  {
     "id": "estadual-to-lei-complementar-172-2026",
     "level": "estadual",
     "jurisdiction": "Tocantins",
