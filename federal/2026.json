@@ -724,6 +724,10 @@
       {
         "label": "Diário Oficial da União, 07/12/2026, Seção 1, p. 5",
         "url": "https://www.in.gov.br/web/dou/-/lei-complementar-n-240-de-4-de-dezembro-de-2026-748428933"
+      },
+      {
+        "label": "Diário Oficial da União, 29/12/2026, Seção 1, p. 6",
+        "url": "https://www.in.gov.br/web/dou/-/lei-complementar-n-240-de-4-de-dezembro-de-2026-753052844"
       }
     ]
   },
@@ -2120,6 +2124,10 @@
       {
         "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171880",
         "label": "PL 6070/2025 no Senado"
+      },
+      {
+        "label": "Diário Oficial da União, 29/12/2026, Seção 1, p. 3",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.350-de-17-de-fevereiro-de-2026-753070574"
       }
     ],
     "number": "15.350",
@@ -2165,6 +2173,10 @@
       {
         "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2524984",
         "label": "PL 2829/2025 na Câmara"
+      },
+      {
+        "label": "Diário Oficial da União, 29/12/2026, Seção 1, p. 3",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.351-de-17-de-fevereiro-de-2026-753078350"
       }
     ],
     "number": "15.351",
@@ -3326,6 +3338,10 @@
       {
         "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462004",
         "label": "PL 3879/2024 na Câmara"
+      },
+      {
+        "label": "Diário Oficial da União, 29/12/2026, Seção 1, p. 4",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.373-de-1-de-abril-de-2026-753066173"
       }
     ],
     "number": "15.373",
@@ -14044,6 +14060,380 @@
       {
         "label": "Diário Oficial da União, 23/12/2026, Seção 1 (edição extra), p. 3",
         "url": "https://www.in.gov.br/web/dou/-/lei-n-15.598-de-23-de-dezembro-de-2026-752399761"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15599-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.599",
+    "title": "Altera a Lei nº 11.482, de 31 de maio de 2007, para prorrogar o prazo de vigência da não…",
+    "summary": "Altera a Lei nº 11.482, de 31 de maio de 2007, para prorrogar o prazo de vigência da não incidência do Adicional ao Frete para Renovação da Marinha Mercante (AFRMM) previsto no art. 17 da Lei nº 9.432, de 8 de janeiro de 1997; e revoga dispositivo da Lei nº 14.301, de 7 de janeiro de 2022.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial da União, 29/12/2026, Seção 1, p. 5",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.599-de-28-de-dezembro-de-2026-753072753"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15600-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.600",
+    "title": "Altera as Leis nºs 5.889, de 8 de junho de 1973, e 14.601, de 19 de junho de 2023, a fim…",
+    "summary": "Altera as Leis nºs 5.889, de 8 de junho de 1973, e 14.601, de 19 de junho de 2023, a fim de excluir a remuneração decorrente do contrato de safra do cálculo da renda familiar mensal considerada para recebimento de benefícios sociais e de dispor sobre o registro de informações relativas ao contrato de safra no Sistema de Escrituração Digital das Obrigações Fiscais, Previdenciárias e Trabalhistas…",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial da União, 29/12/2026, Seção 1, p. 5",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.600-de-28-de-dezembro-de-2026-753070495"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15601-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.601",
+    "title": "Altera a Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de…",
+    "summary": "Altera a Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para instituir o contrato de primeiro emprego, e a Lei nº 8.212, de 24 de julho de 1991 (Lei Orgânica da Seguridade Social).",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial da União, 29/12/2026, Seção 1, p. 6",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.601-de-28-de-dezembro-de-2026-753054869"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15602-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.602",
+    "title": "Altera a Lei nº 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência), para…",
+    "summary": "Altera a Lei nº 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência), para tornar obrigatória a distribuição, pelo Sistema Único de Saúde (SUS), do cordão de fita com desenhos de girassóis para a identificação de pessoas com deficiências ocultas.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial da União, 29/12/2026, Seção 1, p. 6",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.602-de-28-de-dezembro-de-2026-753054819"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15603-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.603",
+    "title": "Institui a Semana Nacional de Enfrentamento das Parasitoses Intestinais",
+    "summary": "Institui a Semana Nacional de Enfrentamento das Parasitoses Intestinais.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial da União, 29/12/2026, Seção 1, p. 1",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.603-de-28-de-dezembro-de-2026-753048589"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15604-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.604",
+    "title": "Reconhece como manifestação da cultura nacional o Movimento Cultural Roraimeira…",
+    "summary": "Reconhece como manifestação da cultura nacional o Movimento Cultural Roraimeira, realizado no Estado de Roraima.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial da União, 29/12/2026, Seção 1, p. 1",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.604-de-28-de-dezembro-de-2026-753055018"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15605-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.605",
+    "title": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para…",
+    "summary": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para permitir a realização de sustentação oral no julgamento de habeas corpus e no de agravo interno interposto contra decisão monocrática que extinguir habeas corpus ou lhe negar seguimento.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial da União, 29/12/2026, Seção 1, p. 1",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.605-de-28-de-dezembro-de-2026-753050770"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15606-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.606",
+    "title": "Dispõe sobre a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo…",
+    "summary": "Dispõe sobre a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial da União, 29/12/2026, Seção 1, p. 1",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.606-de-28-de-dezembro-de-2026-753051880"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15607-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.607",
+    "title": "Altera o art",
+    "summary": "Altera o art. 26 da Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), para prever o ensino de educação financeira como tema transversal e integrador nos currículos do ensino fundamental e do ensino médio.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial da União, 29/12/2026, Seção 1, p. 1",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.607-de-28-de-dezembro-de-2026-753067796"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15608-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.608",
+    "title": "Concede o título de Capital Nacional da Proteína Animal ao Município de Toledo, no Estado…",
+    "summary": "Concede o título de Capital Nacional da Proteína Animal ao Município de Toledo, no Estado do Paraná.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial da União, 29/12/2026, Seção 1, p. 2",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.608-de-28-de-dezembro-de-2026-753069027"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15609-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.609",
+    "title": "Institui o Dia Nacional da Previdência Complementar",
+    "summary": "Institui o Dia Nacional da Previdência Complementar.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial da União, 29/12/2026, Seção 1, p. 2",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.609-de-28-de-dezembro-de-2026-753070977"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15610-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.610",
+    "title": "Institui o Dia da Diversidade Surda",
+    "summary": "Institui o Dia da Diversidade Surda.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial da União, 29/12/2026, Seção 1, p. 2",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.610-de-28-de-dezembro-de-2026-753071248"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15611-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.611",
+    "title": "Altera a Lei nº 14.172, de 10 de junho de 2021, para ampliar o prazo para aplicação e…",
+    "summary": "Altera a Lei nº 14.172, de 10 de junho de 2021, para ampliar o prazo para aplicação e eventual restituição dos recursos entregues pela União aos Estados e ao Distrito Federal voltados para a garantia do acesso à internet, com fins educacionais, aos estabelecimentos de ensino, aos alunos e aos professores da rede pública de ensino dos Estados, do Distrito Federal e dos Municípios, em virtude da…",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial da União, 29/12/2026, Seção 1, p. 2",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.611-de-28-de-dezembro-de-2026-753070254"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15612-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.612",
+    "title": "Reconhece como manifestação da cultura nacional a Romaria de Nossa Senhora de Lourdes…",
+    "summary": "Reconhece como manifestação da cultura nacional a Romaria de Nossa Senhora de Lourdes, realizada no Município de Veranópolis, no Estado do Rio Grande do Sul.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial da União, 29/12/2026, Seção 1, p. 2",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.612-de-28-de-dezembro-de-2026-753071164"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15613-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.613",
+    "title": "Cria a Rota Turística Religiosa do Cariri",
+    "summary": "Cria a Rota Turística Religiosa do Cariri.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial da União, 29/12/2026, Seção 1, p. 2",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.613-de-28-de-dezembro-de-2026-753070224"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15614-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.614",
+    "title": "Institui o Dia Nacional de Conscientização sobre as Doenças do Sangue",
+    "summary": "Institui o Dia Nacional de Conscientização sobre as Doenças do Sangue.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial da União, 29/12/2026, Seção 1, p. 2",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.614-de-28-de-dezembro-de-2026-753064911"
+      }
+    ]
+  },
+  {
+    "id": "federal-lei-15615-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.615",
+    "title": "Dispõe sobre a atenção e os direitos das pessoas vitimadas por queimaduras",
+    "summary": "Dispõe sobre a atenção e os direitos das pessoas vitimadas por queimaduras.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial da União, 29/12/2026, Seção 1, p. 3",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.615-de-28-de-dezembro-de-2026-753064825"
       }
     ]
   },
