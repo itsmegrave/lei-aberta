@@ -37918,6 +37918,68 @@
     "bill": "Proposta de Emenda Constitucional nº 20 de 2025"
   },
   {
+    "id": "estadual-pb-emenda-constitucional-64-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "emenda-constitucional",
+    "number": "64",
+    "title": "Altera o inciso I do art. 58 da Constituição do Estado da Paraíba",
+    "summary": "Altera o inciso I do art. 58 da Constituição do Estado da Paraíba.",
+    "year": 2026,
+    "presentedAt": "2026-12-01",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Outros",
+        "kind": "other",
+        "party": null,
+        "uf": "PB"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19439"
+      }
+    ],
+    "signedAt": "2026-12-17",
+    "bill": "Proposta de Emenda Constitucional nº 30 de 2026"
+  },
+  {
+    "id": "estadual-pb-emenda-constitucional-65-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "emenda-constitucional",
+    "number": "65",
+    "title": "Acrescenta os §§ 3º e 4º ao art. 229 da Constituição do Estado da Paraíba, para prevenir…",
+    "summary": "Acrescenta os §§ 3º e 4º ao art. 229 da Constituição do Estado da Paraíba, para prevenir a população por resíduos sólidos gerados por estabelecimentos na faixa costeira e estabelecer medidas administrativas em caso de reincidência.",
+    "year": 2026,
+    "presentedAt": "2026-12-02",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Outros",
+        "kind": "other",
+        "party": null,
+        "uf": "PB"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19440"
+      }
+    ],
+    "signedAt": "2026-12-17",
+    "bill": "Proposta de Emenda Constitucional nº 31 de 2026"
+  },
+  {
     "id": "estadual-pb-lei-14206-2026",
     "level": "estadual",
     "jurisdiction": "Paraíba",
@@ -60663,6 +60725,39 @@
     "bill": "Projeto de Lei Ordinária nº 6715 de 2026"
   },
   {
+    "id": "estadual-pb-lei-14834-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.834",
+    "title": "Institui o programa de capacitação de agentes comunitários de saúde para a realização de…",
+    "summary": "Institui o programa de capacitação de agentes comunitários de saúde para a realização de acolhimento às vítimas de violência doméstica, no âmbito do Estado da Paraíba, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-04-14",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Felipe Leitão",
+        "kind": "state-deputy",
+        "party": "MDB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "MDB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19441"
+      }
+    ],
+    "signedAt": "2026-12-18",
+    "bill": "Projeto de Lei Ordinária nº 7040 de 2026"
+  },
+  {
     "id": "estadual-pb-lei-14835-2026",
     "level": "estadual",
     "jurisdiction": "Paraíba",
@@ -60698,6 +60793,39 @@
     ],
     "signedAt": "2026-12-18",
     "bill": "Projeto de Lei Ordinária nº 5584 de 2025"
+  },
+  {
+    "id": "estadual-pb-lei-14836-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.836",
+    "title": "Institui a Política Estadual de Educação Inclusiva para Estudantes com Transtorno do…",
+    "summary": "Institui a Política Estadual de Educação Inclusiva para Estudantes com Transtorno do Espectro Autista - TEA, no âmbito do Estado da Paraíba.",
+    "year": 2026,
+    "presentedAt": "2026-03-31",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Felipe Leitão",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19442"
+      }
+    ],
+    "signedAt": "2026-12-18",
+    "bill": "Projeto de Lei Ordinária nº 6922 de 2026"
   },
   {
     "id": "estadual-pb-lei-14837-2026",
@@ -60737,6 +60865,39 @@
     "bill": "Projeto de Lei Ordinária nº 7653 de 2026"
   },
   {
+    "id": "estadual-pb-lei-14838-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.838",
+    "title": "Institui o Dia Estadual do Adolescente",
+    "summary": "Institui o Dia Estadual do Adolescente.",
+    "year": 2026,
+    "presentedAt": "2024-05-31",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Inácio Falcão",
+        "kind": "state-deputy",
+        "party": "PCdoB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PCdoB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19443"
+      }
+    ],
+    "signedAt": "2026-12-18",
+    "bill": "Projeto de Lei Ordinária nº 2472 de 2024"
+  },
+  {
     "id": "estadual-pb-lei-14839-2026",
     "level": "estadual",
     "jurisdiction": "Paraíba",
@@ -60772,6 +60933,39 @@
     ],
     "signedAt": "2026-12-18",
     "bill": "Projeto de Lei Ordinária nº 1889 de 2024"
+  },
+  {
+    "id": "estadual-pb-lei-14840-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.840",
+    "title": "Institui a Política Estadual de Turismo Sensorial Inclusivo para Pessoas com Transtorno…",
+    "summary": "Institui a Política Estadual de Turismo Sensorial Inclusivo para Pessoas com Transtorno do Espectro Autista – TEA e outras condições de hipersensibilidade sensorial, no âmbito do Estado da Paraíba, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-08-10",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dr. Aledson Moura",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19444"
+      }
+    ],
+    "signedAt": "2026-12-18",
+    "bill": "Projeto de Lei Ordinária nº 7676 de 2026"
   },
   {
     "id": "estadual-pb-lei-14841-2026",
@@ -60811,6 +61005,105 @@
     "bill": "Projeto de Lei Ordinária nº 7895 de 2026"
   },
   {
+    "id": "estadual-pb-lei-14842-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.842",
+    "title": "Institui a Semana do Empreendedor Paraibano",
+    "summary": "Institui a Semana do Empreendedor Paraibano e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-04-04",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Sargento Neto",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19445"
+      }
+    ],
+    "signedAt": "2026-12-18",
+    "bill": "Projeto de Lei Ordinária nº 6935 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14843-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.843",
+    "title": "Institui a Política Estadual de Prevenção e Atenção à Obesidade Infantojuvenil",
+    "summary": "Institui a Política Estadual de Prevenção e Atenção à Obesidade Infantojuvenil e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2025-09-16",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Chió",
+        "kind": "state-deputy",
+        "party": "REDE",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REDE"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19446"
+      }
+    ],
+    "signedAt": "2026-12-18",
+    "bill": "Projeto de Lei Ordinária nº 5196 de 2025"
+  },
+  {
+    "id": "estadual-pb-lei-14844-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.844",
+    "title": "Institui a Política Estadual de Promoção da Saúde Mental dos Criadores de Conteúdo…",
+    "summary": "Institui a Política Estadual de Promoção da Saúde Mental dos Criadores de Conteúdo Digital, no âmbito do Estado da Paraíba, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-08-10",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Dr. Aledson Moura",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PL"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19447"
+      }
+    ],
+    "signedAt": "2026-12-18",
+    "bill": "Projeto de Lei Ordinária nº 7675 de 2026"
+  },
+  {
     "id": "estadual-pb-lei-14845-2026",
     "level": "estadual",
     "jurisdiction": "Paraíba",
@@ -60846,6 +61139,39 @@
     ],
     "signedAt": "2026-12-18",
     "bill": "Projeto de Lei Ordinária nº 3241 de 2024"
+  },
+  {
+    "id": "estadual-pb-lei-14846-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.846",
+    "title": "Institui a Política Estadual de Incentivo à Prática de Corridas de Rua no âmbito do…",
+    "summary": "Institui a Política Estadual de Incentivo à Prática de Corridas de Rua no âmbito do Estado da Paraíba e estabelece princípios, objetivos e diretrizes para o fomento ao desporto de participação e à promoção da saúde.",
+    "year": 2026,
+    "presentedAt": "2026-06-29",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adriano Galdino",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19448"
+      }
+    ],
+    "signedAt": "2026-12-18",
+    "bill": "Projeto de Lei Ordinária nº 7630 de 2026"
   },
   {
     "id": "estadual-pb-lei-14847-2026",
@@ -60920,6 +61246,143 @@
     ],
     "signedAt": "2026-12-18",
     "bill": "Projeto de Lei Ordinária nº 7872 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14849-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.849",
+    "title": "Institui o Dia Estadual de Conscientização do Transtorno Obsessivo-Compulsivo (TOC), no…",
+    "summary": "Institui o Dia Estadual de Conscientização do Transtorno Obsessivo-Compulsivo (TOC), no âmbito do Estado da Paraíba, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2024-05-31",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Inácio Falcão",
+        "kind": "state-deputy",
+        "party": "PCdoB",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PCdoB"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19449"
+      }
+    ],
+    "signedAt": "2026-12-18",
+    "bill": "Projeto de Lei Ordinária nº 2473 de 2024"
+  },
+  {
+    "id": "estadual-pb-lei-14850-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.850",
+    "title": "Assegura ao consumidor o direito às informações sobre a existência de serviços bancários…",
+    "summary": "Assegura ao consumidor o direito às informações sobre a existência de serviços bancários gratuitos no âmbito do Estado da Paraíba.",
+    "year": 2026,
+    "presentedAt": "2024-06-20",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adriano Galdino",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19450"
+      }
+    ],
+    "signedAt": "2026-12-18",
+    "bill": "Projeto de Lei Ordinária nº 2577 de 2024"
+  },
+  {
+    "id": "estadual-pb-lei-14851-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.851",
+    "title": "Institui o Programa de Interiorização da Carcinicultura no âmbito do Estado da Paraíba",
+    "summary": "Institui o Programa de Interiorização da Carcinicultura no âmbito do Estado da Paraíba e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-11-25",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Adriano Galdino",
+        "kind": "state-deputy",
+        "party": "REP",
+        "uf": "PB"
+      },
+      {
+        "name": "Del Wallber Virgolino",
+        "kind": "state-deputy",
+        "party": "PL",
+        "uf": "PB"
+      }
+    ],
+    "parties": [
+      "PL",
+      "REP"
+    ],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19451"
+      }
+    ],
+    "signedAt": "2026-12-18",
+    "bill": "Projeto de Lei Ordinária nº 8116 de 2026"
+  },
+  {
+    "id": "estadual-pb-lei-14852-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.852",
+    "title": "Altera a Meta de Resultado Primário e Nominal estabelecida na Lei nº 13.823, de 13 de…",
+    "summary": "Altera a Meta de Resultado Primário e Nominal estabelecida na Lei nº 13.823, de 13 de agosto de 2025, que dispõe sobre as diretrizes para a elaboração da Lei Orçamentária para o exercício de 2026 e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-12-15",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Governador do Estado da Paraíba",
+        "kind": "executive",
+        "party": null,
+        "uf": "PB"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19452"
+      }
+    ],
+    "signedAt": "2026-12-23",
+    "bill": "Projeto de Lei Ordinária nº 8198 de 2026"
   },
   {
     "id": "estadual-pb-lei-complementar-219-2026",
