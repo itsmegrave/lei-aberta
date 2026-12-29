@@ -150,10 +150,10 @@
     "lastSuccess": "2026-12-28T17:59:13Z"
   },
   "camara": {
-    "status": "active",
+    "status": "failing",
     "records": 2323,
     "since": 1988,
-    "lastRun": "2026-12-28T17:07:31Z",
+    "lastRun": "2026-12-29T15:21:59Z",
     "lastSuccess": "2026-12-28T17:07:31Z"
   },
   "camara-municipal-aracaju": {
@@ -319,10 +319,10 @@
     "lastSuccess": "2026-12-27T13:45:21Z"
   },
   "senado": {
-    "status": "active",
+    "status": "failing",
     "records": 11756,
     "since": 1988,
-    "lastRun": "2026-12-28T17:07:31Z",
+    "lastRun": "2026-12-29T15:21:59Z",
     "lastSuccess": "2026-12-28T17:07:31Z"
   },
   "tse": {
