@@ -43695,6 +43695,43 @@
     "bill": "PL 1474/2025"
   },
   {
+    "id": "municipal-3550308-lei-18595-2026",
+    "level": "municipal",
+    "jurisdiction": "São Paulo (SP)",
+    "type": "lei",
+    "number": "18.595",
+    "title": "Estima a receita e fixa a despesa do Município de São Paulo para o exercício de 2027",
+    "summary": "Estima a receita e fixa a despesa do Município de São Paulo para o exercício de 2027.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Ricardo Nunes",
+        "kind": "executive",
+        "party": null,
+        "uf": "SP"
+      }
+    ],
+    "parties": [],
+    "executive": {
+      "name": "Ricardo Nunes",
+      "office": "Prefeito(a)",
+      "party": "MDB",
+      "basis": "election",
+      "election": 2024
+    },
+    "sources": [
+      {
+        "label": "Câmara Municipal de São Paulo: PL 752/2026, que deu origem à lei",
+        "url": "https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado?COD_MTRA_LEGL=1&ANO_PCSS_CMSP=2026&COD_PCSS_CMSP=752"
+      }
+    ],
+    "signedAt": "2026-12-28",
+    "bill": "PL 752/2026"
+  },
+  {
     "id": "municipal-5002704-lc-567-2026",
     "level": "municipal",
     "jurisdiction": "Campo Grande (MS)",
