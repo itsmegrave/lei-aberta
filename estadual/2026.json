@@ -61385,6 +61385,37 @@
     "bill": "Projeto de Lei Ordinária nº 8198 de 2026"
   },
   {
+    "id": "estadual-pb-lei-14853-2026",
+    "level": "estadual",
+    "jurisdiction": "Paraíba",
+    "type": "lei",
+    "number": "14.853",
+    "title": "Disciplina o cálculo do Índice de Participação dos Municípios (IPM), em relação à…",
+    "summary": "Disciplina o cálculo do Índice de Participação dos Municípios (IPM), em relação à arrecadação do Imposto Sobre Bens e Serviços (IBS), e dá outras providências.",
+    "year": 2026,
+    "presentedAt": "2026-12-09",
+    "status": "sancionada",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Governador do Estado da Paraíba",
+        "kind": "executive",
+        "party": null,
+        "uf": "PB"
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Assembleia Legislativa da Paraíba (SAPL)",
+        "url": "https://sapl.al.pb.leg.br/norma/19453"
+      }
+    ],
+    "signedAt": "2026-12-28",
+    "bill": "Projeto de Lei Ordinária nº 8171 de 2026"
+  },
+  {
     "id": "estadual-pb-lei-complementar-219-2026",
     "level": "estadual",
     "jurisdiction": "Paraíba",
