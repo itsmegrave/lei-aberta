@@ -45313,7 +45313,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Adriane Lopes",
+      "office": "Prefeito(a)",
+      "party": "PP",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Campo Grande nº 8584, 29/12/2026",
@@ -45339,7 +45345,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Adriane Lopes",
+      "office": "Prefeito(a)",
+      "party": "PP",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Campo Grande nº 8586, 30/12/2026",
@@ -46037,7 +46049,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Sandro da Mabel Antônio Scodro",
+      "office": "Prefeito(a)",
+      "party": "UNIÃO",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Goiânia nº 8931, 28/12/2026",
@@ -46287,7 +46305,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Sandro da Mabel Antônio Scodro",
+      "office": "Prefeito(a)",
+      "party": "UNIÃO",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Goiânia nº 8931, 28/12/2026",
@@ -46313,7 +46337,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Sandro da Mabel Antônio Scodro",
+      "office": "Prefeito(a)",
+      "party": "UNIÃO",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Goiânia nº 8931, 28/12/2026",
@@ -46371,7 +46401,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Sandro da Mabel Antônio Scodro",
+      "office": "Prefeito(a)",
+      "party": "UNIÃO",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Goiânia nº 8932, 29/12/2026",
@@ -46397,7 +46433,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Sandro da Mabel Antônio Scodro",
+      "office": "Prefeito(a)",
+      "party": "UNIÃO",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Goiânia nº 8932, 29/12/2026",
@@ -46423,7 +46465,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Sandro da Mabel Antônio Scodro",
+      "office": "Prefeito(a)",
+      "party": "UNIÃO",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Goiânia nº 8932, 29/12/2026",
@@ -46449,7 +46497,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Sandro da Mabel Antônio Scodro",
+      "office": "Prefeito(a)",
+      "party": "UNIÃO",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Goiânia nº 8932, 29/12/2026",
@@ -46475,7 +46529,13 @@
     "areas": [],
     "authors": [],
     "parties": [],
-    "executive": null,
+    "executive": {
+      "name": "Sandro da Mabel Antônio Scodro",
+      "office": "Prefeito(a)",
+      "party": "UNIÃO",
+      "basis": "election",
+      "election": 2024
+    },
     "sources": [
       {
         "label": "Diário Oficial de Goiânia nº 8932, 29/12/2026",
