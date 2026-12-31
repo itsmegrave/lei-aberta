@@ -3,21 +3,21 @@
     "status": "active",
     "records": 1430,
     "since": 1989,
-    "lastRun": "2026-12-30T15:22:27Z",
-    "lastSuccess": "2026-12-30T15:22:27Z"
+    "lastRun": "2026-12-31T15:31:48Z",
+    "lastSuccess": "2026-12-31T15:31:48Z"
   },
   "assembleia-al": {
     "status": "active",
     "records": 3041,
     "since": 1989,
-    "lastRun": "2026-12-30T15:22:27Z",
-    "lastSuccess": "2026-12-30T15:22:27Z"
+    "lastRun": "2026-12-31T15:31:48Z",
+    "lastSuccess": "2026-12-31T15:31:48Z"
   },
   "assembleia-am": {
     "status": "failing",
     "records": 7627,
     "since": 1989,
-    "lastRun": "2026-12-30T15:22:27Z",
+    "lastRun": "2026-12-31T15:31:48Z",
     "lastSuccess": "2026-12-25T14:58:03Z"
   },
   "assembleia-ap": {
@@ -79,8 +79,8 @@
     "status": "active",
     "records": 9987,
     "since": 1989,
-    "lastRun": "2026-12-30T15:22:27Z",
-    "lastSuccess": "2026-12-30T15:22:27Z"
+    "lastRun": "2026-12-31T15:31:48Z",
+    "lastSuccess": "2026-12-31T15:31:48Z"
   },
   "assembleia-pe": {
     "status": "planned",
@@ -91,7 +91,7 @@
     "status": "failing",
     "records": 4781,
     "since": 1989,
-    "lastRun": "2026-12-30T15:22:27Z",
+    "lastRun": "2026-12-31T15:31:48Z",
     "lastSuccess": "2026-12-25T14:58:03Z"
   },
   "assembleia-pr": {
@@ -113,7 +113,7 @@
     "status": "failing",
     "records": 7906,
     "since": 1989,
-    "lastRun": "2026-12-30T15:22:27Z",
+    "lastRun": "2026-12-31T15:31:48Z",
     "lastSuccess": "2026-12-25T14:58:03Z"
   },
   "assembleia-rr": {
@@ -140,14 +140,14 @@
     "status": "failing",
     "records": 13035,
     "since": 1989,
-    "lastRun": "2026-12-30T15:22:27Z"
+    "lastRun": "2026-12-31T15:31:48Z"
   },
   "assembleia-to": {
     "status": "active",
     "records": 1404,
     "since": 1998,
-    "lastRun": "2026-12-30T15:22:27Z",
-    "lastSuccess": "2026-12-30T15:22:27Z"
+    "lastRun": "2026-12-31T15:31:48Z",
+    "lastSuccess": "2026-12-31T15:31:48Z"
   },
   "camara": {
     "status": "active",
