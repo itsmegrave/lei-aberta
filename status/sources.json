@@ -306,17 +306,17 @@
   },
   "dou": {
     "status": "active",
-    "records": 125,
+    "records": 130,
     "since": null,
-    "lastRun": "2026-12-30T14:36:06Z",
-    "lastSuccess": "2026-12-30T14:36:06Z"
+    "lastRun": "2026-12-31T14:48:18Z",
+    "lastSuccess": "2026-12-31T14:48:18Z"
   },
   "querido-diario": {
-    "status": "failing",
-    "records": 99,
+    "status": "active",
+    "records": 109,
     "since": null,
-    "lastRun": "2026-12-30T14:36:06Z",
-    "lastSuccess": "2026-12-27T13:45:21Z"
+    "lastRun": "2026-12-31T14:48:18Z",
+    "lastSuccess": "2026-12-31T14:48:18Z"
   },
   "senado": {
     "status": "active",

@@ -868,6 +868,28 @@
     ]
   },
   {
+    "id": "federal-lc-243-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei-complementar",
+    "number": "243",
+    "title": "Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da…",
+    "summary": "Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM) nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial da União, 31/12/2026, Seção 1, p. 1",
+        "url": "https://www.in.gov.br/web/dou/-/lei-complementar-n-243-de-30-de-dezembro-de-2026-753660789"
+      }
+    ]
+  },
+  {
     "id": "federal-lei-15322-2026",
     "level": "federal",
     "jurisdiction": "Brasil",
@@ -15219,6 +15241,28 @@
     ]
   },
   {
+    "id": "federal-lei-15622-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.622",
+    "title": "Altera a Lei nº 9.456, de 25 de abril de 1997, para aumentar o prazo de vigência do…",
+    "summary": "Altera a Lei nº 9.456, de 25 de abril de 1997, para aumentar o prazo de vigência do direito de proteção de novas cultivares, e dá outras providências.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial da União, 31/12/2026, Seção 1, p. 1",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.622-de-30-de-dezembro-de-2026-753634692"
+      }
+    ]
+  },
+  {
     "id": "federal-mp-1333-2026",
     "level": "federal",
     "jurisdiction": "Brasil",
@@ -18401,6 +18445,93 @@
       {
         "label": "MPV 1409/2026 no Senado",
         "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177256"
+      }
+    ]
+  },
+  {
+    "id": "federal-mp-1410-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "mp",
+    "number": "1.410",
+    "title": "Abre crédito extraordinário em favor do Ministério do Meio Ambiente e Mudança do Clima…",
+    "summary": "Abre crédito extraordinário em favor do Ministério do Meio Ambiente e Mudança do Clima, no valor de R$ 87.191.935,00, para os fins que especifica.",
+    "year": 2026,
+    "presentedAt": "2026-12-30",
+    "status": "em-tramitacao",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": null
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial da União, 30/12/2026, Seção 1 (edição extra), p. 1",
+        "url": "https://www.in.gov.br/web/dou/-/medida-provisoria-n-1.410-de-30-de-dezembro-de-2026-753414859"
+      }
+    ]
+  },
+  {
+    "id": "federal-mp-1411-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "mp",
+    "number": "1.411",
+    "title": "Abre crédito extraordinário, em favor do Ministério do Meio Ambiente e Mudança do Clima…",
+    "summary": "Abre crédito extraordinário, em favor do Ministério do Meio Ambiente e Mudança do Clima, no valor de R$ 15.900.000,00, para o fim que especifica.",
+    "year": 2026,
+    "presentedAt": "2026-12-30",
+    "status": "em-tramitacao",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": null
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial da União, 30/12/2026, Seção 1 (edição extra), p. 1",
+        "url": "https://www.in.gov.br/web/dou/-/medida-provisoria-n-1.411-de-30-de-dezembro-de-2026-753415002"
+      }
+    ]
+  },
+  {
+    "id": "federal-mp-1412-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "mp",
+    "number": "1.412",
+    "title": "Altera a Lei Complementar nº 235, de 27 de agosto de 2026, para dispor sobre a apuração e…",
+    "summary": "Altera a Lei Complementar nº 235, de 27 de agosto de 2026, para dispor sobre a apuração e o rateio da subvenção econômica aos produtores e às cooperativas de produtores de etanol hidratado e sobre o compartilhamento de dados e documentos fiscais para essa finalidade.",
+    "year": 2026,
+    "presentedAt": "2026-12-30",
+    "status": "em-tramitacao",
+    "areas": [],
+    "authors": [
+      {
+        "name": "Poder Executivo",
+        "kind": "executive",
+        "party": null,
+        "uf": null
+      }
+    ],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial da União, 31/12/2026, Seção 1, p. 12",
+        "url": "https://www.in.gov.br/web/dou/-/medida-provisoria-n-1.412-de-30-de-dezembro-de-2026-753673373"
       }
     ]
   }
