@@ -15421,6 +15421,28 @@
     ]
   },
   {
+    "id": "federal-lei-15623-2026",
+    "level": "federal",
+    "jurisdiction": "Brasil",
+    "type": "lei",
+    "number": "15.623",
+    "title": "Dispõe sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2027 e…",
+    "summary": "Dispõe sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2027 e dá providências.",
+    "year": 2026,
+    "presentedAt": null,
+    "status": "sancionada",
+    "areas": [],
+    "authors": [],
+    "parties": [],
+    "executive": null,
+    "sources": [
+      {
+        "label": "Diário Oficial da União, 31/12/2026, Seção 1 (edição extra), p. 1",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.623-de-31-de-dezembro-de-2026-753688461"
+      }
+    ]
+  },
+  {
     "id": "federal-mp-1333-2026",
     "level": "federal",
     "jurisdiction": "Brasil",
